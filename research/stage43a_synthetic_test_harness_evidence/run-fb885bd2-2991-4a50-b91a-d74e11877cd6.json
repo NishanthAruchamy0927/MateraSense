@@ -1,0 +1,15 @@
+{
+  "run_id": "fb885bd2-2991-4a50-b91a-d74e11877cd6",
+  "created_at": "2026-12-16T09:15:27.682538+00:00",
+  "resolved_temporary_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage43a-fb885bd2-2991-4a50-b91a-d74e11877cd6",
+  "database_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage43a-fb885bd2-2991-4a50-b91a-d74e11877cd6\\database\\synthetic.sqlite3",
+  "upload_fixture_directory": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage43a-fb885bd2-2991-4a50-b91a-d74e11877cd6\\uploads",
+  "browser_context_or_profile_id": null,
+  "browser_state_used": false,
+  "designation": "synthetic-only",
+  "setup_outcome": "failed: IsolationError",
+  "teardown_outcome": "succeeded",
+  "teardown_attempts": [
+    "succeeded"
+  ]
+}

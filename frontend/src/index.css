@@ -1,0 +1,190 @@
+@import "@fontsource-variable/source-sans-3/index.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle clinical scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.55);
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --app-bg: #f3f6fa;
+    --text-primary: #172436;
+    --text-muted: #607087;
+    --surface: #ffffff;
+    --surface-raised: #f7f9fc;
+    --border: #d7e0eb;
+    --focus-ring: rgba(36, 185, 202, 0.55);
+  }
+
+  .dark {
+    color-scheme: dark;
+    --app-bg: #091321;
+    --text-primary: #e8eef6;
+    --text-muted: #9aa9bd;
+    --surface: #111d2d;
+    --surface-raised: #162438;
+    --border: #26374c;
+    --focus-ring: rgba(73, 204, 218, 0.65);
+  }
+
+  html { font-size: 15px; background: var(--app-bg); }
+  body {
+    margin: 0;
+    min-width: 320px;
+    font-family: theme('fontFamily.sans');
+    font-variant-numeric: tabular-nums;
+    background: var(--app-bg);
+    color: var(--text-primary);
+    text-rendering: optimizeLegibility;
+  }
+  * { box-sizing: border-box; }
+  :focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; border-radius: 6px; }
+}
+
+@layer components {
+  #root { min-height: 100vh; }
+
+  main#main {
+    max-width: 1840px;
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  main#main .rounded-lg.border {
+    border-radius: 13px;
+    box-shadow: 0 8px 24px rgba(3, 10, 20, 0.08);
+  }
+
+  main#main .rounded-md.border,
+  main#main .rounded.border {
+    border-radius: 8px;
+  }
+
+  .dark main#main .rounded-lg.border {
+    border-color: #26374c;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+  }
+
+  .dark main#main table thead tr {
+    background: #152337;
+  }
+
+  main#main table tbody tr {
+    transition: background-color 120ms ease;
+  }
+
+  .dark main#main table tbody tr:hover {
+    background: rgba(36, 57, 78, 0.42);
+  }
+
+  main#main input,
+  main#main select,
+  main#main textarea {
+    min-height: 38px;
+  }
+
+  .dark main#main input,
+  .dark main#main select,
+  .dark main#main textarea {
+    border-color: #34475f;
+    background-color: #0c1827;
+    color: #e8eef6;
+  }
+
+  main#main input::placeholder,
+  main#main textarea::placeholder {
+    color: #8d9db1;
+  }
+
+  main#main button,
+  main#main a,
+  main#main input,
+  main#main select,
+  main#main textarea {
+    transition-property: color, background-color, border-color, box-shadow, transform;
+    transition-duration: 120ms;
+    transition-timing-function: ease;
+  }
+
+  .command-surface {
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    background: var(--surface);
+    box-shadow: 0 8px 24px rgba(3, 10, 20, 0.08);
+  }
+
+  .command-inset {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface-raised);
+  }
+
+  .dark .command-surface {
+    border: 1px solid #26374c;
+    border-radius: 13px;
+    background: linear-gradient(155deg, #142338 0%, #101b2a 100%);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.17);
+  }
+
+  .dark .command-inset {
+    border: 1px solid #26374c;
+    border-radius: 10px;
+    background: #0c1827;
+  }
+
+  .mobile-sidebar-hidden,
+  .mobile-sidebar-open {
+    transform: translateX(0);
+  }
+
+  .mobile-sidebar-hidden {
+    transform: translateX(-100%);
+  }
+
+  @media (min-width: 1024px) {
+    .mobile-sidebar-hidden {
+      transform: translateX(0);
+    }
+  }
+
+  .dark .command-grid {
+    background-image: linear-gradient(rgba(138, 161, 190, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(138, 161, 190, 0.035) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+/* Print: handover summary only */
+@media print {
+  body * { visibility: hidden; }
+  .print-area, .print-area * { visibility: visible; }
+  .print-area { position: absolute; inset: 0; padding: 16px; background: #fff; color: #000; }
+  .no-print { display: none !important; }
+}

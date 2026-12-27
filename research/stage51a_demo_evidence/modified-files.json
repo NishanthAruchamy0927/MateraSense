@@ -1,0 +1,10 @@
+{
+  "source_and_tests":[
+    "backend/app/api/system_routes.py","backend/tests/test_alert_and_handover_lifecycle.py","frontend/src/services/appSettings.ts","frontend/src/utils/i18n.ts","frontend/src/layouts/AppLayout.tsx","frontend/src/pages/SystemSettings.tsx","frontend/src/pages/LabourCareGuide.tsx","frontend/src/pages/OverviewDashboard.tsx","frontend/tests/i18n.test.ts","frontend/tests/appShellRoutes.test.ts","frontend/tests/connectionStatus.test.ts","frontend/tests/offline.test.ts"
+  ],
+  "reports":[
+    "research/STAGE51A_UPDATED_CHALLENGE_REQUIREMENTS_MATRIX.md","research/STAGE51A_NURSE_WORKFLOW_REPORT.md","research/STAGE51A_DASHBOARD_AND_HANDOVER_REPORT.md","research/STAGE51A_MULTILINGUAL_READINESS_REPORT.md","research/STAGE51A_DOWNTIME_AND_ALARM_FATIGUE_REPORT.md","research/STAGE51A_END_TO_END_DEMO_REPORT.md","research/STAGE51A_IMPLEMENTATION_REPORT.md","research/STAGE51A_CONTINUATION_CHECKPOINT.md"
+  ],
+  "generated_build_output":"frontend/dist/",
+  "application_database_modified":false,"git_state_changed":false,"previous_evidence_modified":false
+}

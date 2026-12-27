@@ -1,0 +1,21 @@
+{
+  "contracts": [
+    {
+      "contract": "authorization_and_patient_scope",
+      "status": "PASS"
+    },
+    {
+      "contract": "device_lifecycle",
+      "status": "PASS"
+    },
+    {
+      "contract": "authenticated_principal",
+      "status": "PASS"
+    },
+    {
+      "contract": "session_and_offline_policy",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

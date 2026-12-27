@@ -1,0 +1,829 @@
+{
+  "scope": "new disposable synthetic SQLite DB and new persistent Chromium profile",
+  "project_root": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release",
+  "preservation": {
+    "existing_browser_profile_opened": false,
+    "stage39_uncertain_operations_touched": false,
+    "previous_evidence_overwritten": false,
+    "application_source_modified": false,
+    "protected_database_used": false
+  },
+  "checks": [
+    {
+      "name": "Disposable backend and synthetic baseline created",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Dashboard loads",
+      "result": "PASS",
+      "detail": 200
+    },
+    {
+      "name": "Patient detail contains synthetic case",
+      "result": "PASS",
+      "detail": "Skip to content\nMaternaSense\nRESEARCH PROTOTYPE\n\nWORKSPACE\n\nLabour Dashboard\nPatient Records\nLabour Care Guide\nAlerts & Escalations\nShift Reports\n\nTOOLS\n\nSignal Analysis\nSettings\nHelp & Support\nNot a medical device\nControlled research prototype. Synthetic data only; not clinically validated.\nAI-Assisted Labour Monitoring & Early Warning\nResearch prototype · rule-based review of stored observations · synthetic data only\nPatient workspace\nTue, Dec 15\n09:52 PM\nSelf-declared operator\ndemo_clinician\n"
+    },
+    {
+      "name": "Dashboard, patient list/detail, alerts and handover routes",
+      "result": "PASS",
+      "detail": [
+        {
+          "route": "/",
+          "label": "dashboard",
+          "status": 200,
+          "body_characters": 3934,
+          "loaded": true
+        },
+        {
+          "route": "/patients",
+          "label": "patient registry",
+          "status": 200,
+          "body_characters": 800,
+          "loaded": true
+        },
+        {
+          "route": "/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+          "label": "patient detail",
+          "status": 200,
+          "body_characters": 1807,
+          "loaded": true
+        },
+        {
+          "route": "/alerts",
+          "label": "alerts",
+          "status": 200,
+          "body_characters": 1272,
+          "loaded": true
+        },
+        {
+          "route": "/handover",
+          "label": "handover",
+          "status": 200,
+          "body_characters": 861,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "name": "No application console or request errors during online route regression",
+      "result": "PASS",
+      "detail": {
+        "console_or_page_errors": [],
+        "failed_requests": [],
+        "http_errors": []
+      }
+    },
+    {
+      "name": "Mobile 390px routes have no horizontal overflow",
+      "result": "PASS",
+      "detail": [
+        {
+          "route": "/",
+          "width": 390,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "no_horizontal_overflow": true
+        },
+        {
+          "route": "/patients",
+          "width": 390,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "no_horizontal_overflow": true
+        },
+        {
+          "route": "/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+          "width": 390,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "no_horizontal_overflow": true
+        },
+        {
+          "route": "/alerts",
+          "width": 390,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "no_horizontal_overflow": true
+        },
+        {
+          "route": "/handover",
+          "width": 390,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "no_horizontal_overflow": true
+        }
+      ]
+    },
+    {
+      "name": "Two synthetic observations persisted locally while browser offline",
+      "result": "PASS",
+      "detail": {
+        "operation_ids": [
+          "op-78d9881e-ceba-4e98-9175-89ebb6d53439",
+          "op-89ae39a1-af50-4177-84f8-fae8e6e64583"
+        ],
+        "outbox_count": 2,
+        "observation_queue_count": 2
+      }
+    },
+    {
+      "name": "Pending operations survive browser close/reopen and offline reload",
+      "result": "PASS",
+      "detail": {
+        "before": [
+          "op-78d9881e-ceba-4e98-9175-89ebb6d53439",
+          "op-89ae39a1-af50-4177-84f8-fae8e6e64583"
+        ],
+        "after": [
+          "op-78d9881e-ceba-4e98-9175-89ebb6d53439",
+          "op-89ae39a1-af50-4177-84f8-fae8e6e64583"
+        ],
+        "service_worker_controlled": true
+      }
+    },
+    {
+      "name": "Online browser with unavailable backend is not shown as healthy",
+      "result": "PASS",
+      "detail": "Backend unavailable"
+    },
+    {
+      "name": "Synchronizing status is shown while the backend request is in flight",
+      "result": "PASS",
+      "detail": {
+        "data_state": "syncing",
+        "text": "Synchronising"
+      }
+    },
+    {
+      "name": "First sync response was dropped after backend committed the batch",
+      "result": "PASS",
+      "detail": {
+        "request_ids": [
+          "op-78d9881e-ceba-4e98-9175-89ebb6d53439",
+          "op-89ae39a1-af50-4177-84f8-fae8e6e64583"
+        ],
+        "response_summary": {
+          "applied": 2
+        },
+        "statuses": [
+          "applied",
+          "applied"
+        ]
+      }
+    },
+    {
+      "name": "Retry reused an original operation ID and returned its duplicate receipt",
+      "result": "PASS",
+      "detail": {
+        "first_request_ids": [
+          "op-78d9881e-ceba-4e98-9175-89ebb6d53439",
+          "op-89ae39a1-af50-4177-84f8-fae8e6e64583"
+        ],
+        "retry_request_ids": [
+          "op-78d9881e-ceba-4e98-9175-89ebb6d53439",
+          "op-89ae39a1-af50-4177-84f8-fae8e6e64583"
+        ],
+        "retry_summary": {
+          "duplicate": 2
+        },
+        "retry_statuses": [
+          "duplicate",
+          "duplicate"
+        ]
+      }
+    },
+    {
+      "name": "Permanent rejection remains visible for review",
+      "result": "PASS",
+      "detail": {
+        "key": "op-5213a752-5815-4fa5-bd9e-6ff7575c8d79",
+        "op_type": "observation.create",
+        "queued_at": "2026-12-15T16:22:56.464Z",
+        "payload_version": 1,
+        "locally_created_at": "2026-12-15T16:22:56.464Z",
+        "synthetic": true,
+        "payload": {
+          "recorded_at": "2026-12-15T16:22:00.000Z",
+          "fetal_heart_rate": 300,
+          "maternal_pulse": 85,
+          "systolic_bp": 118,
+          "diastolic_bp": 76,
+          "temperature_c": null,
+          "contractions_per_10min": null,
+          "contraction_duration_sec": null,
+          "cervical_dilation_cm": null,
+          "amniotic_fluid": "clear",
+          "maternal_symptoms": [],
+          "clinician_notes": "Synthetic Stage39A permanent rejection",
+          "recorded_by": "demo_clinician",
+          "allow_warnings": false,
+          "is_synthetic": true,
+          "patient_id": "6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b"
+        },
+        "label": "Synthetic observation for MS-STAGE39A-BD97ACEC",
+        "patient_id": "6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+        "patient_identifier": "MS-STAGE39A-BD97ACEC",
+        "state": "rejected",
+        "attempts": 1,
+        "next_attempt_at": null,
+        "last_error": "Observation rejected by clinical data validation service.",
+        "server_result": {
+          "client_op_id": "op-5213a752-5815-4fa5-bd9e-6ff7575c8d79",
+          "status": "rejected",
+          "detail": "Observation rejected by clinical data validation service.",
+          "validation": {
+            "is_valid": false,
+            "status": "rejected",
+            "errors": [
+              {
+                "field": "fetal_heart_rate",
+                "code": "IMPOSSIBLE_FHR",
+                "reason": "Fetal heart rate 300 bpm is outside physically plausible bounds (40–240 bpm).",
+                "suggested_correction": "Re-measure fetal heart rate and enter a value within 40–240 bpm."
+              }
+            ],
+            "warnings": []
+          },
+          "received_at": "2026-12-15T16:22:56.962821+00:00"
+        }
+      }
+    },
+    {
+      "name": "Changed-payload conflict remains visible for review",
+      "result": "PASS",
+      "detail": {
+        "key": "op-6170cee0-d6fb-4d2b-9d7d-876a27f4c698",
+        "op_type": "observation.create",
+        "queued_at": "2026-12-15T16:22:56.663Z",
+        "payload_version": 1,
+        "locally_created_at": "2026-12-15T16:22:56.663Z",
+        "synthetic": true,
+        "payload": {
+          "recorded_at": "2026-12-15T16:22:00.000Z",
+          "fetal_heart_rate": 137,
+          "maternal_pulse": 83,
+          "systolic_bp": 118,
+          "diastolic_bp": 76,
+          "temperature_c": null,
+          "contractions_per_10min": null,
+          "contraction_duration_sec": null,
+          "cervical_dilation_cm": null,
+          "amniotic_fluid": "clear",
+          "maternal_symptoms": [],
+          "clinician_notes": "Synthetic Stage39A conflict fixture",
+          "recorded_by": "demo_clinician",
+          "allow_warnings": false,
+          "is_synthetic": true,
+          "patient_id": "6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b"
+        },
+        "label": "Synthetic observation for MS-STAGE39A-BD97ACEC",
+        "patient_id": "6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+        "patient_identifier": "MS-STAGE39A-BD97ACEC",
+        "state": "conflict",
+        "attempts": 1,
+        "next_attempt_at": null,
+        "last_error": "The operation ID was already received with a different payload. Investigate before retrying.",
+        "server_result": {
+          "client_op_id": "op-6170cee0-d6fb-4d2b-9d7d-876a27f4c698",
+          "status": "conflict",
+          "detail": "The operation ID was already received with a different payload. Investigate before retrying.",
+          "original_status": "applied",
+          "payload_mismatch": true
+        }
+      }
+    }
+  ],
+  "screenshots": [
+    "01-dashboard-desktop.png",
+    "02-alerts-desktop.png",
+    "03-handover-desktop.png",
+    "04-offline-pending-locally.png",
+    "05-backend-unavailable.png",
+    "06-synchronizing.png",
+    "07-acknowledged-after-retry.png",
+    "08-unresolved-review-states.png"
+  ],
+  "errors": [
+    "Browser cleanup: Target page, context or browser has been closed"
+  ],
+  "runtime": {
+    "python_database": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage39a-0st4g481\\synthetic.sqlite",
+    "database_outside_project": true,
+    "browser_profile": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage39a-0st4g481\\chromium-profile",
+    "server_pid": 33176,
+    "url": "http://127.0.0.1:52512"
+  },
+  "synthetic_patient": {
+    "id": "6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+    "identifier": "MS-STAGE39A-BD97ACEC",
+    "initial_observations": 1
+  },
+  "service_worker_controlled_before_offline": true,
+  "route_results": [
+    {
+      "route": "/",
+      "label": "dashboard",
+      "status": 200,
+      "body_characters": 3934,
+      "loaded": true
+    },
+    {
+      "route": "/patients",
+      "label": "patient registry",
+      "status": 200,
+      "body_characters": 800,
+      "loaded": true
+    },
+    {
+      "route": "/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+      "label": "patient detail",
+      "status": 200,
+      "body_characters": 1807,
+      "loaded": true
+    },
+    {
+      "route": "/alerts",
+      "label": "alerts",
+      "status": 200,
+      "body_characters": 1272,
+      "loaded": true
+    },
+    {
+      "route": "/handover",
+      "label": "handover",
+      "status": 200,
+      "body_characters": 861,
+      "loaded": true
+    }
+  ],
+  "mobile_layouts": [
+    {
+      "route": "/",
+      "width": 390,
+      "documentWidth": 390,
+      "bodyWidth": 390,
+      "no_horizontal_overflow": true
+    },
+    {
+      "route": "/patients",
+      "width": 390,
+      "documentWidth": 390,
+      "bodyWidth": 390,
+      "no_horizontal_overflow": true
+    },
+    {
+      "route": "/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+      "width": 390,
+      "documentWidth": 390,
+      "bodyWidth": 390,
+      "no_horizontal_overflow": true
+    },
+    {
+      "route": "/alerts",
+      "width": 390,
+      "documentWidth": 390,
+      "bodyWidth": 390,
+      "no_horizontal_overflow": true
+    },
+    {
+      "route": "/handover",
+      "width": 390,
+      "documentWidth": 390,
+      "bodyWidth": 390,
+      "no_horizontal_overflow": true
+    }
+  ],
+  "offline_queue": {
+    "operation_ids": [
+      "op-78d9881e-ceba-4e98-9175-89ebb6d53439",
+      "op-89ae39a1-af50-4177-84f8-fae8e6e64583"
+    ],
+    "payloads": [
+      {
+        "key": "op-78d9881e-ceba-4e98-9175-89ebb6d53439",
+        "fetal_heart_rate": 138,
+        "synthetic": true
+      },
+      {
+        "key": "op-89ae39a1-af50-4177-84f8-fae8e6e64583",
+        "fetal_heart_rate": 142,
+        "synthetic": true
+      }
+    ],
+    "outbox_count": 2,
+    "observation_queue_count": 2
+  },
+  "browser_reopen": {
+    "operation_ids_before": [
+      "op-78d9881e-ceba-4e98-9175-89ebb6d53439",
+      "op-89ae39a1-af50-4177-84f8-fae8e6e64583"
+    ],
+    "operation_ids_after": [
+      "op-78d9881e-ceba-4e98-9175-89ebb6d53439",
+      "op-89ae39a1-af50-4177-84f8-fae8e6e64583"
+    ]
+  },
+  "backend_unavailable_status": "Backend unavailable",
+  "synchronizing_status": {
+    "data_state": "syncing",
+    "text": "Synchronising"
+  },
+  "lost_response_recovery": [
+    {
+      "request_ids": [
+        "op-78d9881e-ceba-4e98-9175-89ebb6d53439",
+        "op-89ae39a1-af50-4177-84f8-fae8e6e64583"
+      ],
+      "summary": {
+        "applied": 2
+      },
+      "statuses": [
+        "applied",
+        "applied"
+      ],
+      "response_dropped": true
+    },
+    {
+      "request_ids": [
+        "op-78d9881e-ceba-4e98-9175-89ebb6d53439",
+        "op-89ae39a1-af50-4177-84f8-fae8e6e64583"
+      ],
+      "summary": {
+        "duplicate": 2
+      },
+      "statuses": [
+        "duplicate",
+        "duplicate"
+      ],
+      "response_dropped": false
+    }
+  ],
+  "post_retry_server_counts": {
+    "engine": "sqlite",
+    "file_name": "synthetic.sqlite",
+    "protected_incident_database": false,
+    "patients": 1,
+    "observations": 3,
+    "alerts": 2,
+    "demo_dataset": null
+  },
+  "rejected_operation_id": "op-5213a752-5815-4fa5-bd9e-6ff7575c8d79",
+  "conflict_seed": {
+    "local_operation_id": "op-6170cee0-d6fb-4d2b-9d7d-876a27f4c698",
+    "local_fetal_heart_rate": 137,
+    "server_seed_fetal_heart_rate": 139,
+    "response": {
+      "server_time": "2026-12-15T16:22:56.735645+00:00",
+      "summary": {
+        "applied": 1
+      },
+      "results": [
+        {
+          "client_op_id": "op-6170cee0-d6fb-4d2b-9d7d-876a27f4c698",
+          "status": "applied",
+          "detail": "Observation recorded.",
+          "observation_id": "a01881be-2627-4600-a857-6172f246eb07",
+          "patient_id": "6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+          "generated_alert_ids": [],
+          "received_at": "2026-12-15T16:22:56.723273+00:00"
+        }
+      ]
+    }
+  },
+  "review_states": {
+    "rejected": {
+      "operation_id": "op-5213a752-5815-4fa5-bd9e-6ff7575c8d79",
+      "retained": true,
+      "state": "rejected",
+      "reason": "Observation rejected by clinical data validation service."
+    },
+    "conflict": {
+      "operation_id": "op-6170cee0-d6fb-4d2b-9d7d-876a27f4c698",
+      "retained": true,
+      "state": "conflict",
+      "reason": "The operation ID was already received with a different payload. Investigate before retrying."
+    }
+  },
+  "server_counts_before_shutdown": {
+    "engine": "sqlite",
+    "file_name": "synthetic.sqlite",
+    "protected_incident_database": false,
+    "patients": 1,
+    "observations": 4,
+    "alerts": 2,
+    "demo_dataset": null
+  },
+  "browser_error_summary": [
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "kind": "console",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    }
+  ],
+  "expected_request_failures": [
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b/observations",
+      "failure": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+      "failure": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients?status=active",
+      "failure": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b/observations",
+      "failure": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+      "failure": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients?status=active",
+      "failure": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients?status=active",
+      "failure": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/health",
+      "failure": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients?status=active",
+      "failure": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+      "failure": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/health",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/dashboard",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/alerts?status=active",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/health",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/handovers",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/signals",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/sync/batch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/sync/batch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/sync/batch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/settings",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/system/info",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/audit?limit=25",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients?status=active",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/health",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients?status=active",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b/observations",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients?status=active",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b/observations",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:52512/api/v1/patients?status=active",
+      "failure": "net::ERR_FAILED"
+    }
+  ],
+  "http_error_responses": [],
+  "availability_block_requests": [
+    "http://127.0.0.1:52512/api/v1/health",
+    "http://127.0.0.1:52512/api/v1/dashboard",
+    "http://127.0.0.1:52512/api/v1/alerts?status=active",
+    "http://127.0.0.1:52512/api/v1/health",
+    "http://127.0.0.1:52512/api/v1/handovers",
+    "http://127.0.0.1:52512/api/v1/signals",
+    "http://127.0.0.1:52512/api/v1/settings",
+    "http://127.0.0.1:52512/api/v1/system/info",
+    "http://127.0.0.1:52512/api/v1/audit?limit=25",
+    "http://127.0.0.1:52512/api/v1/patients?status=active",
+    "http://127.0.0.1:52512/api/v1/health",
+    "http://127.0.0.1:52512/api/v1/patients?status=active",
+    "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+    "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b/observations",
+    "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+    "http://127.0.0.1:52512/api/v1/patients?status=active",
+    "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b/observations",
+    "http://127.0.0.1:52512/api/v1/patients/6ef52fc3-fb4e-4c6d-bc2d-aa96fad9cd4b",
+    "http://127.0.0.1:52512/api/v1/patients?status=active"
+  ],
+  "overall_browser_result": "passed",
+  "sqlite_integrity": {
+    "counts": {
+      "patients": 1,
+      "observations": 4,
+      "sync_receipts": 3
+    },
+    "integrity_check": "ok",
+    "foreign_key_check": []
+  },
+  "failure": null,
+  "run_evidence_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\research\\stage39a_integration_evidence\\run-cc142882",
+  "sync_requests": [
+    {
+      "ids": [
+        "op-78d9881e-ceba-4e98-9175-89ebb6d53439",
+        "op-89ae39a1-af50-4177-84f8-fae8e6e64583"
+      ],
+      "summary": {
+        "applied": 2
+      },
+      "statuses": [
+        "applied",
+        "applied"
+      ],
+      "response_dropped": true
+    },
+    {
+      "ids": [
+        "op-78d9881e-ceba-4e98-9175-89ebb6d53439",
+        "op-89ae39a1-af50-4177-84f8-fae8e6e64583"
+      ],
+      "summary": {
+        "duplicate": 2
+      },
+      "statuses": [
+        "duplicate",
+        "duplicate"
+      ],
+      "response_dropped": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "application_database_opened": false,
+  "application_source_modified": false,
+  "browser_state_accessed": false,
+  "database_schema_or_configuration_modified": false,
+  "dependency_manifests_modified": false,
+  "deployment_configuration_modified": false,
+  "designation": "synthetic-only",
+  "existing_files_modified": [],
+  "existing_upload_directory_read": false,
+  "files_added": [
+    "backend/tests/stage47a/conftest.py",
+    "backend/tests/stage47a/test_stage47a_upload_manifest.py",
+    "research/STAGE47A_UPLOAD_MANIFEST_CONSISTENCY_REPORT.md",
+    "research/stage47a_upload_manifest_evidence/README.md"
+  ],
+  "git_commands_run": false,
+  "prior_evidence_modified": false,
+  "stage": "Stage47A"
+}

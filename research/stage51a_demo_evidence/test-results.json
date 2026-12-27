@@ -1,0 +1,6 @@
+{
+  "backend_focused":{"command":"& '.\\.venv\\Scripts\\python.exe' -m pytest -q -c backend\\pytest.ini backend\\tests\\test_alert_and_handover_lifecycle.py backend\\tests\\test_api.py backend\\tests\\test_offline_sync.py","exit_code":0,"passed":46,"failed":0,"skipped":0,"warning":"one Starlette/httpx deprecation warning"},
+  "frontend":{"command":"npm test -- --reporter=dot","exit_code":0,"test_files":9,"passed":100,"failed":0,"skipped":0},
+  "frontend_build":{"command":"npm run build","exit_code":0,"typescript":"passed","vite":"passed","warnings":["Zod PURE-comment warnings","bundle-size warning"]},
+  "deterministic_browser_run":{"run":false,"limitation":"No new server-backed browser process was started; existing synthetic frontend/backend tests and source checks cover the current workflow."}
+}

@@ -1,0 +1,25 @@
+{
+  "fixtures": [
+    {
+      "designation": "synthetic-only",
+      "fixture": "synthetic-principal",
+      "subject": "synthetic-staff-01"
+    },
+    {
+      "designation": "synthetic-only",
+      "device": "synthetic-device-01",
+      "fixture": "synthetic-device"
+    },
+    {
+      "designation": "synthetic-only",
+      "fixture": "synthetic-session",
+      "session": "synthetic-session-01"
+    },
+    {
+      "designation": "synthetic-only",
+      "event": "synthetic-audit-01",
+      "fixture": "synthetic-audit-event"
+    }
+  ],
+  "status": "PASS"
+}

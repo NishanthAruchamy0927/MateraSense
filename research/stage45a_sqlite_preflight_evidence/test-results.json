@@ -1,0 +1,91 @@
+{
+  "stage": "Stage45A",
+  "designation": "synthetic-only",
+  "command": "& 'C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\.venv\\Scripts\\python.exe' -m pytest -q --tb=short -c 'C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\backend\\pytest.ini' --confcutdir='C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\backend\\tests\\stage45a' 'C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\backend\\tests\\stage45a\\test_stage45a_sqlite_preflight.py'",
+  "working_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release",
+  "exit_code": 0,
+  "duration_seconds": 1.21,
+  "passed": 17,
+  "failed": 0,
+  "skipped": 0,
+  "application_test_suite_run": false,
+  "existing_backend_conftest_loaded": false,
+  "preliminary_invocation": {
+    "command": "& '.\\.venv\\Scripts\\python.exe' -m pytest -q --tb=short -c backend\\pytest.ini --confcutdir=backend\\tests\\stage45a backend\\tests\\stage45a\\test_stage45a_sqlite_preflight.py",
+    "exit_code": 1,
+    "result": "PowerShell could not resolve the relative interpreter path because the shell was not in the project directory; pytest did not start and no tests ran.",
+    "counted_as_test_run": false
+  },
+  "authoritative_capability_results": "capability-results-final-verified-17.json",
+  "test_results": [
+    {
+      "test": "test_environment_and_sqlite_build_capabilities",
+      "result": "PASS"
+    },
+    {
+      "test": "test_temp_root_is_new_isolated_and_not_a_reparse_point",
+      "result": "PASS"
+    },
+    {
+      "test": "test_project_database_and_protected_paths_are_rejected_before_open",
+      "result": "PASS — refused project-contained application database and protected-path placeholder before any SQLite connection call"
+    },
+    {
+      "test": "test_interrupted_child_setup_is_retained_until_owned_run_teardown",
+      "result": "PASS — partial synthetic child setup was retained without its own owner marker; final parent cleanup remained ownership-checked"
+    },
+    {
+      "test": "test_filesystem_create_write_read_and_same_directory_rename",
+      "result": "PASS"
+    },
+    {
+      "test": "test_disposable_same_directory_replace_semantics",
+      "result": "PASS"
+    },
+    {
+      "test": "test_name_collision_does_not_overwrite_existing_synthetic_sentinel",
+      "result": "PASS"
+    },
+    {
+      "test": "test_temporary_run_path_collision_is_rejected_without_reuse",
+      "result": "PASS"
+    },
+    {
+      "test": "test_file_creation_failure_fails_without_fallback",
+      "result": "PASS — injected PermissionError; no OS ACL changes"
+    },
+    {
+      "test": "test_file_write_failure_propagates_without_success_shaped_fallback",
+      "result": "PASS — injected OSError; no OS ACL changes"
+    },
+    {
+      "test": "test_replace_failure_preserves_both_disposable_inputs",
+      "result": "PASS — injected PermissionError"
+    },
+    {
+      "test": "test_disposable_sqlite_database_wal_integrity_and_foreign_keys",
+      "result": "PASS — synthetic row reopened; integrity_check=ok; foreign_key_check empty; WAL/SHM visible and contained"
+    },
+    {
+      "test": "test_sqlite_backup_api_copies_only_disposable_database",
+      "result": "PASS — new destination received synthetic row and passed integrity/foreign-key checks"
+    },
+    {
+      "test": "test_sqlite_open_failure_and_backup_api_failure_are_explicit",
+      "result": "PASS — missing-parent DB open and closed-destination backup failed explicitly"
+    },
+    {
+      "test": "test_incomplete_disposable_destination_and_integrity_failure_fail_closed",
+      "result": "PASS — missing synthetic schema rejected; non-ok integrity result rejected by injection"
+    },
+    {
+      "test": "test_cleanup_refuses_uncertain_ownership_and_preserves_sentinel",
+      "result": "PASS — actual cleanup helper refused a direct temp root with temporarily unavailable ownership marker; sentinel unchanged; marker restored before verified cleanup"
+    },
+    {
+      "test": "test_cleanup_failure_is_reported_then_owned_retry_succeeds",
+      "result": "PASS — injected cleanup error retained owned root; explicit verified retry removed it"
+    }
+  ],
+  "test_scope_note": "The existing backend pytest.ini was used. --confcutdir limits conftest loading to the dedicated Stage45A test directory so the general application conftest does not allocate or configure additional application test paths."
+}

@@ -1,0 +1,14 @@
+{
+  "application_database_opened": false,
+  "application_server_started": false,
+  "browser_state_accessed": false,
+  "cleanup_status": "PASS",
+  "created_at_utc": "2026-12-15T18:47:41.643572+00:00",
+  "designation": "synthetic-only",
+  "evidence_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\research\\stage48b_synthetic_security_evidence\\run-8c3c6168-ff81-4182-8a41-963ef0048d0b",
+  "real_credentials_generated": false,
+  "resolved_temporary_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage48b-8c3c6168-ff81-4182-8a41-963ef0048d0b",
+  "run_id": "8c3c6168-ff81-4182-8a41-963ef0048d0b",
+  "stage": "Stage48B",
+  "teardown_outcome": "PASS"
+}

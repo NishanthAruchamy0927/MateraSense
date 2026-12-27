@@ -1,0 +1,87 @@
+{
+  "environment": {
+    "browser": "Chromium controlled browser session",
+    "base_url": "http://127.0.0.1:8001",
+    "backend_bind": "127.0.0.1",
+    "database": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage39-sync-e2e-final2\\stage39-edge-final2.db",
+    "database_disposable": true,
+    "synthetic_data_only": true,
+    "browser_storage_reset_before_flow": false,
+    "browser_storage_limitation": "Two pending synthetic operations were present when the queue was inspected; their creation provenance is not established by this stage."
+  },
+  "observed_flow": {
+    "api_disconnect": "API routes were blocked while the browser remained online.",
+    "page_reload_with_pending_work": {
+      "observed": true,
+      "pending_synthetic_operations": [
+        {
+          "client_op_id": "op-db43b930-6913-4137-a13a-fdb35d8d3bb3",
+          "fetal_heart_rate": 132,
+          "server_status": "applied",
+          "observation_id": "3393b33b-1518-4c25-b6ef-97a6e6fd08e9",
+          "received_at": "2026-12-15T14:33:35.908023+00:00"
+        },
+        {
+          "client_op_id": "op-45f8fcf3-034b-4e05-a7df-8438e4db2f56",
+          "fetal_heart_rate": 134,
+          "server_status": "applied",
+          "observation_id": "cb2c1da5-e79e-4183-bd25-212331f2722a",
+          "received_at": "2026-12-15T14:33:47.735747+00:00"
+        }
+      ],
+      "post_reload_state": "Both records remained in the local outbox and were later acknowledged."
+    },
+    "additional_offline_synthetic_operations": [
+      {
+        "client_op_id": "op-0b2ab9ce-b873-465a-aa5d-51701d724435",
+        "fetal_heart_rate": 136,
+        "server_status": "applied",
+        "observation_id": "4f0dd7a2-e6d8-4cd4-8bb4-5aa1ff446aeb",
+        "received_at": "2026-12-15T14:35:25.275526+00:00"
+      },
+      {
+        "client_op_id": "op-f14d1632-3279-4e7b-bb70-7aca4e94f02a",
+        "fetal_heart_rate": 138,
+        "server_status": "applied",
+        "observation_id": "657196f9-8964-40bd-a7a0-a35f54335c0f",
+        "received_at": "2026-12-15T14:36:06.740549+00:00"
+      }
+    ],
+    "lost_response_recovery": {
+      "method": "In-page fetch wrapper received the real server response and then rejected it to the application, simulating a lost browser response after commit.",
+      "first_request": {
+        "http_status": 200,
+        "client_op_id": "op-f14d1632-3279-4e7b-bb70-7aca4e94f02a",
+        "status": "applied",
+        "observation_id": "657196f9-8964-40bd-a7a0-a35f54335c0f",
+        "received_at": "2026-12-15T14:36:06.740549+00:00"
+      },
+      "retry": {
+        "http_status": 200,
+        "client_op_id": "op-f14d1632-3279-4e7b-bb70-7aca4e94f02a",
+        "status": "duplicate",
+        "original_status": "applied",
+        "observation_id": "657196f9-8964-40bd-a7a0-a35f54335c0f",
+        "received_at": "2026-12-15T14:36:06.740549+00:00"
+      },
+      "same_operation_id_and_receipt_reused": true
+    },
+    "final_state": {
+      "ui_pending_locally": 0,
+      "ui_acknowledged_by_server": 4,
+      "ui_needing_review": 0,
+      "sqlite_patients": 1,
+      "sqlite_observations": 4,
+      "sqlite_sync_receipts": 4,
+      "one_receipt_per_operation": true,
+      "retry_created_another_observation": false
+    }
+  },
+  "limitations": [
+    "The browser origin was not reset before the flow; initial pending operation provenance is unknown.",
+    "API blocking was simulated; the browser remained online.",
+    "The response loss was simulated in the page fetch wrapper, not by physical network interruption.",
+    "A page reload was tested, not a full browser process close and reopen.",
+    "No screenshot file was created or overwritten."
+  ]
+}

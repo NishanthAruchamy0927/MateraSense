@@ -1,0 +1,9 @@
+{
+  "app": "MaternaSense AI",
+  "database_connected": true,
+  "patient_count": 10,
+  "prototype_notice": "Research prototype \u2014 not for clinical decision-making.",
+  "status": "ok",
+  "timestamp": "2026-12-14T16:33:41.517665+00:00",
+  "version": "1.0.0-research-prototype"
+}

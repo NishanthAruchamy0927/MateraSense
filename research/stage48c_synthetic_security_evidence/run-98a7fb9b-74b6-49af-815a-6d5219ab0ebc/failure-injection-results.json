@@ -1,0 +1,65 @@
+{
+  "cases": [
+    {
+      "audit_created": true,
+      "case": "provider_timeout",
+      "protected_action_executed": false,
+      "status": "PASS"
+    },
+    {
+      "audit_created": true,
+      "case": "provider_exception",
+      "protected_action_executed": false,
+      "status": "PASS"
+    },
+    {
+      "audit_created": true,
+      "case": "malformed_response",
+      "protected_action_executed": false,
+      "status": "PASS"
+    },
+    {
+      "audit_created": true,
+      "case": "revocation_lookup_failure",
+      "protected_action_executed": false,
+      "status": "PASS"
+    },
+    {
+      "audit_created": true,
+      "case": "clock_drift",
+      "protected_action_executed": false,
+      "status": "PASS"
+    },
+    {
+      "audit_created": true,
+      "case": "invalid_offline_lease",
+      "protected_action_executed": false,
+      "status": "PASS"
+    },
+    {
+      "audit_created": true,
+      "case": "invalid_device_state",
+      "protected_action_executed": false,
+      "status": "PASS"
+    },
+    {
+      "audit_created": true,
+      "case": "scope_mismatch",
+      "protected_action_executed": false,
+      "status": "PASS"
+    },
+    {
+      "audit_created": false,
+      "case": "audit_serialization_failure",
+      "protected_action_executed": false,
+      "status": "PASS"
+    },
+    {
+      "audit_created": false,
+      "case": "duplicate_request_identifier",
+      "protected_action_executed": false,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

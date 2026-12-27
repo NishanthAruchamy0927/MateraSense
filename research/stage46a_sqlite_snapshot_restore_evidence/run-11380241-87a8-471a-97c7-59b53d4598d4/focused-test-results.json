@@ -1,0 +1,43 @@
+{
+  "application_database_opened": false,
+  "application_server_started": false,
+  "browser_state_accessed": false,
+  "command": "Set-Location 'C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release'; & '.\\.venv\\Scripts\\python.exe' -m pytest -q -c backend\\pytest.ini --confcutdir=backend\\tests\\stage46a backend\\tests\\stage46a\\test_stage46a_sqlite_snapshot_restore.py",
+  "concurrent_snapshot_consistency": "NOT TESTED",
+  "designation": "synthetic-only",
+  "duration_seconds": 1.367801,
+  "exit_code": 0,
+  "failed": 0,
+  "passed": 5,
+  "skipped": 0,
+  "stage": "Stage46A",
+  "status": "PASS",
+  "tests": [
+    {
+      "duration_seconds": 0.234018,
+      "outcome": "passed",
+      "test": "tests/stage46a/test_stage46a_sqlite_snapshot_restore.py::test_quiescent_snapshot_and_restore_match_manifest"
+    },
+    {
+      "duration_seconds": 0.195218,
+      "outcome": "passed",
+      "test": "tests/stage46a/test_stage46a_sqlite_snapshot_restore.py::test_snapshot_failure_matrix_fails_closed"
+    },
+    {
+      "duration_seconds": 0.355453,
+      "outcome": "passed",
+      "test": "tests/stage46a/test_stage46a_sqlite_snapshot_restore.py::test_restore_failure_matrix_fails_closed"
+    },
+    {
+      "duration_seconds": 0.402084,
+      "outcome": "passed",
+      "test": "tests/stage46a/test_stage46a_sqlite_snapshot_restore.py::test_interrupted_snapshot_and_restore_operations_are_not_accepted_early"
+    },
+    {
+      "duration_seconds": 0.055347,
+      "outcome": "passed",
+      "test": "tests/stage46a/test_stage46a_sqlite_snapshot_restore.py::test_cleanup_ownership_and_retry_fail_closed"
+    }
+  ],
+  "working_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release"
+}

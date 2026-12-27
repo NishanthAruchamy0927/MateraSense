@@ -1,0 +1,20 @@
+# NOTE: this Docker configuration was written for the completion pass but could NOT be executed in the
+# build environment (no Docker available). Treat it as UNVERIFIED until you run `docker compose up`.
+services:
+  maternasense:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      APP_ENV: demo
+      DATABASE_URL: sqlite:////data/maternasense_demo.db
+      UPLOAD_DIR: /data/uploads/signals
+      # Optional shared access token (see docs/SECURITY_AND_PRIVACY.md):
+      # API_ACCESS_TOKEN: "set-a-long-random-value"
+      # Ward assistant: read from your shell or a git-ignored .env file next to this one. Empty = off.
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    volumes:
+      - maternasense_data:/data
+
+volumes:
+  maternasense_data:

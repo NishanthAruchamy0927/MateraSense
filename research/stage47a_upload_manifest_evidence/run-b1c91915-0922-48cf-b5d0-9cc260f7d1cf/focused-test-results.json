@@ -1,0 +1,41 @@
+{
+  "application_database_opened": false,
+  "application_server_started": false,
+  "browser_state_accessed": false,
+  "command": "& '.\\.venv\\Scripts\\python.exe' -m pytest -q -c backend\\pytest.ini --confcutdir=backend\\tests\\stage47a backend\\tests\\stage47a\\test_stage47a_upload_manifest.py",
+  "designation": "synthetic-only",
+  "exit_code": 1,
+  "failed": 3,
+  "passed": 2,
+  "skipped": 0,
+  "stage": "Stage47A",
+  "status": "FAIL",
+  "tests": [
+    {
+      "duration_seconds": 0.16142340000078548,
+      "outcome": "passed",
+      "test": "tests/stage47a/test_stage47a_upload_manifest.py::test_consistent_upload_database_manifest"
+    },
+    {
+      "duration_seconds": 0.02429610000399407,
+      "outcome": "failed",
+      "test": "tests/stage47a/test_stage47a_upload_manifest.py::test_manifest_failures_fail_closed"
+    },
+    {
+      "duration_seconds": 0.14154749999579508,
+      "outcome": "failed",
+      "test": "tests/stage47a/test_stage47a_upload_manifest.py::test_cross_resource_failures_are_explicit"
+    },
+    {
+      "duration_seconds": 0.0010023999930126593,
+      "outcome": "failed",
+      "test": "tests/stage47a/test_stage47a_upload_manifest.py::test_database_and_file_write_failures"
+    },
+    {
+      "duration_seconds": 0.05610020000312943,
+      "outcome": "passed",
+      "test": "tests/stage47a/test_stage47a_upload_manifest.py::test_cleanup_ownership_and_retry_fail_closed"
+    }
+  ],
+  "working_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release"
+}

@@ -1,0 +1,7 @@
+Stage53A evidence manifest
+Run database: maternasense-stage53a-c955751e-5a2b-4fbb-bc14-2ce9a5fc1fb6/e2e_demo.db
+Browser result: 58/58 checks passed
+Incident fingerprint before/after: 0/0
+Final synthetic counts: 11 patients, 24 observations, 13 alerts, 1 follow-up task, 3 handovers, 2 uploaded signals
+
+Evidence includes browser-run-output.txt and fresh PNG screenshots for dashboard, task workflow, CTG, alerts, handovers, offline, sync, conflict and settings.

@@ -1,0 +1,69 @@
+{
+  "cases": {
+    "snapshot.backup_api_exception": {
+      "closed_destination_rejected": true,
+      "status": "PASS"
+    },
+    "snapshot.busy_locked_database": {
+      "reason": "A deterministic lock busy response was not safely reproducible without weakening snapshot isolation.",
+      "status": "NOT TESTED"
+    },
+    "snapshot.controlled_backup_interruption": {
+      "partial_snapshot_rejected": true,
+      "status": "PASS"
+    },
+    "snapshot.destination_collision": {
+      "existing_synthetic_sentinel_unchanged": true,
+      "status": "PASS"
+    },
+    "snapshot.destination_outside_owned_root": {
+      "rejected_before_open": true,
+      "status": "PASS"
+    },
+    "snapshot.foreign_key_verification_failure": {
+      "reason": "No synthetic orphan was introduced because it could obscure the concurrent experiment.",
+      "status": "NOT TESTED"
+    },
+    "snapshot.incomplete_snapshot": {
+      "empty_schema_rejected": true,
+      "status": "PASS"
+    },
+    "snapshot.integrity_verification_failure": {
+      "reason": "Physical corruption was not used; no synthetic integrity corruption method was available in this focused run.",
+      "status": "NOT TESTED"
+    },
+    "source_after_failures": {
+      "expected_batch_count": 1,
+      "source_logically_consistent": true,
+      "status": "PASS"
+    },
+    "writer.exception_during_transaction": {
+      "partial_batch_rolled_back": true,
+      "source_batch_count": 0,
+      "status": "PASS"
+    },
+    "writer.rollback_before_commit": {
+      "partial_batch_rolled_back": true,
+      "source_batch_count": 0,
+      "status": "PASS"
+    }
+  },
+  "cleanup_cases": {
+    "cleanup_failure_then_verified_retry": {
+      "first_failure_reported": true,
+      "ownership_revalidated": true,
+      "retry_removed_root": true,
+      "status": "PASS"
+    },
+    "uncertain_ownership_blocks_cleanup": {
+      "sentinel_sha256": "943cb67cd3de379ad27d4ee280ac5e74390758b4375a8f8dea8db758b5d9f00f",
+      "sentinel_unchanged": true,
+      "status": "PASS"
+    },
+    "verified_primary_root_cleanup": {
+      "run_id": "7cd4680c-c6e5-4860-a735-0c300990f830",
+      "status": "PENDING"
+    }
+  },
+  "status": "PASS WITH NOT TESTED MARKERS"
+}

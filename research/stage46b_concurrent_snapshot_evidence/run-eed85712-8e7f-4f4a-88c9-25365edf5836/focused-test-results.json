@@ -1,0 +1,36 @@
+{
+  "application_database_opened": false,
+  "application_server_started": false,
+  "browser_state_accessed": false,
+  "command": "& '.\\.venv\\Scripts\\python.exe' -m pytest -q -c backend\\pytest.ini --confcutdir=backend\\tests\\stage46b backend\\tests\\stage46b\\test_stage46b_concurrent_snapshot.py",
+  "designation": "synthetic-only",
+  "exit_code": 0,
+  "failed": 0,
+  "passed": 4,
+  "skipped": 0,
+  "stage": "Stage46B",
+  "status": "PASS",
+  "tests": [
+    {
+      "duration_seconds": 0.7634016999945743,
+      "outcome": "passed",
+      "test": "tests/stage46b/test_stage46b_concurrent_snapshot.py::test_multiple_concurrent_snapshot_repetitions"
+    },
+    {
+      "duration_seconds": 0.04503010000917129,
+      "outcome": "passed",
+      "test": "tests/stage46b/test_stage46b_concurrent_snapshot.py::test_writer_transaction_failures_preserve_complete_source"
+    },
+    {
+      "duration_seconds": 0.07871780000277795,
+      "outcome": "passed",
+      "test": "tests/stage46b/test_stage46b_concurrent_snapshot.py::test_snapshot_failure_matrix_fails_closed"
+    },
+    {
+      "duration_seconds": 0.044161400001030415,
+      "outcome": "passed",
+      "test": "tests/stage46b/test_stage46b_concurrent_snapshot.py::test_cleanup_ownership_and_retry_fail_closed"
+    }
+  ],
+  "working_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release"
+}

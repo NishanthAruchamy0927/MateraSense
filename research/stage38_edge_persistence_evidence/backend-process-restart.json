@@ -1,0 +1,46 @@
+{
+  "scenario": "synthetic request committed, response dropped, process restarted, same ID replayed",
+  "database_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage38-edge-evidence-rerun-20261215\\test_committed_operation_repla0\\stage38-restart.db",
+  "database_sha256": "70032B74D2556938D51C25A349ABB2A741439A6BCA1225E7813DBA2F7279B9E0",
+  "database_disposable_and_outside_project": true,
+  "backend_launches": 2,
+  "response_dropped_after_backend_completion": true,
+  "receipt_present_before_restart": true,
+  "initial_record_counts": {
+    "patients": 0,
+    "observations": 0,
+    "alerts": 0,
+    "handovers": 0,
+    "sync_receipts": 0
+  },
+  "first_receipt": {
+    "status": "applied",
+    "observation_id": "feac035f-83e0-4b4c-8704-3fc8929b5316",
+    "received_at": "2026-12-15T13:54:09.242419+00:00"
+  },
+  "replay": {
+    "http_status": 200,
+    "status": "duplicate",
+    "observation_id": "feac035f-83e0-4b4c-8704-3fc8929b5316",
+    "received_at": "2026-12-15T13:54:09.242419+00:00"
+  },
+  "persisted_observation": {
+    "id": "feac035f-83e0-4b4c-8704-3fc8929b5316",
+    "patient_id": "7bd3d3a5-03c0-4b43-bc89-8823184bbb5c",
+    "fetal_heart_rate": 140
+  },
+  "record_counts_after_replay": {
+    "patients": 1,
+    "observations": 1,
+    "alerts": 1,
+    "handovers": 0,
+    "sync_receipts": 1
+  },
+  "sqlite_wal_checkpoint": [
+    0,
+    138,
+    138
+  ],
+  "sqlite_integrity_check": "ok",
+  "sqlite_foreign_key_violations": []
+}

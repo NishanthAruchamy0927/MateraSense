@@ -1,0 +1,80 @@
+{
+  "results": [
+    {
+      "expected": "no principal means no protected access",
+      "id": "INV-01",
+      "result": "PASS"
+    },
+    {
+      "expected": "client actor is not proof",
+      "id": "INV-02",
+      "result": "PASS"
+    },
+    {
+      "expected": "role alone does not grant patient access",
+      "id": "INV-03",
+      "result": "PASS"
+    },
+    {
+      "expected": "resource scope is enforced",
+      "id": "INV-04",
+      "result": "PASS"
+    },
+    {
+      "expected": "missing policy does not grant permission",
+      "id": "INV-05",
+      "result": "PASS"
+    },
+    {
+      "expected": "revoked session cannot be accepted",
+      "id": "INV-06",
+      "result": "PASS"
+    },
+    {
+      "expected": "revoked device cannot be active",
+      "id": "INV-07",
+      "result": "PASS"
+    },
+    {
+      "expected": "device ID alone is not authenticity",
+      "id": "INV-08",
+      "result": "PASS"
+    },
+    {
+      "expected": "provider errors cannot become allow",
+      "id": "INV-09",
+      "result": "PASS"
+    },
+    {
+      "expected": "malformed provider response fails closed",
+      "id": "INV-10",
+      "result": "PASS"
+    },
+    {
+      "expected": "audit cannot claim unauthenticated actor",
+      "id": "INV-11",
+      "result": "PASS"
+    },
+    {
+      "expected": "credentials/secrets absent",
+      "id": "INV-12",
+      "result": "PASS"
+    },
+    {
+      "expected": "expiry cannot be bypassed by clock",
+      "id": "INV-13",
+      "result": "PASS"
+    },
+    {
+      "expected": "offline lease must be configured",
+      "id": "INV-14",
+      "result": "PASS"
+    },
+    {
+      "expected": "hospital policy remains external",
+      "id": "INV-15",
+      "result": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

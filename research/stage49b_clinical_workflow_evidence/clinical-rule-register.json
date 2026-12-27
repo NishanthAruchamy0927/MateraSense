@@ -1,0 +1,24 @@
+{
+  "status": "PASS — ALL RULES INVENTORIED",
+  "source": "backend/app/services/clinical_rule_registry.py",
+  "rules": [
+    {"rule_id":"DQ-001","parameter":"validation warnings","unit":"code","approval_status":"UNVERIFIED — DEMONSTRATION RULE ONLY","source_status":"NO AUTHORITATIVE SOURCE IDENTIFIED"},
+    {"rule_id":"FHR-CRITICAL-LOW-HIGH","parameter":"fetal_heart_rate","unit":"bpm","approval_status":"UNVERIFIED — DEMONSTRATION RULE ONLY","source_status":"NO AUTHORITATIVE SOURCE IDENTIFIED"},
+    {"rule_id":"FHR-URGENT-LOW-HIGH","parameter":"fetal_heart_rate","unit":"bpm","approval_status":"UNVERIFIED — DEMONSTRATION RULE ONLY","source_status":"NO AUTHORITATIVE SOURCE IDENTIFIED"},
+    {"rule_id":"BP-SEVERE-HIGH","parameter":"systolic/diastolic blood pressure","unit":"mmHg","approval_status":"UNVERIFIED — DEMONSTRATION RULE ONLY","source_status":"NO AUTHORITATIVE SOURCE IDENTIFIED"},
+    {"rule_id":"BP-CRITICAL-LOW","parameter":"systolic blood pressure","unit":"mmHg","approval_status":"UNVERIFIED — DEMONSTRATION RULE ONLY","source_status":"NO AUTHORITATIVE SOURCE IDENTIFIED"},
+    {"rule_id":"BP-URGENT-HIGH","parameter":"systolic/diastolic blood pressure","unit":"mmHg","approval_status":"UNVERIFIED — DEMONSTRATION RULE ONLY","source_status":"NO AUTHORITATIVE SOURCE IDENTIFIED"},
+    {"rule_id":"PULSE-CRITICAL-HIGH","parameter":"maternal_pulse","unit":"bpm","approval_status":"UNVERIFIED — DEMONSTRATION RULE ONLY","source_status":"NO AUTHORITATIVE SOURCE IDENTIFIED"},
+    {"rule_id":"PULSE-URGENT-HIGH","parameter":"maternal_pulse","unit":"bpm","approval_status":"UNVERIFIED — DEMONSTRATION RULE ONLY","source_status":"NO AUTHORITATIVE SOURCE IDENTIFIED"},
+    {"rule_id":"TEMP-URGENT-HIGH","parameter":"temperature_c","unit":"°C","approval_status":"UNVERIFIED — DEMONSTRATION RULE ONLY","source_status":"NO AUTHORITATIVE SOURCE IDENTIFIED"},
+    {"rule_id":"CONTRACTIONS-HIGH-FREQUENCY","parameter":"contractions_per_10min","unit":"contractions/10 min","approval_status":"UNVERIFIED — DEMONSTRATION RULE ONLY","source_status":"NO AUTHORITATIVE SOURCE IDENTIFIED"},
+    {"rule_id":"AMNIOTIC-FLUID-NONCLEAR","parameter":"amniotic_fluid","unit":"category","approval_status":"UNVERIFIED — DEMONSTRATION RULE ONLY","source_status":"NO AUTHORITATIVE SOURCE IDENTIFIED"},
+    {"rule_id":"DILATION-STATIC","parameter":"cervical_dilation_cm","unit":"cm and hours","approval_status":"UNVERIFIED — DEMONSTRATION RULE ONLY","source_status":"NO AUTHORITATIVE SOURCE IDENTIFIED"},
+    {"rule_id":"OBS-OVERDUE","parameter":"observation interval","unit":"minutes","approval_status":"UNVERIFIED — DEMONSTRATION RULE ONLY","source_status":"NO AUTHORITATIVE SOURCE IDENTIFIED"},
+    {"rule_id":"MANUAL-API","parameter":"caller supplied alert","unit":"not applicable","approval_status":"UNVERIFIED — MANUAL ALERT","source_status":"NO AUTOMATED RULE"}
+  ],
+  "rule_count": 14,
+  "all_unverified": true,
+  "clinical_recommendations": 0,
+  "diagnoses_established": 0
+}

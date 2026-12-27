@@ -1,0 +1,20 @@
+{
+  "database_independently_verified": true,
+  "database_manifest": {
+    "observation_count": 4,
+    "schema_version": 47,
+    "upload_count": 4
+  },
+  "file_bytes_independently_verified": true,
+  "manifest_independently_verified": true,
+  "result": {
+    "automatic_repair_performed": false,
+    "database_upload_count": 4,
+    "discrepancies": [],
+    "foreign_key_violations": [],
+    "integrity_check": "ok",
+    "manifest_entry_count": 4,
+    "status": "CONSISTENT"
+  },
+  "status": "PASS"
+}

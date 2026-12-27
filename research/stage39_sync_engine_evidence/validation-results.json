@@ -1,0 +1,55 @@
+{
+  "frontend": {
+    "command": "npm test -- --reporter=dot",
+    "result": "passed",
+    "files_passed": 7,
+    "tests_passed": 92,
+    "tests_failed": 0
+  },
+  "backend": {
+    "command": ".venv\\Scripts\\python.exe -m pytest -q backend\\tests",
+    "result": "passed",
+    "tests_passed": 193,
+    "tests_failed": 0,
+    "warnings": [
+      "Existing StarletteDeprecationWarning: using httpx with starlette.testclient; no dependency changes were made."
+    ],
+    "backend_source_changed": false
+  },
+  "typescript": {
+    "command": "tsc -b (via npm run build)",
+    "result": "passed"
+  },
+  "production_build": {
+    "command": "npm run build",
+    "result": "passed",
+    "warnings": [
+      "Rollup removed two unsupported-position PURE comments from installed Zod sources.",
+      "The minified JavaScript chunk exceeded the configured 900 kB warning threshold."
+    ]
+  },
+  "focused_frontend_scenarios_present": [
+    "stable operation ID and payload across retry",
+    "lost response after server commit followed by duplicate receipt",
+    "changed payload replay retained as conflict",
+    "simulated browser/module restart recovery",
+    "partial failure retains and retries only failed work",
+    "permanent rejection and conflict retained for review",
+    "malformed response remains unconfirmed",
+    "timeout and HTTP 5xx schedule retry",
+    "browser offline leaves queue untouched",
+    "concurrent synchronization calls share one run",
+    "another browser context holding the Web Lock prevents processing",
+    "local acknowledgement transaction failure leaves operation retryable"
+  ],
+  "live_browser_e2e": {
+    "result": "passed with limitations",
+    "api_route_interruption_simulated": true,
+    "response_lost_after_real_server_commit": true,
+    "same_id_replay_returned_duplicate": true,
+    "server_persisted_records_checked": true,
+    "local_acknowledgement_checked": true,
+    "full_browser_process_restart": false,
+    "physical_network_interruption": false
+  }
+}

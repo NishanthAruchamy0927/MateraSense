@@ -1,0 +1,13 @@
+{
+  "run_id": "8c3c6168-ff81-4182-8a41-963ef0048d0b",
+  "outcome": "FAIL",
+  "passed": 77,
+  "failed": 3,
+  "failures": {
+    "malformed_identity": "The test used model_copy(update=...), which bypasses Pydantic validation; it was corrected to construct a new validated model from dumped values.",
+    "wildcard_scope": "Authorization checked resource scope before wildcard policy and returned SCOPE_DENIED; wildcard is now checked first and returns explicit DENY.",
+    "offline_lease": "The test used a session that had already expired before checking the offline lease; it was corrected to use a session whose normal expiry was later than the lease boundary."
+  },
+  "corrected_and_rerun": true,
+  "final_run_id": "67a40465-aba5-4038-8acc-b105d0d0d0d6"
+}

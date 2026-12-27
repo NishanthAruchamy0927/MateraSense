@@ -1,0 +1,24 @@
+Stage51B synthetic browser evidence manifest
+Run: maternasense-stage51b-6f43a0ed-f5cd-4145-8ba5-3f3d2dad3b38
+Incident fingerprint before: 0
+Browser result: complete pass
+
+Evidence files:
+- browser-run-output.txt
+- 01_overview_online.png
+- 01_ctg_research_desktop.png
+- 01_ctg_research_mobile.png
+- 02_labour_care_guide.png
+- 03_research_panel.png
+- 04_alert_detail.png
+- 05_handover.png
+- 06_signal.png
+- 07_offline_overview.png
+- 07_upload_rejected.png
+- 08_offline_queued.png
+- 09_offline_handover.png
+- 10_offline_queue.png
+- 11a_review_warning.png
+- 11_synced.png
+- 12_conflict.png
+- 13_settings.png

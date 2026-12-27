@@ -1,0 +1,9 @@
+{
+  "auxiliary_owned_roots_removed": true,
+  "error": "PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\\\Users\\\\samik\\\\AppData\\\\Local\\\\Temp\\\\maternasense-stage46a-3ae75ead-b5f5-4eba-9b23-3853325b0557\\\\restore-failures\\\\verified-snapshot.sqlite3'",
+  "resolved_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-3ae75ead-b5f5-4eba-9b23-3853325b0557",
+  "run_root_removed": false,
+  "simulated_failure_retried_after_owner_check": true,
+  "status": "FAIL",
+  "uncertain_owner_root_removed_only_after_marker_restored": true
+}

@@ -1,0 +1,13 @@
+{
+  "run_id": "5885fc6a-08fb-4adf-a6c1-e311d5778ad9",
+  "outcome": "RECOVERED",
+  "owner_marker_present_at_recovery": false,
+  "owner_marker_removed_by_failed_or_partial_teardown": true,
+  "external_run_evidence_verified": true,
+  "evidence_run_directory_verified": true,
+  "exact_remaining_child_inventory_recorded_before_removal": true,
+  "direct_child_of_system_temp_verified_before_removal": true,
+  "no_symlink_escape_found_before_removal": true,
+  "no_existing_application_or_protected_resource_removed": true,
+  "cleanup_status": "PASS"
+}

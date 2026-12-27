@@ -1,0 +1,38 @@
+stage: Stage50A
+status: CTG PIPELINE IMPLEMENTED WITH DATASET OR VALIDATION LIMITATIONS
+required_endpoints: []
+modified_files:
+  - backend/app/ctg_research/__init__.py
+  - backend/app/ctg_research/contracts.py
+  - backend/app/ctg_research/ingestion.py
+  - backend/app/ctg_research/quality.py
+  - backend/app/ctg_research/features.py
+  - backend/tests/stage50a/test_stage50a_ctg_research.py
+  - frontend/src/research/ctgVisualization.ts
+  - frontend/src/pages/CtgResearch.tsx
+  - frontend/src/App.tsx
+  - frontend/src/layouts/AppLayout.tsx
+  - frontend/src/utils/connectionStatus.ts
+  - frontend/sw-template.js
+  - frontend/tests/appShellRoutes.test.ts
+  - frontend/tests/connectionStatus.test.ts
+  - frontend/tests/ctgResearch.test.ts
+test_counts:
+  stage50a_backend: 18 passed
+  existing_backend_regression: 39 passed
+  frontend: 97 passed
+  frontend_build: passed
+warnings:
+  - severity: MEDIUM
+    message: "No public dataset license was independently verified; no governed research data was ingested"
+  - severity: MEDIUM
+    message: "WFDB support is intentionally limited to format 16 and named FHR/UC channels"
+  - severity: LOW
+    message: "Synthetic test performance is not clinical accuracy evidence"
+  - severity: LOW
+    message: "Existing Zod PURE-comment and bundle-size warnings remain"
+preservation:
+  protected_database_accessed: false
+  previous_evidence_modified: false
+  application_server_started: false
+  git_commands_run: false

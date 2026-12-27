@@ -1,0 +1,47 @@
+{
+  "disposable_database": {
+    "path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage39-sync-e2e-final2\\stage39-edge-final2.db",
+    "backend_process_stopped_after_test": true,
+    "integrity_check": "ok",
+    "foreign_key_violations": [],
+    "counts": {
+      "patients": 1,
+      "observations": 4,
+      "sync_receipts": 4
+    }
+  },
+  "preservation_sha256": {
+    "stage20_database": {
+      "path": "C:\\Users\\samik\\AppData\\Local\\MaternaSense\\stage20-demo\\maternasense_stage20.db",
+      "sha256": "E3BA06536F7DBBA337DEE3C1C5F01B43660CE276ABB54C5CEE2D5DEFC5B970AA",
+      "matches_stage38_baseline": true
+    },
+    "stage22_backup": {
+      "path": "C:\\Users\\samik\\AppData\\Local\\MaternaSense\\stage22-audit\\maternasense_stage20_before_stage22.db",
+      "sha256": "E3BA06536F7DBBA337DEE3C1C5F01B43660CE276ABB54C5CEE2D5DEFC5B970AA",
+      "matches_stage38_baseline": true
+    },
+    "verified_release_zip": {
+      "path": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release_final.zip",
+      "sha256": "F4A541351B423B9A77F1AEA19346A268C48BD67E6664A0C6C022DD3BD7FDE01A",
+      "matches_stage38_baseline": true
+    },
+    "release_manifest": {
+      "path": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\RELEASE_MANIFEST.md",
+      "sha256": "BE317E23A0BD00973A482B8D383B0E90CBCD12EE34C12D710DD4916EDD2BDB6E",
+      "matches_stage38_baseline": true
+    }
+  },
+  "preservation": {
+    "protected_incident_database_accessed": false,
+    "incident_evidence_accessed": false,
+    "stage20_database_modified": false,
+    "stage22_backup_modified": false,
+    "previous_stage_reports_modified": false,
+    "verified_release_zip_modified": false,
+    "release_manifest_modified": false,
+    "git_commands_run": false,
+    "screenshots_overwritten": false,
+    "database_tests_used_synthetic_data_only": true
+  }
+}

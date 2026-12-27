@@ -1,0 +1,7 @@
+{
+  "ownership_marker_matched": false,
+  "resolved_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage47a-5885fc6a-08fb-4adf-a6c1-e311d5778ad9",
+  "run_root_removed": true,
+  "status": "FAIL",
+  "teardown_outcome": "FAIL: PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\\\Users\\\\samik\\\\AppData\\\\Local\\\\Temp\\\\maternasense-stage47a-5885fc6a-08fb-4adf-a6c1-e311d5778ad9\\\\cross-resource-cases\\\\database\\\\synthetic-cross-resource.sqlite3'"
+}

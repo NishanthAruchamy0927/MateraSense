@@ -1,0 +1,101 @@
+{
+  "stage": "Stage44A",
+  "designation": "synthetic-only",
+  "project_root": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release",
+  "environment": {
+    "python_version": "3.11.9",
+    "python_executable": ".venv\\Scripts\\python.exe",
+    "dependency_installation_performed": false,
+    "application_server_started": false,
+    "deployment_started": false,
+    "migrations_or_seeds_run": false
+  },
+  "test_module": "backend/tests/test_stage44a_security_contracts.py",
+  "executions": [
+    {
+      "attempt": 1,
+      "command": "& '.\\.venv\\Scripts\\python.exe' -m pytest -q -c backend\\pytest.ini backend\\tests\\test_stage44a_security_contracts.py",
+      "working_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release",
+      "exit_code": 1,
+      "passed": 46,
+      "failed": 16,
+      "skipped": 0,
+      "duration_seconds": 25.43,
+      "failure": "AuthorizationDecision.explanation was incorrectly constrained as an identifier, rejecting normal explanatory text."
+    },
+    {
+      "attempt": 2,
+      "command": "& '.\\.venv\\Scripts\\python.exe' -m pytest -q --tb=short -c backend\\pytest.ini backend\\tests\\test_stage44a_security_contracts.py",
+      "working_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release",
+      "exit_code": 0,
+      "passed": 62,
+      "failed": 0,
+      "skipped": 0,
+      "duration_seconds": 24.24,
+      "correction": "Changed explanation to bounded non-empty text while retaining validated reason and permission identifiers.",
+      "preservation_note": "The inherited harness initially wrote 62 per-test records to the Stage43A evidence directory. Together with attempt 1 this produced 124 new records. They were individually validated and removed; all 42 pre-existing Stage43A evidence files were hash-identical across cleanup."
+    },
+    {
+      "attempt": 3,
+      "command": "& '.\\.venv\\Scripts\\python.exe' -m pytest -q --tb=short -c backend\\pytest.ini backend\\tests\\test_stage44a_security_contracts.py",
+      "working_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release",
+      "exit_code": 0,
+      "passed": 62,
+      "failed": 0,
+      "skipped": 0,
+      "duration_seconds": 20.49,
+      "preservation_note": "Harness evidence output was redirected to the new Stage44A evidence directory."
+    },
+    {
+      "attempt": 4,
+      "command": "& '.\\.venv\\Scripts\\python.exe' -m pytest -q --tb=short -c backend\\pytest.ini backend\\tests\\test_stage44a_security_contracts.py",
+      "working_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release",
+      "exit_code": 0,
+      "passed": 62,
+      "failed": 0,
+      "skipped": 0,
+      "duration_seconds": 22.59,
+      "scope": "Final code, including explicit upload-path disjointness assertions."
+    }
+  ],
+  "final_result": {
+    "exit_code": 0,
+    "passed": 62,
+    "failed": 0,
+    "skipped": 0,
+    "duration_seconds": 22.59
+  },
+  "coverage": {
+    "identity": "Valid, missing, malformed, unknown issuer, inactive status, invalid and duplicate roles, provider failure.",
+    "authorization": "Explicit allow/deny, absent identity/role/scope, unknown permission/resource, unavailable/malformed provider, mismatched decision, no matching rule and conflicting rules.",
+    "device": "Registered, unknown, suspended, revoked, missing/malformed client identifier, registry failure, status/enrollment consistency, registry identity mismatch.",
+    "audit": "Required event fields, timezone, outcome, attribution, sensitive metadata, malformed/non-finite metadata, stable serialization, in-memory validation provider.",
+    "isolation": "No network calls, application database pool remains unused, app DB path is confined to test root and absent, upload fixture path is confined to the synthetic run and disjoint from protected paths, owned cleanup and injected cleanup failure/retry."
+  },
+  "failure_injection": {
+    "provider_unavailable": "PASS — identity lookup yields no identity; authorization returns explicit deny; device verification is unavailable.",
+    "malformed_or_mismatched_provider_result": "PASS — invalid authorization and device registry results fail closed.",
+    "facility_scope_missing_or_mismatched": "PASS — decision is insufficient_context, not allow.",
+    "cleanup_ownership_mismatch": "PASS — cleanup refused and owned run directory remained.",
+    "cleanup_permission_error": "PASS — teardown error and failed metadata surfaced; explicit retry succeeded and removed only the owned temporary run.",
+    "skipped_tests": 0
+  },
+  "stage44a_harness_metadata": {
+    "records": 124,
+    "unique_run_ids": 124,
+    "unique_temporary_roots": 124,
+    "unique_database_paths": 124,
+    "unique_upload_directories": 124,
+    "all_synthetic_only": true,
+    "all_setup_succeeded": true,
+    "all_teardown_succeeded": true,
+    "all_owned_temporary_roots_removed": true,
+    "browser_state_used": false,
+    "browser_context_or_profile_ids": null
+  },
+  "limitations": [
+    "No browser context was created because the tests exercise provider-neutral contracts and do not require browser behavior; existing browser profiles and IndexedDB were not opened or inspected.",
+    "Cleanup failure was injected by replacing the harness removal operation; Windows ACL behavior was not changed or tested.",
+    "Provider doubles and contracts are not evidence of production authentication, authorization enforcement, audit persistence integrity, or device cryptographic identity."
+  ]
+}

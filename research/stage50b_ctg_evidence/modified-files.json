@@ -1,0 +1,12 @@
+{
+  "stage50b_source_and_test_files":[
+    "backend/app/ctg_research/ingestion.py","backend/app/ctg_research/quality.py","backend/app/ctg_research/features.py","backend/app/ctg_research/__init__.py","backend/tests/stage50a/test_stage50a_ctg_research.py","frontend/src/pages/CtgResearch.tsx","frontend/tests/offline.test.ts"
+  ],
+  "stage50b_reports":[
+    "research/STAGE50B_CTG_DATASET_QUALIFICATION.md","research/STAGE50B_CTG_LICENSE_AND_GOVERNANCE_AUDIT.md","research/STAGE50B_CTG_FORMAT_COMPATIBILITY.md","research/STAGE50B_CTG_SIGNAL_VALIDATION_REPORT.md","research/STAGE50B_CTG_REPRODUCIBILITY_BENCHMARK.md","research/STAGE50B_IMPLEMENTATION_REPORT.md"
+  ],
+  "evidence_directory":"research/stage50b_ctg_evidence/",
+  "generated_build_output":"frontend/dist/",
+  "previous_evidence_modified":false,
+  "git_state_changed":false
+}

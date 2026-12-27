@@ -1,0 +1,12 @@
+{
+  "api_routes_modified": false,
+  "browser_profile_accessed": false,
+  "database_schema_modified": false,
+  "dependency_manifest_modified": false,
+  "existing_upload_directory_read": false,
+  "git_commands_run": false,
+  "previous_evidence_modified": false,
+  "production_source_modified": false,
+  "server_started": false,
+  "status": "PASS"
+}

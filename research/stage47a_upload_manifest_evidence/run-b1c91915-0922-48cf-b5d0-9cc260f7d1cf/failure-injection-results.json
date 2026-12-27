@@ -1,0 +1,21 @@
+{
+  "cases": {},
+  "cleanup_cases": {
+    "cleanup_failure_then_verified_retry": {
+      "first_failure_reported": true,
+      "ownership_revalidated": true,
+      "retry_removed_root": true,
+      "status": "PASS"
+    },
+    "uncertain_ownership_blocks_cleanup": {
+      "sentinel_sha256": "eef41d6fb729e1e771d129b7dcbe53a8ddbb293006a20ede5645f552404326ff",
+      "sentinel_unchanged": true,
+      "status": "PASS"
+    },
+    "verified_primary_root_cleanup": {
+      "run_id": "b1c91915-0922-48cf-b5d0-9cc260f7d1cf",
+      "status": "PENDING"
+    }
+  },
+  "status": "PASS WITH NOT TESTED MARKERS"
+}

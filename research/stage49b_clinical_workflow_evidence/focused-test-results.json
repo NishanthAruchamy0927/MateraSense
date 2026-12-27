@@ -1,0 +1,26 @@
+{
+  "backend": {
+    "command": "& '.\\.venv\\Scripts\\python.exe' -m pytest -q -c backend\\pytest.ini backend\\tests\\test_alert_and_handover_lifecycle.py backend\\tests\\test_config_and_research_numerics.py backend\\tests\\test_offline_sync.py backend\\tests\\test_api.py",
+    "exit_code": 0,
+    "passed": 71,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": ["Starlette deprecation warning for httpx/testclient"]
+  },
+  "frontend_tests": {
+    "command": "npm test -- --reporter=dot",
+    "exit_code": 0,
+    "test_files_passed": 7,
+    "passed": 92,
+    "failed": 0,
+    "skipped": 0,
+    "expected_stderr_note": "offline-storage unavailable warning in a deliberate test"
+  },
+  "frontend_build": {
+    "command": "npm run build",
+    "exit_code": 0,
+    "typescript": "passed",
+    "vite_build": "passed",
+    "warnings": ["Zod PURE-comment warnings", "bundle larger than 900 kB warning"]
+  }
+}

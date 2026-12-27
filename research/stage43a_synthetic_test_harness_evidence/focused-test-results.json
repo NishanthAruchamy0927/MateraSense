@@ -1,0 +1,151 @@
+{
+  "stage": "Stage43A",
+  "designation": "synthetic-only",
+  "project_root": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release",
+  "python_environment": {
+    "version": "3.11.9",
+    "executable": ".venv\\Scripts\\python.exe",
+    "dependencies_installed": false
+  },
+  "command": "Set-Location 'C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release'; & '.\\.venv\\Scripts\\python.exe' -m pytest -q -c backend\\pytest.ini backend\\tests\\test_synthetic_harness.py",
+  "test_executions": [
+    {
+      "attempt": 1,
+      "exit_code": 1,
+      "passed": 12,
+      "failed": 1,
+      "skipped": 0,
+      "duration": "4.92s",
+      "failure": "The unowned-path cleanup was correctly refused, but the harness surfaced IsolationError instead of TeardownError."
+    },
+    {
+      "attempt": 2,
+      "exit_code": 0,
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0,
+      "duration": "4.94s",
+      "change": "Wrapped unproven ownership failures in the teardown-specific error."
+    },
+    {
+      "attempt": 3,
+      "exit_code": 0,
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0,
+      "duration": "4.77s",
+      "change": "Required persistent per-run metadata in the Stage43A evidence directory."
+    },
+    {
+      "attempt": 4,
+      "exit_code": 0,
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0,
+      "duration": "4.95s",
+      "change": "Added deterministic fixture generation, per-run fixture manifest, and teardown-attempt history.",
+      "final": true
+    }
+  ],
+  "final_result": {
+    "exit_code": 0,
+    "passed": 13,
+    "failed": 0,
+    "skipped": 0,
+    "duration": "4.95s"
+  },
+  "required_safety_cases": [
+    {
+      "case": "Normal disposable database creation",
+      "result": "PASS"
+    },
+    {
+      "case": "Unique database paths across independent runs",
+      "result": "PASS"
+    },
+    {
+      "case": "Protected-path rejection",
+      "result": "PASS"
+    },
+    {
+      "case": "Existing application database path rejection without opening it",
+      "result": "PASS"
+    },
+    {
+      "case": "Path collision without changing existing contents",
+      "result": "PASS"
+    },
+    {
+      "case": "Permission-denied handling",
+      "result": "PASS — injected PermissionError; native Windows ACL denial was not exercised"
+    },
+    {
+      "case": "Interrupted setup",
+      "result": "PASS — injected after ownership marker; run metadata persisted and owned cleanup succeeded"
+    },
+    {
+      "case": "Fixture creation failure",
+      "result": "PASS — injected write failure remained within isolated run directory"
+    },
+    {
+      "case": "Browser context isolation",
+      "result": "NOT APPLICABLE — no browser test or browser infrastructure was needed or started; no profile or IndexedDB was accessed"
+    },
+    {
+      "case": "Teardown failure",
+      "result": "PASS — injected PermissionError retained the directory; explicit retry removed only the marker-owned run"
+    },
+    {
+      "case": "Uncertain-path handling",
+      "result": "PASS — missing ownership marker refused cleanup and preserved sentinel contents"
+    },
+    {
+      "case": "No writes to application database or upload paths",
+      "result": "PASS — every harness DB and upload target was verified beneath its unique temporary root and disjoint from known protected paths"
+    }
+  ],
+  "run_metadata_audit": {
+    "records": 40,
+    "unique_run_ids": 40,
+    "all_database_and_upload_paths_within_recorded_root": true,
+    "all_recorded_run_roots_removed": true,
+    "all_final_teardown_outcomes_succeeded": true,
+    "browser_state_used": false,
+    "latest_execution_records_with_teardown_attempt_history": 10
+  },
+  "application_and_protected_state": {
+    "application_server_started": false,
+    "deployment_started": false,
+    "migrations_or_seeds_run": false,
+    "production_or_application_database_opened": false,
+    "existing_upload_data_opened_or_copied": false,
+    "browser_profile_or_indexeddb_accessed": false,
+    "uncertain_stage39_operation_ids_used": false,
+    "git_commands_run": false
+  },
+  "read_only_hashes_after_execution": {
+    "backend/tests/conftest.py": "ACCBBE656EC71D27263E6495408DEE6EB2D7D53B733BC900691A2C107323C617",
+    "backend/pytest.ini": "B160D82F7811555051F8966D8E02750A985227C1D022208C784E606946F2EADA",
+    "frontend/package.json": "2E17D62F716EC020BAEE75A939BC56072733A5161E0200ACE511751BFDC61951",
+    "frontend/vitest.config.ts": "162CC91F9259279703060C0A7BA3C3F13D6635FFBBB866E980205BA04AA94566",
+    "research/STAGE42A_SECURITY_RECOVERY_DEPENDENCY_ROADMAP.md": "1572CF931F0AC05E62D149ACEBD9AD5BD5C69885F79D1295668C1FAD040B2E65",
+    "research/STAGE38_EDGE_PERSISTENCE_IMPLEMENTATION_REPORT.md": "0021568F0347F7543E3AB0154035944C80AF19AEC2D1D2707428C8AB9A60A152",
+    "research/STAGE39_SYNC_ENGINE_IMPLEMENTATION_REPORT.md": "DC032E30045B7103EA46FF930CC0C443DB31E24AB2862031A8CA3F259CEBC7EF",
+    "research/STAGE39A_POST_REDESIGN_INTEGRATION_REPORT.md": "1481230C937EE28BE8614AD5495891D26297491E84D4B04323859C697263721F"
+  },
+  "protected_artifacts_not_hashed_or_opened": [
+    "Stage20 database",
+    "Stage22 backup",
+    "Original incident database and incident evidence",
+    "Verified release ZIP and manifest",
+    "Existing application upload directories and user data",
+    "Existing browser profile and IndexedDB",
+    "Previous evidence directories"
+  ],
+  "known_limitations": [
+    "Permission denial was failure-injected; Windows ACL behavior was not changed or tested.",
+    "No browser context/profile implementation was added because browser tests were not required for this filesystem/database harness.",
+    "The harness protects known project application-data paths, the previously identified external preservation-backup path, and active MATERNA_TEST_* paths. Callers with additional external data roots must pass them through protected_paths.",
+    "The existing backend pytest conftest runs at collection and creates its own isolated temporary root/upload directory; it was not changed, and its temporary directory is not managed by this harness."
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "scope": "new disposable synthetic SQLite DB and new persistent Chromium profile",
+  "project_root": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release",
+  "preservation": {
+    "existing_browser_profile_opened": false,
+    "stage39_uncertain_operations_touched": false,
+    "previous_evidence_overwritten": false,
+    "application_source_modified": false,
+    "protected_database_used": false
+  },
+  "checks": [
+    {
+      "name": "Disposable backend and synthetic baseline created",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Dashboard loads",
+      "result": "PASS",
+      "detail": 200
+    },
+    {
+      "name": "Patient detail contains synthetic case",
+      "result": "PASS",
+      "detail": "Skip to content\nMaternaSense\nRESEARCH PROTOTYPE\n\nWORKSPACE\n\nLabour Dashboard\nPatient Records\nLabour Care Guide\nAlerts & Escalations\nShift Reports\n\nTOOLS\n\nSignal Analysis\nSettings\nHelp & Support\nNot a medical device\nControlled research prototype. Synthetic data only; not clinically validated.\nAI-Assisted Labour Monitoring & Early Warning\nResearch prototype · rule-based review of stored observations · synthetic data only\nPatient workspace\nTue, Dec 15\n09:48 PM\nSelf-declared operator\ndemo_clinician\n"
+    },
+    {
+      "name": "Dashboard, patient list/detail, alerts and handover routes",
+      "result": "PASS",
+      "detail": [
+        {
+          "route": "/",
+          "label": "dashboard",
+          "status": 200,
+          "body_characters": 3934,
+          "loaded": true
+        },
+        {
+          "route": "/patients",
+          "label": "patient registry",
+          "status": 200,
+          "body_characters": 800,
+          "loaded": true
+        },
+        {
+          "route": "/patients/2fc46f87-9b0c-4042-8c3b-d5e57d205b94",
+          "label": "patient detail",
+          "status": 200,
+          "body_characters": 1807,
+          "loaded": true
+        },
+        {
+          "route": "/alerts",
+          "label": "alerts",
+          "status": 200,
+          "body_characters": 1272,
+          "loaded": true
+        },
+        {
+          "route": "/handover",
+          "label": "handover",
+          "status": 200,
+          "body_characters": 861,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "name": "No application console or request errors during online route regression",
+      "result": "PASS",
+      "detail": {
+        "console_or_page_errors": [],
+        "failed_requests": [],
+        "http_errors": []
+      }
+    },
+    {
+      "name": "Mobile 390px routes have no horizontal overflow",
+      "result": "PASS",
+      "detail": [
+        {
+          "route": "/",
+          "width": 390,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "no_horizontal_overflow": true
+        },
+        {
+          "route": "/patients",
+          "width": 390,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "no_horizontal_overflow": true
+        },
+        {
+          "route": "/patients/2fc46f87-9b0c-4042-8c3b-d5e57d205b94",
+          "width": 390,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "no_horizontal_overflow": true
+        },
+        {
+          "route": "/alerts",
+          "width": 390,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "no_horizontal_overflow": true
+        },
+        {
+          "route": "/handover",
+          "width": 390,
+          "documentWidth": 390,
+          "bodyWidth": 390,
+          "no_horizontal_overflow": true
+        }
+      ]
+    },
+    {
+      "name": "Two synthetic observations persisted locally while browser offline",
+      "result": "PASS",
+      "detail": {
+        "operation_ids": [
+          "op-9585c7d2-f0b6-494c-9cb6-97acb5aaa90c",
+          "op-dff17734-2077-4412-b6b9-05f9ae692558"
+        ],
+        "outbox_count": 2,
+        "observation_queue_count": 2
+      }
+    },
+    {
+      "name": "Pending operations survive browser close/reopen and offline reload",
+      "result": "PASS",
+      "detail": {
+        "before": [
+          "op-9585c7d2-f0b6-494c-9cb6-97acb5aaa90c",
+          "op-dff17734-2077-4412-b6b9-05f9ae692558"
+        ],
+        "after": [
+          "op-9585c7d2-f0b6-494c-9cb6-97acb5aaa90c",
+          "op-dff17734-2077-4412-b6b9-05f9ae692558"
+        ],
+        "service_worker_controlled": true
+      }
+    },
+    {
+      "name": "Online browser with unavailable backend is not shown as healthy",
+      "result": "PASS",
+      "detail": "Backend unavailable"
+    },
+    {
+      "name": "First sync response was dropped after backend committed the batch",
+      "result": "FAIL",
+      "detail": {
+        "request_ids": [
+          "op-9585c7d2-f0b6-494c-9cb6-97acb5aaa90c"
+        ],
+        "response_summary": {
+          "applied": 1
+        }
+      }
+    }
+  ],
+  "screenshots": [
+    "01-dashboard-desktop.png",
+    "02-alerts-desktop.png",
+    "03-handover-desktop.png",
+    "04-offline-pending-locally.png",
+    "05-backend-unavailable.png",
+    "06-synchronizing.png"
+  ],
+  "errors": [
+    "AssertionError: First sync response was dropped after backend committed the batch: {'request_ids': ['op-9585c7d2-f0b6-494c-9cb6-97acb5aaa90c'], 'response_summary': {'applied': 1}}",
+    "Browser cleanup: Target page, context or browser has been closed"
+  ],
+  "runtime": {
+    "python_database": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage39a-ug5adexm\\synthetic.sqlite",
+    "database_outside_project": true,
+    "browser_profile": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage39a-ug5adexm\\chromium-profile",
+    "server_pid": 2992,
+    "url": "http://127.0.0.1:60948"
+  },
+  "synthetic_patient": {
+    "id": "2fc46f87-9b0c-4042-8c3b-d5e57d205b94",
+    "identifier": "MS-STAGE39A-6C0EB683",
+    "initial_observations": 1
+  },
+  "service_worker_controlled_before_offline": true,
+  "route_results": [
+    {
+      "route": "/",
+      "label": "dashboard",
+      "status": 200,
+      "body_characters": 3934,
+      "loaded": true
+    },
+    {
+      "route": "/patients",
+      "label": "patient registry",
+      "status": 200,
+      "body_characters": 800,
+      "loaded": true
+    },
+    {
+      "route": "/patients/2fc46f87-9b0c-4042-8c3b-d5e57d205b94",
+      "label": "patient detail",
+      "status": 200,
+      "body_characters": 1807,
+      "loaded": true
+    },
+    {
+      "route": "/alerts",
+      "label": "alerts",
+      "status": 200,
+      "body_characters": 1272,
+      "loaded": true
+    },
+    {
+      "route": "/handover",
+      "label": "handover",
+      "status": 200,
+      "body_characters": 861,
+      "loaded": true
+    }
+  ],
+  "mobile_layouts": [
+    {
+      "route": "/",
+      "width": 390,
+      "documentWidth": 390,
+      "bodyWidth": 390,
+      "no_horizontal_overflow": true
+    },
+    {
+      "route": "/patients",
+      "width": 390,
+      "documentWidth": 390,
+      "bodyWidth": 390,
+      "no_horizontal_overflow": true
+    },
+    {
+      "route": "/patients/2fc46f87-9b0c-4042-8c3b-d5e57d205b94",
+      "width": 390,
+      "documentWidth": 390,
+      "bodyWidth": 390,
+      "no_horizontal_overflow": true
+    },
+    {
+      "route": "/alerts",
+      "width": 390,
+      "documentWidth": 390,
+      "bodyWidth": 390,
+      "no_horizontal_overflow": true
+    },
+    {
+      "route": "/handover",
+      "width": 390,
+      "documentWidth": 390,
+      "bodyWidth": 390,
+      "no_horizontal_overflow": true
+    }
+  ],
+  "offline_queue": {
+    "operation_ids": [
+      "op-9585c7d2-f0b6-494c-9cb6-97acb5aaa90c",
+      "op-dff17734-2077-4412-b6b9-05f9ae692558"
+    ],
+    "payloads": [
+      {
+        "key": "op-9585c7d2-f0b6-494c-9cb6-97acb5aaa90c",
+        "fetal_heart_rate": 138,
+        "synthetic": true
+      },
+      {
+        "key": "op-dff17734-2077-4412-b6b9-05f9ae692558",
+        "fetal_heart_rate": 142,
+        "synthetic": true
+      }
+    ],
+    "outbox_count": 2,
+    "observation_queue_count": 2
+  },
+  "browser_reopen": {
+    "operation_ids_before": [
+      "op-9585c7d2-f0b6-494c-9cb6-97acb5aaa90c",
+      "op-dff17734-2077-4412-b6b9-05f9ae692558"
+    ],
+    "operation_ids_after": [
+      "op-9585c7d2-f0b6-494c-9cb6-97acb5aaa90c",
+      "op-dff17734-2077-4412-b6b9-05f9ae692558"
+    ]
+  },
+  "backend_unavailable_status": "Backend unavailable",
+  "overall_browser_result": "failed",
+  "sqlite_integrity": {
+    "counts": {
+      "patients": 1,
+      "observations": 3,
+      "sync_receipts": 2
+    },
+    "integrity_check": "ok",
+    "foreign_key_check": []
+  },
+  "failure": "AssertionError: First sync response was dropped after backend committed the batch: {'request_ids': ['op-9585c7d2-f0b6-494c-9cb6-97acb5aaa90c'], 'response_summary': {'applied': 1}}"
+}

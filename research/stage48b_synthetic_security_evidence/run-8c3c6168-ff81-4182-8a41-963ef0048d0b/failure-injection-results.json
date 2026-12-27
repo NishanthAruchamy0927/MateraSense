@@ -1,0 +1,20 @@
+{
+  "cases": [
+    {
+      "case": "identity_provider_timeout",
+      "outcome": "explicit_unavailable_not_allow",
+      "status": "PASS"
+    },
+    {
+      "case": "malformed_provider_response",
+      "outcome": "fail_closed",
+      "status": "PASS"
+    },
+    {
+      "case": "clock_drift",
+      "outcome": "timezone_aware_required",
+      "status": "PASS"
+    }
+  ],
+  "status": "PENDING"
+}

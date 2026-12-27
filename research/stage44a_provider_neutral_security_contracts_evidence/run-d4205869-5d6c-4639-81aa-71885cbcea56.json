@@ -1,0 +1,16 @@
+{
+  "run_id": "d4205869-5d6c-4639-81aa-71885cbcea56",
+  "created_at": "2026-12-16T09:25:49.181165+00:00",
+  "resolved_temporary_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage43a-d4205869-5d6c-4639-81aa-71885cbcea56",
+  "database_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage43a-d4205869-5d6c-4639-81aa-71885cbcea56\\database\\synthetic.sqlite3",
+  "upload_fixture_directory": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage43a-d4205869-5d6c-4639-81aa-71885cbcea56\\uploads",
+  "browser_context_or_profile_id": null,
+  "browser_state_used": false,
+  "designation": "synthetic-only",
+  "setup_outcome": "succeeded",
+  "teardown_outcome": "succeeded",
+  "teardown_attempts": [
+    "failed: PermissionError",
+    "succeeded"
+  ]
+}

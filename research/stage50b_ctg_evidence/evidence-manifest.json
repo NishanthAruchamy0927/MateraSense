@@ -1,0 +1,10 @@
+{
+  "stage":"Stage50B",
+  "files":[
+    "run-metadata.json","test-results.json","dataset-qualification.json","stage50a-inventory-reconciliation.json","preservation-verification.json","modified-files.json"
+  ],
+  "dataset_downloaded":false,
+  "real_recording_ingested":false,
+  "synthetic_benchmark_used":true,
+  "clinical_prediction_generated":false
+}

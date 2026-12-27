@@ -1,0 +1,8 @@
+{
+  "status": "DATASET BLOCKER — NO VERIFIED GOVERNED USE",
+  "datasets": [
+    {"name":"CTU-UHB Intrapartum Cardiotocography","source":"https://physionet.org/content/ctu-uhb-ctgdb/1.0.0/","channels":"FHR, UC","sampling_hz":4,"format":"WFDB .hea/.dat","license":"NOT EXPLICITLY VERIFIED","downloaded":false,"legally_usable_for_project":"NOT VERIFIED"},
+    {"name":"UCI Cardiotocography","source":"https://archive.ics.uci.edu/dataset/193/cardiotocography","channels":"tabular CTG features","sampling_hz":"not applicable","format":"tabular","license":"unverified; prior inventory reports CC BY 4.0","downloaded":false,"legally_usable_for_project":"NOT VERIFIED","suitable_for_raw_ctg":"NO"},
+    {"name":"Abdominal and Direct Fetal Electrocardiogram Database","source":"https://physionet.org/content/adfecgdb/1.0.0/","channels":"abdominal/direct FECG","sampling_hz":1000,"format":"EDF/EDF+","license":"NOT EXPLICITLY VERIFIED","downloaded":false,"legally_usable_for_project":"NOT VERIFIED","suitable_for_ctg_uc_pipeline":"NO"}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "application_database_opened": false,
+  "application_server_started": false,
+  "application_source_modified": false,
+  "browser_state_accessed": false,
+  "database_schema_or_configuration_modified": false,
+  "dependency_manifests_modified": false,
+  "deployment_configuration_modified": false,
+  "designation": "synthetic-only",
+  "existing_files_modified": [],
+  "files_added": [
+    "backend/tests/stage46a/conftest.py",
+    "backend/tests/stage46a/test_stage46a_sqlite_snapshot_restore.py",
+    "research/STAGE46A_SQLITE_SNAPSHOT_RESTORE_REPORT.md",
+    "research/stage46a_sqlite_snapshot_restore_evidence/README.md",
+    "research/stage46a_sqlite_snapshot_restore_evidence/run-3ae75ead-b5f5-4eba-9b23-3853325b0557/cleanup-recovery.json",
+    "research/stage46a_sqlite_snapshot_restore_evidence/run-metadata.json",
+    "research/stage46a_sqlite_snapshot_restore_evidence/logical-dataset-manifest.json",
+    "research/stage46a_sqlite_snapshot_restore_evidence/snapshot-verification.json",
+    "research/stage46a_sqlite_snapshot_restore_evidence/restore-verification.json",
+    "research/stage46a_sqlite_snapshot_restore_evidence/failure-injection-results.json",
+    "research/stage46a_sqlite_snapshot_restore_evidence/cleanup-verification.json",
+    "research/stage46a_sqlite_snapshot_restore_evidence/focused-test-results.json",
+    "research/stage46a_sqlite_snapshot_restore_evidence/modified-files.json"
+  ],
+  "git_commands_run": false,
+  "prior_reports_or_evidence_modified": false,
+  "stage": "Stage46A"
+}

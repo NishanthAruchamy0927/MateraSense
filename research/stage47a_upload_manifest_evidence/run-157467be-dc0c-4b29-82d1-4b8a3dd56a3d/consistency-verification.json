@@ -1,0 +1,16 @@
+{
+  "all_discrepancies_reported": true,
+  "automatic_repair_performed": false,
+  "checked_categories": [
+    "CONSISTENT",
+    "CHECKSUM_MISMATCH",
+    "SIZE_MISMATCH",
+    "MISSING_MANIFEST_ENTRY",
+    "MISSING_METADATA",
+    "MISSING_FILE",
+    "ORPHAN_FILE",
+    "UNSAFE_PATH",
+    "INVALID_REFERENCE"
+  ],
+  "status": "PASS"
+}

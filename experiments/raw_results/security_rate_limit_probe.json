@@ -1,0 +1,8 @@
+{
+  "requests": 400,
+  "status_histogram": {
+    "200": 400
+  },
+  "seconds": 0.98,
+  "interpretation": "no 429 observed: no rate limiting is active"
+}

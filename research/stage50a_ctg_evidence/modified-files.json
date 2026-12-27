@@ -1,0 +1,34 @@
+{
+  "backend_module":[
+    "backend/app/ctg_research/__init__.py",
+    "backend/app/ctg_research/contracts.py",
+    "backend/app/ctg_research/ingestion.py",
+    "backend/app/ctg_research/quality.py",
+    "backend/app/ctg_research/features.py"
+  ],
+  "backend_tests":["backend/tests/stage50a/test_stage50a_ctg_research.py"],
+  "frontend":[
+    "frontend/src/research/ctgVisualization.ts",
+    "frontend/src/pages/CtgResearch.tsx",
+    "frontend/src/App.tsx",
+    "frontend/src/layouts/AppLayout.tsx",
+    "frontend/src/utils/connectionStatus.ts",
+    "frontend/sw-template.js",
+    "frontend/tests/appShellRoutes.test.ts",
+    "frontend/tests/connectionStatus.test.ts",
+    "frontend/tests/ctgResearch.test.ts"
+  ],
+  "reports":[
+    "research/STAGE50A_CTG_DATASET_READINESS.md",
+    "research/STAGE50A_CTG_SIGNAL_ARCHITECTURE.md",
+    "research/STAGE50A_CTG_INGESTION_REPORT.md",
+    "research/STAGE50A_CTG_SIGNAL_QUALITY_REPORT.md",
+    "research/STAGE50A_CTG_FEATURE_DEFINITIONS.md",
+    "research/STAGE50A_CTG_RESEARCH_PIPELINE_REPORT.md"
+  ],
+  "generated_build_output":"frontend/dist/",
+  "production_source_modified":false,
+  "clinical_models_or_alerts_modified":false,
+  "previous_evidence_modified":false,
+  "git_commands_run":false
+}

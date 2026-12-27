@@ -1,0 +1,173 @@
+{
+  "checks": [
+    {
+      "details": [
+        {
+          "attempts": 0,
+          "key": "op-a9f7ad8c-bf52-4ab4-a196-571f086c088b",
+          "op_type": "observation.create",
+          "state": "pending"
+        }
+      ],
+      "result": "PASS",
+      "test": "offline submission stored in IndexedDB outbox"
+    },
+    {
+      "details": {
+        "observation_count_before": 3
+      },
+      "result": "PASS",
+      "test": "server unchanged before reconnect"
+    },
+    {
+      "details": [
+        {
+          "attempts": 0,
+          "key": "op-a9f7ad8c-bf52-4ab4-a196-571f086c088b",
+          "op_type": "observation.create",
+          "state": "pending"
+        }
+      ],
+      "result": "PASS",
+      "test": "same operation remains pending before reconnect"
+    },
+    {
+      "details": {
+        "body": {
+          "results": [
+            {
+              "client_op_id": "op-a9f7ad8c-bf52-4ab4-a196-571f086c088b",
+              "detail": "Observation recorded.",
+              "generated_alert_ids": [],
+              "observation_id": "70d1f0d8-5283-402d-8902-cdeafd8c9bf7",
+              "patient_id": "9bddfe0f-1005-4f2c-b742-efa40b9287ec",
+              "status": "applied"
+            }
+          ],
+          "server_time": "2026-12-14T16:33:49.348306+00:00",
+          "summary": {
+            "applied": 1
+          }
+        },
+        "http_status": 200
+      },
+      "result": "PASS",
+      "test": "server applied operation while browser received no sync response"
+    },
+    {
+      "details": [
+        {
+          "attempts": 1,
+          "key": "op-a9f7ad8c-bf52-4ab4-a196-571f086c088b",
+          "op_type": "observation.create",
+          "state": "pending"
+        }
+      ],
+      "result": "PASS",
+      "test": "client retained the same operation after lost response"
+    },
+    {
+      "details": {
+        "client_op_id": "op-a9f7ad8c-bf52-4ab4-a196-571f086c088b",
+        "intercepted_attempts": [
+          {
+            "forwarded_to_server": true,
+            "ids": [
+              "op-a9f7ad8c-bf52-4ab4-a196-571f086c088b"
+            ]
+          }
+        ],
+        "retry_request_ids": [
+          "op-a9f7ad8c-bf52-4ab4-a196-571f086c088b"
+        ],
+        "retry_result": {
+          "client_op_id": "op-a9f7ad8c-bf52-4ab4-a196-571f086c088b",
+          "detail": "Observation recorded.",
+          "generated_alert_ids": [],
+          "observation_id": "70d1f0d8-5283-402d-8902-cdeafd8c9bf7",
+          "original_status": "applied",
+          "patient_id": "9bddfe0f-1005-4f2c-b742-efa40b9287ec",
+          "status": "duplicate"
+        }
+      },
+      "result": "PASS",
+      "test": "retry submitted the identical client operation ID"
+    },
+    {
+      "details": {
+        "http_status": 200,
+        "result": {
+          "client_op_id": "op-a9f7ad8c-bf52-4ab4-a196-571f086c088b",
+          "detail": "Observation recorded.",
+          "generated_alert_ids": [],
+          "observation_id": "70d1f0d8-5283-402d-8902-cdeafd8c9bf7",
+          "original_status": "applied",
+          "patient_id": "9bddfe0f-1005-4f2c-b742-efa40b9287ec",
+          "status": "duplicate"
+        }
+      },
+      "result": "PASS",
+      "test": "server returned duplicate receipt rather than applying a second time"
+    },
+    {
+      "details": {
+        "matching_observations": [
+          {
+            "fetal_heart_rate": 140,
+            "id": "70d1f0d8-5283-402d-8902-cdeafd8c9bf7"
+          }
+        ],
+        "observations_after": 4,
+        "observations_before": 3,
+        "receipt_rows_for_operation": [
+          {
+            "client_op_id": "op-a9f7ad8c-bf52-4ab4-a196-571f086c088b",
+            "status": "applied"
+          }
+        ]
+      },
+      "result": "PASS",
+      "test": "one server observation and one receipt exist for the operation"
+    },
+    {
+      "details": {
+        "foreign_key_check": [],
+        "integrity_check": [
+          {
+            "integrity_check": "ok"
+          }
+        ]
+      },
+      "result": "PASS",
+      "test": "isolated database integrity checks pass"
+    }
+  ],
+  "first_server_result": {
+    "body": {
+      "results": [
+        {
+          "client_op_id": "op-a9f7ad8c-bf52-4ab4-a196-571f086c088b",
+          "detail": "Observation recorded.",
+          "generated_alert_ids": [],
+          "observation_id": "70d1f0d8-5283-402d-8902-cdeafd8c9bf7",
+          "patient_id": "9bddfe0f-1005-4f2c-b742-efa40b9287ec",
+          "status": "applied"
+        }
+      ],
+      "server_time": "2026-12-14T16:33:49.348306+00:00",
+      "summary": {
+        "applied": 1
+      }
+    },
+    "http_status": 200
+  },
+  "operation_id": "op-a9f7ad8c-bf52-4ab4-a196-571f086c088b",
+  "submissions": [
+    {
+      "forwarded_to_server": true,
+      "ids": [
+        "op-a9f7ad8c-bf52-4ab4-a196-571f086c088b"
+      ]
+    }
+  ]
+}

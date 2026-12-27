@@ -1,0 +1,12 @@
+{
+  "run_id": "682070d5-18e0-4faa-9c50-f2603cd56a7a",
+  "created_at": "2026-12-15T16:59:44.361506+00:00",
+  "resolved_temporary_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage43a-682070d5-18e0-4faa-9c50-f2603cd56a7a",
+  "database_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage43a-682070d5-18e0-4faa-9c50-f2603cd56a7a\\database\\synthetic.sqlite3",
+  "upload_fixture_directory": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage43a-682070d5-18e0-4faa-9c50-f2603cd56a7a\\uploads",
+  "browser_context_or_profile_id": null,
+  "browser_state_used": false,
+  "designation": "synthetic-only",
+  "setup_outcome": "failed: InterruptedError",
+  "teardown_outcome": "succeeded"
+}

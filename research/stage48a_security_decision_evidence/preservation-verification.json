@@ -1,0 +1,15 @@
+﻿{
+    "status":  "PASS",
+    "application_source_modified":  false,
+    "dependency_manifest_modified":  false,
+    "production_database_opened":  false,
+    "existing_upload_directory_read":  false,
+    "browser_profile_or_indexeddb_accessed":  false,
+    "protected_stage20_or_stage22_accessed":  false,
+    "release_zip_or_manifest_modified":  false,
+    "previous_evidence_modified":  false,
+    "server_started":  false,
+    "migration_or_seed_run":  false,
+    "git_commands_run":  false,
+    "credentials_or_certificates_generated":  false
+}

@@ -1,0 +1,294 @@
+{
+  "consistency_rule": "Snapshot batches must be complete and match a committed batch manifest; snapshots need not contain every later writer batch.",
+  "repetitions": [
+    {
+      "backup_api_result": "PASS",
+      "final_source_batch_count": 6,
+      "progress_callbacks": [
+        {
+          "remaining": 6,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 6,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 5,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 4,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 3,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 2,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 1,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 0,
+          "status": 101,
+          "total": 7
+        }
+      ],
+      "repetition_id": "repeat-01-572c060b-375a-4aaa-8bad-3555081e9f9d",
+      "snapshot_accepted": true,
+      "snapshot_batch_count": 1,
+      "snapshot_batch_ids": [
+        "synthetic-batch-synthetic-repeat-01-572c060b-375a-4aaa-8bad-3555081e9f9d-01"
+      ],
+      "snapshot_completed": true,
+      "snapshot_foreign_key_check": "pass",
+      "snapshot_integrity_check": "ok",
+      "snapshot_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46b-7cd4680c-c6e5-4860-a735-0c300990f830\\repetitions\\repeat-01-572c060b-375a-4aaa-8bad-3555081e9f9d\\synthetic-snapshot.sqlite3",
+      "snapshot_start_coordination": "backup_started",
+      "source_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46b-7cd4680c-c6e5-4860-a735-0c300990f830\\repetitions\\repeat-01-572c060b-375a-4aaa-8bad-3555081e9f9d\\synthetic-source.sqlite3",
+      "writer": {
+        "attempted": 6,
+        "committed": [
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-01-572c060b-375a-4aaa-8bad-3555081e9f9d-01",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-01-572c060b-375a-4aaa-8bad-3555081e9f9d-02",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-01-572c060b-375a-4aaa-8bad-3555081e9f9d-03",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-01-572c060b-375a-4aaa-8bad-3555081e9f9d-04",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-01-572c060b-375a-4aaa-8bad-3555081e9f9d-05",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-01-572c060b-375a-4aaa-8bad-3555081e9f9d-06",
+            "item_count": 6,
+            "transaction_count": 3
+          }
+        ],
+        "failed": [],
+        "rolled_back": []
+      },
+      "writer_run_id": "synthetic-repeat-01-572c060b-375a-4aaa-8bad-3555081e9f9d"
+    },
+    {
+      "backup_api_result": "PASS",
+      "final_source_batch_count": 6,
+      "progress_callbacks": [
+        {
+          "remaining": 6,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 6,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 5,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 4,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 3,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 2,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 1,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 0,
+          "status": 101,
+          "total": 7
+        }
+      ],
+      "repetition_id": "repeat-02-12da4c24-ef41-4b7a-87fc-3510780e9454",
+      "snapshot_accepted": true,
+      "snapshot_batch_count": 1,
+      "snapshot_batch_ids": [
+        "synthetic-batch-synthetic-repeat-02-12da4c24-ef41-4b7a-87fc-3510780e9454-01"
+      ],
+      "snapshot_completed": true,
+      "snapshot_foreign_key_check": "pass",
+      "snapshot_integrity_check": "ok",
+      "snapshot_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46b-7cd4680c-c6e5-4860-a735-0c300990f830\\repetitions\\repeat-02-12da4c24-ef41-4b7a-87fc-3510780e9454\\synthetic-snapshot.sqlite3",
+      "snapshot_start_coordination": "backup_started",
+      "source_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46b-7cd4680c-c6e5-4860-a735-0c300990f830\\repetitions\\repeat-02-12da4c24-ef41-4b7a-87fc-3510780e9454\\synthetic-source.sqlite3",
+      "writer": {
+        "attempted": 6,
+        "committed": [
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-02-12da4c24-ef41-4b7a-87fc-3510780e9454-01",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-02-12da4c24-ef41-4b7a-87fc-3510780e9454-02",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-02-12da4c24-ef41-4b7a-87fc-3510780e9454-03",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-02-12da4c24-ef41-4b7a-87fc-3510780e9454-04",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-02-12da4c24-ef41-4b7a-87fc-3510780e9454-05",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-02-12da4c24-ef41-4b7a-87fc-3510780e9454-06",
+            "item_count": 6,
+            "transaction_count": 3
+          }
+        ],
+        "failed": [],
+        "rolled_back": []
+      },
+      "writer_run_id": "synthetic-repeat-02-12da4c24-ef41-4b7a-87fc-3510780e9454"
+    },
+    {
+      "backup_api_result": "PASS",
+      "final_source_batch_count": 6,
+      "progress_callbacks": [
+        {
+          "remaining": 6,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 6,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 5,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 4,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 3,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 2,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 1,
+          "status": 0,
+          "total": 7
+        },
+        {
+          "remaining": 0,
+          "status": 101,
+          "total": 7
+        }
+      ],
+      "repetition_id": "repeat-03-5e00a35c-e00e-48d0-b418-8e15f5e0ddbe",
+      "snapshot_accepted": true,
+      "snapshot_batch_count": 1,
+      "snapshot_batch_ids": [
+        "synthetic-batch-synthetic-repeat-03-5e00a35c-e00e-48d0-b418-8e15f5e0ddbe-01"
+      ],
+      "snapshot_completed": true,
+      "snapshot_foreign_key_check": "pass",
+      "snapshot_integrity_check": "ok",
+      "snapshot_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46b-7cd4680c-c6e5-4860-a735-0c300990f830\\repetitions\\repeat-03-5e00a35c-e00e-48d0-b418-8e15f5e0ddbe\\synthetic-snapshot.sqlite3",
+      "snapshot_start_coordination": "backup_started",
+      "source_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46b-7cd4680c-c6e5-4860-a735-0c300990f830\\repetitions\\repeat-03-5e00a35c-e00e-48d0-b418-8e15f5e0ddbe\\synthetic-source.sqlite3",
+      "writer": {
+        "attempted": 6,
+        "committed": [
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-03-5e00a35c-e00e-48d0-b418-8e15f5e0ddbe-01",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-03-5e00a35c-e00e-48d0-b418-8e15f5e0ddbe-02",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-03-5e00a35c-e00e-48d0-b418-8e15f5e0ddbe-03",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-03-5e00a35c-e00e-48d0-b418-8e15f5e0ddbe-04",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-03-5e00a35c-e00e-48d0-b418-8e15f5e0ddbe-05",
+            "item_count": 6,
+            "transaction_count": 3
+          },
+          {
+            "batch_id": "synthetic-batch-synthetic-repeat-03-5e00a35c-e00e-48d0-b418-8e15f5e0ddbe-06",
+            "item_count": 6,
+            "transaction_count": 3
+          }
+        ],
+        "failed": [],
+        "rolled_back": []
+      },
+      "writer_run_id": "synthetic-repeat-03-5e00a35c-e00e-48d0-b418-8e15f5e0ddbe"
+    }
+  ],
+  "status": "PASS"
+}

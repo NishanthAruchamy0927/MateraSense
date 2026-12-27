@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "stage20_database_accessed": false,
+  "stage22_backup_accessed": false,
+  "incident_database_accessed": false,
+  "existing_application_database_accessed": false,
+  "existing_upload_directory_read": false,
+  "browser_profile_accessed": false,
+  "indexeddb_accessed": false,
+  "uncertain_stage39_operations_accessed": false,
+  "release_zip_or_manifest_modified": false,
+  "previous_stage_evidence_modified": false,
+  "application_server_started": false,
+  "migrations_or_seeds_run_against_existing_database": false,
+  "git_commands_run": false,
+  "real_credentials_generated": false
+}

@@ -1,0 +1,9 @@
+{
+  "auxiliary_owned_roots_removed": true,
+  "ownership_marker_matched": true,
+  "resolved_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-11380241-87a8-471a-97c7-59b53d4598d4",
+  "run_root_removed": true,
+  "simulated_failure_retried_after_owner_check": true,
+  "status": "PASS",
+  "uncertain_owner_root_removed_only_after_marker_restored": true
+}

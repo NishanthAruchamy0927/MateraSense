@@ -1,0 +1,15 @@
+{
+  "patient_selection":true,
+  "observation_capture":true,
+  "validation":true,
+  "alert_generation":true,
+  "rule_provenance":true,
+  "acknowledgment":true,
+  "action_recording":true,
+  "handover":true,
+  "offline_capture":true,
+  "sync_recovery":true,
+  "dashboard_review":true,
+  "deterministic_real_browser_run":false,
+  "limitation":"Existing backend and frontend tests cover the synthetic chain; no fresh real-browser server run was claimed."
+}

@@ -1,0 +1,13 @@
+{
+  "method":"60-row matrix; count source and executed test evidence only",
+  "implemented_and_tested":18,
+  "implemented_partially":12,
+  "documented_only":2,
+  "not_implemented":25,
+  "not_verifiable":3,
+  "coverage_percent":30.0,
+  "stage49a_count":18,
+  "stage51a_count":18,
+  "delta":0,
+  "reason":"Stage51A added UI/reporting and metric tests, but did not complete a new externally blocked challenge capability; no clinical/dataset capability is promoted."
+}

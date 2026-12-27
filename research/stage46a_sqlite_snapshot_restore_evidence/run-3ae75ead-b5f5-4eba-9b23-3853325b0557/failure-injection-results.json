@@ -1,0 +1,119 @@
+{
+  "cases": {
+    "restore.backup_api_failure": {
+      "outcome": "PASS",
+      "partial_restore_rejected": true,
+      "verified_snapshot_preserved": true
+    },
+    "restore.destination_collision": {
+      "existing_synthetic_sentinel_unchanged": true,
+      "outcome": "PASS"
+    },
+    "restore.destination_outside_owned_root": {
+      "outcome": "PASS",
+      "rejected_before_filesystem_probe_or_open": true
+    },
+    "restore.incomplete_snapshot": {
+      "incomplete_snapshot_rejected_before_restore": true,
+      "outcome": "PASS"
+    },
+    "restore.invalid_snapshot": {
+      "invalid_snapshot_rejected_before_restore_destination_creation": true,
+      "outcome": "PASS"
+    },
+    "restore.restored_integrity_failure": {
+      "non_ok_integrity_result_rejected": true,
+      "outcome": "PASS",
+      "physical_corruption_used": false
+    },
+    "restore.restored_relationship_mismatch": {
+      "outcome": "PASS",
+      "referentially_valid_but_unexpected_relationship_rejected": true
+    },
+    "snapshot.backup_api_failure": {
+      "outcome": "PASS",
+      "partial_destination_rejected": true,
+      "source_preserved": true
+    },
+    "snapshot.destination_collision": {
+      "existing_synthetic_sentinel_unchanged": true,
+      "outcome": "PASS",
+      "sqlite_opened": false
+    },
+    "snapshot.destination_outside_owned_root": {
+      "outcome": "PASS",
+      "rejected_before_filesystem_probe_or_open": true
+    },
+    "snapshot.foreign_key_verification_failure": {
+      "outcome": "PASS",
+      "synthetic_orphan_rejected": true
+    },
+    "snapshot.incomplete_snapshot": {
+      "empty_database_not_accepted": true,
+      "outcome": "PASS"
+    },
+    "snapshot.integrity_check_failure": {
+      "non_ok_integrity_result_rejected": true,
+      "outcome": "PASS",
+      "physical_corruption_used": false
+    },
+    "snapshot.source_open_failure": {
+      "missing_source_rejected_before_destination_creation": true,
+      "outcome": "PASS"
+    }
+  },
+  "cleanup_cases": {
+    "cleanup_failure_and_verified_retry": {
+      "first_failure_reported": true,
+      "ownership_revalidated_before_retry": true,
+      "retry_removed_root": true,
+      "root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-cleanup-failure-7ae87dd4-6a36-44ae-85dd-8b23e529d648",
+      "root_retained_after_failure": true,
+      "run_id": "7ae87dd4-6a36-44ae-85dd-8b23e529d648",
+      "status": "PASS"
+    },
+    "uncertain_ownership_blocks_cleanup": {
+      "root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-cleanup-uncertain-8559a720-6430-4bb7-9913-f5eb15faecf7",
+      "root_retained": true,
+      "run_id": "8559a720-6430-4bb7-9913-f5eb15faecf7",
+      "sentinel_unchanged": true,
+      "status": "PASS"
+    },
+    "verified_ownership_cleanup": {
+      "root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-cleanup-valid-c8ab9e03-9b47-4cd2-b71b-4bc5163c25f7",
+      "root_removed": true,
+      "run_id": "c8ab9e03-9b47-4cd2-b71b-4bc5163c25f7",
+      "status": "PASS"
+    }
+  },
+  "interrupted_operations": {
+    "after_restore_before_verification": {
+      "destination_exists_but_was_unverified_at_interruption": true,
+      "status": "PASS",
+      "subsequent_independent_verification": true
+    },
+    "after_snapshot_before_verification": {
+      "destination_exists_but_was_unverified_at_interruption": true,
+      "status": "PASS",
+      "subsequent_independent_verification": true
+    },
+    "before_restore_creation": {
+      "destination_exists": false,
+      "status": "PASS"
+    },
+    "before_snapshot_creation": {
+      "destination_exists": false,
+      "status": "PASS"
+    },
+    "during_restore": {
+      "partial_destination_accepted": false,
+      "partial_destination_exists": true,
+      "status": "PASS"
+    },
+    "during_snapshot_creation": {
+      "partial_destination_accepted": false,
+      "partial_destination_exists": true,
+      "status": "PASS"
+    }
+  }
+}

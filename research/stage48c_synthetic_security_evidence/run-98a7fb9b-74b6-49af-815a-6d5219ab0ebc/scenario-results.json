@@ -1,0 +1,41 @@
+{
+  "results": [
+    {
+      "scenario": "A_authorized_nurse",
+      "status": "PASS"
+    },
+    {
+      "scenario": "B_unauthorized_patient",
+      "status": "PASS"
+    },
+    {
+      "scenario": "C_revoked_user",
+      "status": "PASS"
+    },
+    {
+      "scenario": "D_revoked_device",
+      "status": "PASS"
+    },
+    {
+      "scenario": "E_expired_session",
+      "status": "PASS"
+    },
+    {
+      "scenario": "F_offline_policy",
+      "status": "PASS"
+    },
+    {
+      "scenario": "G_provider_outage",
+      "status": "PASS"
+    },
+    {
+      "scenario": "H_identity_spoofing",
+      "status": "PASS"
+    },
+    {
+      "scenario": "I_audit_integrity",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

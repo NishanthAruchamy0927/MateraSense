@@ -1,0 +1,2134 @@
+diff -ruN '--exclude=node_modules' '--exclude=dist' '--exclude=tsconfig.tsbuildinfo' '--exclude=*.tsbuildinfo' baseline/frontend/package-lock.json work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/package-lock.json
+--- baseline/frontend/package-lock.json	2026-12-10 14:59:35.000000000 +0000
++++ work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/package-lock.json	2026-12-11 00:32:55.525755504 +0000
+@@ -9,14 +9,14 @@
+       "version": "0.1.0",
+       "dependencies": {
+         "@fontsource-variable/source-sans-3": "^5.3.2",
+-        "@hookform/resolvers": "^3.9.1",
++        "@hookform/resolvers": "^5.9.2",
+         "lucide-react": "^0.468.0",
+         "react": "^18.3.1",
+         "react-dom": "^18.3.1",
+         "react-hook-form": "^7.54.2",
+         "react-router-dom": "^7.1.1",
+         "recharts": "^2.15.0",
+-        "zod": "^3.24.1"
++        "zod": "^4.6.7"
+       },
+       "devDependencies": {
+         "@types/react": "^18.3.12",
+@@ -27,7 +27,7 @@
+         "tailwindcss": "^3.4.17",
+         "typescript": "~5.6.2",
+         "vite": "^6.0.5",
+-        "vitest": "^2.1.9"
++        "vitest": "^4.1.12"
+       }
+     },
+     "node_modules/@alloc/quick-lru": {
+@@ -786,12 +786,113 @@
+       }
+     },
+     "node_modules/@hookform/resolvers": {
+-      "version": "3.10.0",
+-      "resolved": "https://registry.npmjs.org/@hookform/resolvers/-/resolvers-3.10.0.tgz",
+-      "integrity": "sha512-79Dv+3mDF7i+2ajj7SkypSKHhl1cbln1OGavqrsF7p6mbUv11xpqpacPsGDCTRvCSjEEIez2ef1NveSVL3b0Ag==",
+-      "license": "MIT",
+-      "peerDependencies": {
+-        "react-hook-form": "^7.0.0"
++      "version": "5.9.2",
++      "resolved": "https://registry.npmjs.org/@hookform/resolvers/-/resolvers-5.9.2.tgz",
++      "integrity": "sha512-RtjTnZqsC38s4NKp2XO3fD8IA5uyN4tB7McQ5C6uiMPcV+WWO8F+wVa3e+BXUpH2ScgxghAlwFRMVqjT9WChAQ==",
++      "license": "MIT",
++      "dependencies": {
++        "@standard-schema/utils": "^0.3.0"
++      },
++      "peerDependencies": {
++        "@sinclair/typebox": ">=0.25.24",
++        "@standard-schema/spec": "^1.0.0",
++        "@typeschema/main": ">=0.13.7",
++        "@vinejs/vine": "^2.0.0 || ^3.0.0 || ^4.0.0",
++        "ajv": "^8.12.0",
++        "ajv-errors": "^3.0.0",
++        "ajv-formats": "^2.1.1",
++        "arktype": "^2.0.0",
++        "ata-validator": "^1.23.0",
++        "class-transformer": ">=0.4.0",
++        "class-validator": ">=0.12.0",
++        "computed-types": "^1.0.0",
++        "effect": "^3.10.3",
++        "fluentvalidation-ts": "^3.0.0",
++        "fp-ts": "^2.7.0",
++        "io-ts": "^2.0.0",
++        "joi": "^17.0.0 || ^18.0.0",
++        "nope-validator": ">=0.12.0",
++        "react-hook-form": "^7.55.0",
++        "superstruct": ">=0.12.0",
++        "typanion": "^3.3.2",
++        "valibot": ">=0.31.0 || ^1.0.0-beta.4 || ^1.0.0-rc",
++        "vest": ">=6.0.0",
++        "yup": "^1.0.0",
++        "zod": "^3.25.0 || ^4.0.0"
++      },
++      "peerDependenciesMeta": {
++        "@sinclair/typebox": {
++          "optional": true
++        },
++        "@standard-schema/spec": {
++          "optional": true
++        },
++        "@typeschema/main": {
++          "optional": true
++        },
++        "@vinejs/vine": {
++          "optional": true
++        },
++        "ajv": {
++          "optional": true
++        },
++        "ajv-errors": {
++          "optional": true
++        },
++        "ajv-formats": {
++          "optional": true
++        },
++        "arktype": {
++          "optional": true
++        },
++        "ata-validator": {
++          "optional": true
++        },
++        "class-transformer": {
++          "optional": true
++        },
++        "class-validator": {
++          "optional": true
++        },
++        "computed-types": {
++          "optional": true
++        },
++        "effect": {
++          "optional": true
++        },
++        "fluentvalidation-ts": {
++          "optional": true
++        },
++        "fp-ts": {
++          "optional": true
++        },
++        "io-ts": {
++          "optional": true
++        },
++        "joi": {
++          "optional": true
++        },
++        "nope-validator": {
++          "optional": true
++        },
++        "superstruct": {
++          "optional": true
++        },
++        "typanion": {
++          "optional": true
++        },
++        "valibot": {
++          "optional": true
++        },
++        "vest": {
++          "optional": true
++        },
++        "yup": {
++          "optional": true
++        },
++        "zod": {
++          "optional": true
++        }
+       }
+     },
+     "node_modules/@jridgewell/gen-mapping": {
+@@ -1253,6 +1354,19 @@
+         "win32"
+       ]
+     },
++    "node_modules/@standard-schema/spec": {
++      "version": "1.1.0",
++      "resolved": "https://registry.npmjs.org/@standard-schema/spec/-/spec-1.1.0.tgz",
++      "integrity": "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==",
++      "devOptional": true,
++      "license": "MIT"
++    },
++    "node_modules/@standard-schema/utils": {
++      "version": "0.3.0",
++      "resolved": "https://registry.npmjs.org/@standard-schema/utils/-/utils-0.3.0.tgz",
++      "integrity": "sha512-e7Mew686owMaPJVNNLs55PUvgz371nKgwsc4vxE49zsODpJEnxgxRo2y/OKrqueavXgZNMDVj3DdHFlaSAeU8g==",
++      "license": "MIT"
++    },
+     "node_modules/@types/babel__core": {
+       "version": "7.20.5",
+       "resolved": "https://registry.npmjs.org/@types/babel__core/-/babel__core-7.20.5.tgz",
+@@ -1298,6 +1412,17 @@
+         "@babel/types": "^7.28.2"
+       }
+     },
++    "node_modules/@types/chai": {
++      "version": "5.2.3",
++      "resolved": "https://registry.npmjs.org/@types/chai/-/chai-5.2.3.tgz",
++      "integrity": "sha512-Mw558oeA9fFbv65/y4mHtXDs9bPnFMZAL/jxdPFUpOHHIXX91mcgEHbS5Lahr+pwZFR8A7GQleRWeI6cGFC2UA==",
++      "dev": true,
++      "license": "MIT",
++      "dependencies": {
++        "@types/deep-eql": "*",
++        "assertion-error": "^2.0.1"
++      }
++    },
+     "node_modules/@types/d3-array": {
+       "version": "3.2.2",
+       "resolved": "https://registry.npmjs.org/@types/d3-array/-/d3-array-3.2.2.tgz",
+@@ -1361,6 +1486,13 @@
+       "integrity": "sha512-Ps3T8E8dZDam6fUyNiMkekK3XUsaUEik+idO9/YjPtfj2qruF8tFBXS7XhtE4iIXBLxhmLjP3SXpLhVf21I9Lw==",
+       "license": "MIT"
+     },
++    "node_modules/@types/deep-eql": {
++      "version": "4.0.2",
++      "resolved": "https://registry.npmjs.org/@types/deep-eql/-/deep-eql-4.0.2.tgz",
++      "integrity": "sha512-c9h9dVVMigMPc4bwTvC5dxqtqJZwQPePsWjPlpSOnojbor6pGqdk541lfA7AqFQr5pB1BRdq0juY9db81BwyFw==",
++      "dev": true,
++      "license": "MIT"
++    },
+     "node_modules/@types/estree": {
+       "version": "1.0.11",
+       "resolved": "https://registry.npmjs.org/@types/estree/-/estree-1.0.11.tgz",
+@@ -1418,86 +1550,113 @@
+       }
+     },
+     "node_modules/@vitest/expect": {
+-      "version": "2.1.9",
+-      "resolved": "https://registry.npmjs.org/@vitest/expect/-/expect-2.1.9.tgz",
+-      "integrity": "sha512-UJCIkTBenHeKT1TTlKMJWy1laZewsRIzYighyYiJKZreqtdxSos/S1t+ktRMQWu2CKqaarrkeszJx1cgC5tGZw==",
++      "version": "4.1.12",
++      "resolved": "https://registry.npmjs.org/@vitest/expect/-/expect-4.1.12.tgz",
++      "integrity": "sha512-vFlTt+YEu9WBpNjdGayNmlMVzrWPi1+sv853/7t2FU7hpO5gAFBKHzQmkCq5Xjpr+evegF2994LQT3hF3mRlqQ==",
++      "dev": true,
++      "license": "MIT",
++      "dependencies": {
++        "@standard-schema/spec": "^1.1.0",
++        "@types/chai": "^5.2.2",
++        "@vitest/spy": "4.1.12",
++        "@vitest/utils": "4.1.12",
++        "chai": "^6.2.2",
++        "tinyrainbow": "^3.1.0"
++      },
++      "funding": {
++        "url": "https://opencollective.com/vitest"
++      }
++    },
++    "node_modules/@vitest/mocker": {
++      "version": "4.1.12",
++      "resolved": "https://registry.npmjs.org/@vitest/mocker/-/mocker-4.1.12.tgz",
++      "integrity": "sha512-fKShNpKZzupWZuY0z7egydvL0sqW4INEZBEExMBMAa6izlENEVHwoXgdaTCaBZ5fwlr4xf2o1wXC83n9RpO+NA==",
+       "dev": true,
+       "license": "MIT",
+       "dependencies": {
+-        "@vitest/spy": "2.1.9",
+-        "@vitest/utils": "2.1.9",
+-        "chai": "^5.1.2",
+-        "tinyrainbow": "^1.2.0"
++        "@vitest/spy": "4.1.12",
++        "estree-walker": "^3.0.3",
++        "magic-string": "^0.30.21"
+       },
+       "funding": {
+         "url": "https://opencollective.com/vitest"
++      },
++      "peerDependencies": {
++        "msw": "^2.4.9",
++        "vite": "^6.0.0 || ^7.0.0 || ^8.0.0"
++      },
++      "peerDependenciesMeta": {
++        "msw": {
++          "optional": true
++        },
++        "vite": {
++          "optional": true
++        }
+       }
+     },
+     "node_modules/@vitest/pretty-format": {
+-      "version": "2.1.9",
+-      "resolved": "https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-2.1.9.tgz",
+-      "integrity": "sha512-KhRIdGV2U9HOUzxfiHmY8IFHTdqtOhIzCpd8WRdJiE7D/HUcZVD0EgQCVjm+Q9gkUXWgBvMmTtZgIG48wq7sOQ==",
++      "version": "4.1.12",
++      "resolved": "https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-4.1.12.tgz",
++      "integrity": "sha512-XW9O8+Mxx4VpCtkYdMJLZQQwsVryP9wk7cPKDxtXFfwSak6yRh5+2fep/Y0XF/ElBvJHq8bcYdi6aeuai0opZA==",
+       "dev": true,
+       "license": "MIT",
+       "dependencies": {
+-        "tinyrainbow": "^1.2.0"
++        "tinyrainbow": "^3.1.0"
+       },
+       "funding": {
+         "url": "https://opencollective.com/vitest"
+       }
+     },
+     "node_modules/@vitest/runner": {
+-      "version": "2.1.9",
+-      "resolved": "https://registry.npmjs.org/@vitest/runner/-/runner-2.1.9.tgz",
+-      "integrity": "sha512-ZXSSqTFIrzduD63btIfEyOmNcBmQvgOVsPNPe0jYtESiXkhd8u2erDLnMxmGrDCwHCCHE7hxwRDCT3pt0esT4g==",
++      "version": "4.1.12",
++      "resolved": "https://registry.npmjs.org/@vitest/runner/-/runner-4.1.12.tgz",
++      "integrity": "sha512-NKlVKCr5QnCe8jijdMnmkpHHU+WTqiLFR6G0pHji9uRjXK9xJl1k1nTw6F3pOOj2PDcsDt2GKQMI7wIsaT491w==",
+       "dev": true,
+       "license": "MIT",
+       "dependencies": {
+-        "@vitest/utils": "2.1.9",
+-        "pathe": "^1.1.2"
++        "@vitest/utils": "4.1.12",
++        "pathe": "^2.0.3"
+       },
+       "funding": {
+         "url": "https://opencollective.com/vitest"
+       }
+     },
+     "node_modules/@vitest/snapshot": {
+-      "version": "2.1.9",
+-      "resolved": "https://registry.npmjs.org/@vitest/snapshot/-/snapshot-2.1.9.tgz",
+-      "integrity": "sha512-oBO82rEjsxLNJincVhLhaxxZdEtV0EFHMK5Kmx5sJ6H9L183dHECjiefOAdnqpIgT5eZwT04PoggUnW88vOBNQ==",
++      "version": "4.1.12",
++      "resolved": "https://registry.npmjs.org/@vitest/snapshot/-/snapshot-4.1.12.tgz",
++      "integrity": "sha512-ko1y1Qgb/slzQ9mr+b89Cuqud8WG1TKtsPD8r7ZUBdvVOGt85Af2HwCqHujrhwJq95hs/9RM7fcAPg57o1vlzw==",
+       "dev": true,
+       "license": "MIT",
+       "dependencies": {
+-        "@vitest/pretty-format": "2.1.9",
+-        "magic-string": "^0.30.12",
+-        "pathe": "^1.1.2"
++        "@vitest/pretty-format": "4.1.12",
++        "@vitest/utils": "4.1.12",
++        "magic-string": "^0.30.21",
++        "pathe": "^2.0.3"
+       },
+       "funding": {
+         "url": "https://opencollective.com/vitest"
+       }
+     },
+     "node_modules/@vitest/spy": {
+-      "version": "2.1.9",
+-      "resolved": "https://registry.npmjs.org/@vitest/spy/-/spy-2.1.9.tgz",
+-      "integrity": "sha512-E1B35FwzXXTs9FHNK6bDszs7mtydNi5MIfUWpceJ8Xbfb1gBMscAnwLbEu+B44ed6W3XjL9/ehLPHR1fkf1KLQ==",
++      "version": "4.1.12",
++      "resolved": "https://registry.npmjs.org/@vitest/spy/-/spy-4.1.12.tgz",
++      "integrity": "sha512-RGq9x4JNGNTZHEJxvN0oSiJjeSCExm0n2gZKKJZHY9cX5AVA6M7VJILBT3ZJ/tJ/0J9uWT7fETV9/btoi//vSg==",
+       "dev": true,
+       "license": "MIT",
+-      "dependencies": {
+-        "tinyspy": "^3.0.2"
+-      },
+       "funding": {
+         "url": "https://opencollective.com/vitest"
+       }
+     },
+     "node_modules/@vitest/utils": {
+-      "version": "2.1.9",
+-      "resolved": "https://registry.npmjs.org/@vitest/utils/-/utils-2.1.9.tgz",
+-      "integrity": "sha512-v0psaMSkNJ3A2NMrUEHFRzJtDPFn+/VWZ5WxImB21T9fjucJRmS7xCS3ppEnARb9y11OAzaD+P2Ps+b+BGX5iQ==",
++      "version": "4.1.12",
++      "resolved": "https://registry.npmjs.org/@vitest/utils/-/utils-4.1.12.tgz",
++      "integrity": "sha512-Q3awXrwOfEV+qc3WmO5ONyE0yO7Q1gQ9/oyHxGLZ/pl7N3NO/ZztqQwKLuwMkV+CA1JYSIeO3gkHnRDIo4AVaA==",
+       "dev": true,
+       "license": "MIT",
+       "dependencies": {
+-        "@vitest/pretty-format": "2.1.9",
+-        "loupe": "^3.1.2",
+-        "tinyrainbow": "^1.2.0"
++        "@vitest/pretty-format": "4.1.12",
++        "convert-source-map": "^2.0.0",
++        "tinyrainbow": "^3.1.0"
+       },
+       "funding": {
+         "url": "https://opencollective.com/vitest"
+@@ -1651,16 +1810,6 @@
+         "node": "^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7"
+       }
+     },
+-    "node_modules/cac": {
+-      "version": "6.7.14",
+-      "resolved": "https://registry.npmjs.org/cac/-/cac-6.7.14.tgz",
+-      "integrity": "sha512-b6Ilus+c3RrdDk+JhLKUAQfzzgLEPy6wcXqS7f/xe1EETvsDP6GORG7SFuOs6cID5YkqchW/LXZbX5bc8j7ZcQ==",
+-      "dev": true,
+-      "license": "MIT",
+-      "engines": {
+-        "node": ">=8"
+-      }
+-    },
+     "node_modules/camelcase-css": {
+       "version": "2.0.1",
+       "resolved": "https://registry.npmjs.org/camelcase-css/-/camelcase-css-2.0.1.tgz",
+@@ -1693,32 +1842,15 @@
+       "license": "CC-BY-4.0"
+     },
+     "node_modules/chai": {
+-      "version": "5.3.3",
+-      "resolved": "https://registry.npmjs.org/chai/-/chai-5.3.3.tgz",
+-      "integrity": "sha512-4zNhdJD/iOjSH0A05ea+Ke6MU5mmpQcbQsSOkgdaUMJ9zTlDTD/GYlwohmIE2u0gaxHYiVHEn1Fw9mZ/ktJWgw==",
++      "version": "6.3.0",
++      "resolved": "https://registry.npmjs.org/chai/-/chai-6.3.0.tgz",
++      "integrity": "sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg==",
+       "dev": true,
+       "license": "MIT",
+-      "dependencies": {
+-        "assertion-error": "^2.0.1",
+-        "check-error": "^2.1.1",
+-        "deep-eql": "^5.0.1",
+-        "loupe": "^3.1.0",
+-        "pathval": "^2.0.0"
+-      },
+       "engines": {
+         "node": ">=18"
+       }
+     },
+-    "node_modules/check-error": {
+-      "version": "2.1.3",
+-      "resolved": "https://registry.npmjs.org/check-error/-/check-error-2.1.3.tgz",
+-      "integrity": "sha512-PAJdDJusoxnwm1VwW07VWwUN1sl7smmC3OKggvndJFadxxDRyFJBX/ggnu/KE4kQAB7a3Dp8f/YXC1FlUprWmA==",
+-      "dev": true,
+-      "license": "MIT",
+-      "engines": {
+-        "node": ">= 16"
+-      }
+-    },
+     "node_modules/chokidar": {
+       "version": "3.6.0",
+       "resolved": "https://registry.npmjs.org/chokidar/-/chokidar-3.6.0.tgz",
+@@ -1947,16 +2079,6 @@
+       "integrity": "sha512-qIMFpTMZmny+MMIitAB6D7iVPEorVw6YQRWkvarTkT4tBeSLLiHzcwj6q0MmYSFCiVpiqPJTJEYIrpcPzVEIvg==",
+       "license": "MIT"
+     },
+-    "node_modules/deep-eql": {
+-      "version": "5.0.2",
+-      "resolved": "https://registry.npmjs.org/deep-eql/-/deep-eql-5.0.2.tgz",
+-      "integrity": "sha512-h5k/5U50IJJFpzfL6nO9jaaumfjO/f2NjK/oYB2Djzm4p9L+3T9qWpZqZ2hAbLPuuYq9wrU08WQyBTL5GbPk5Q==",
+-      "dev": true,
+-      "license": "MIT",
+-      "engines": {
+-        "node": ">=6"
+-      }
+-    },
+     "node_modules/didyoumean": {
+       "version": "1.2.2",
+       "resolved": "https://registry.npmjs.org/didyoumean/-/didyoumean-1.2.2.tgz",
+@@ -1999,9 +2121,9 @@
+       }
+     },
+     "node_modules/es-module-lexer": {
+-      "version": "1.7.0",
+-      "resolved": "https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-1.7.0.tgz",
+-      "integrity": "sha512-jEQoCwk8hyb2AZziIOLhDqpm5+2ww5uIE6lkO/6jcOCusfk6LhMHpXXfBLXTZ7Ydyt0j4VoUQv6uGNYbdW+kBA==",
++      "version": "2.3.2",
++      "resolved": "https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-2.3.2.tgz",
++      "integrity": "sha512-poHGpORABojJJucnV9KbOavETW8lBVnphkW77ER5/BQ5Fz7oXSoCNek7IH3vR5nRjdsEz926ibFYX8KtLQmdyw==",
+       "dev": true,
+       "license": "MIT"
+     },
+@@ -2371,13 +2493,6 @@
+         "loose-envify": "cli.js"
+       }
+     },
+-    "node_modules/loupe": {
+-      "version": "3.2.1",
+-      "resolved": "https://registry.npmjs.org/loupe/-/loupe-3.2.1.tgz",
+-      "integrity": "sha512-CdzqowRJCeLU72bHvWqwRBBlLcMEtIvGrlvef74kMnV2AolS9Y8xUv1I0U/MNAWMhBlKIoyuEgoJ0t/bbwHbLQ==",
+-      "dev": true,
+-      "license": "MIT"
+-    },
+     "node_modules/lru-cache": {
+       "version": "5.1.1",
+       "resolved": "https://registry.npmjs.org/lru-cache/-/lru-cache-5.1.1.tgz",
+@@ -2508,6 +2623,20 @@
+         "node": ">= 6"
+       }
+     },
++    "node_modules/obug": {
++      "version": "2.2.1",
++      "resolved": "https://registry.npmjs.org/obug/-/obug-2.2.1.tgz",
++      "integrity": "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q==",
++      "dev": true,
++      "funding": [
++        "https://github.com/sponsors/sxzz",
++        "https://opencollective.com/debug"
++      ],
++      "license": "MIT",
++      "engines": {
++        "node": ">=12.20.0"
++      }
++    },
+     "node_modules/path-parse": {
+       "version": "1.0.7",
+       "resolved": "https://registry.npmjs.org/path-parse/-/path-parse-1.0.7.tgz",
+@@ -2516,22 +2645,12 @@
+       "license": "MIT"
+     },
+     "node_modules/pathe": {
+-      "version": "1.1.2",
+-      "resolved": "https://registry.npmjs.org/pathe/-/pathe-1.1.2.tgz",
+-      "integrity": "sha512-whLdWMYL2TwI08hn8/ZqAbrVemu0LNaNNJZX73O6qaIdCTfXutsLhMkjdENX0qhsQ9uIimo4/aQOmXkoon2nDQ==",
++      "version": "2.0.3",
++      "resolved": "https://registry.npmjs.org/pathe/-/pathe-2.0.3.tgz",
++      "integrity": "sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w==",
+       "dev": true,
+       "license": "MIT"
+     },
+-    "node_modules/pathval": {
+-      "version": "2.0.1",
+-      "resolved": "https://registry.npmjs.org/pathval/-/pathval-2.0.1.tgz",
+-      "integrity": "sha512-//nshmD55c46FuFw26xV/xFAaB5HF9Xdap7HJBBnrKdAd6/GxDBaNA1870O79+9ueg61cZLSVc+OaFlfmObYVQ==",
+-      "dev": true,
+-      "license": "MIT",
+-      "engines": {
+-        "node": ">= 14.16"
+-      }
+-    },
+     "node_modules/picocolors": {
+       "version": "1.1.1",
+       "resolved": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz",
+@@ -3104,9 +3223,9 @@
+       "license": "MIT"
+     },
+     "node_modules/std-env": {
+-      "version": "3.10.0",
+-      "resolved": "https://registry.npmjs.org/std-env/-/std-env-3.10.0.tgz",
+-      "integrity": "sha512-5GS12FdOZNliM5mAOxFRg7Ir0pWz8MdpYm6AY6VPkGpbA7ZzmbzNcBJQ0GPvvyWgcY7QAhCgf9Uy89I03faLkg==",
++      "version": "4.3.0",
++      "resolved": "https://registry.npmjs.org/std-env/-/std-env-4.3.0.tgz",
++      "integrity": "sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==",
+       "dev": true,
+       "license": "MIT"
+     },
+@@ -3221,11 +3340,14 @@
+       "license": "MIT"
+     },
+     "node_modules/tinyexec": {
+-      "version": "0.3.2",
+-      "resolved": "https://registry.npmjs.org/tinyexec/-/tinyexec-0.3.2.tgz",
+-      "integrity": "sha512-KQQR9yN7R5+OSwaK0XQoj22pwHoTlgYqmUscPYoknOoWCWfj/5/ABTMRi69FrKU5ffPVh5QcFikpWJI/P1ocHA==",
++      "version": "1.5.1",
++      "resolved": "https://registry.npmjs.org/tinyexec/-/tinyexec-1.5.1.tgz",
++      "integrity": "sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==",
+       "dev": true,
+-      "license": "MIT"
++      "license": "MIT",
++      "engines": {
++        "node": ">=18"
++      }
+     },
+     "node_modules/tinyglobby": {
+       "version": "0.2.17",
+@@ -3275,30 +3397,10 @@
+         "url": "https://github.com/sponsors/jonschlinkert"
+       }
+     },
+-    "node_modules/tinypool": {
+-      "version": "1.1.1",
+-      "resolved": "https://registry.npmjs.org/tinypool/-/tinypool-1.1.1.tgz",
+-      "integrity": "sha512-Zba82s87IFq9A9XmjiX5uZA/ARWDrB03OHlq+Vw1fSdt0I+4/Kutwy8BP4Y/y/aORMo61FQ0vIb5j44vSo5Pkg==",
+-      "dev": true,
+-      "license": "MIT",
+-      "engines": {
+-        "node": "^18.0.0 || >=20.0.0"
+-      }
+-    },
+     "node_modules/tinyrainbow": {
+-      "version": "1.2.0",
+-      "resolved": "https://registry.npmjs.org/tinyrainbow/-/tinyrainbow-1.2.0.tgz",
+-      "integrity": "sha512-weEDEq7Z5eTHPDh4xjX789+fHfF+P8boiFB+0vbWzpbnbsEr/GRaohi/uMKxg8RZMXnl1ItAi/IUHWMsjDV7kQ==",
+-      "dev": true,
+-      "license": "MIT",
+-      "engines": {
+-        "node": ">=14.0.0"
+-      }
+-    },
+-    "node_modules/tinyspy": {
+-      "version": "3.0.2",
+-      "resolved": "https://registry.npmjs.org/tinyspy/-/tinyspy-3.0.2.tgz",
+-      "integrity": "sha512-n1cw8k1k0x4pgA2+9XrOkFydTerNcJ1zWCO5Nn9scWHTD+5tp8dghT2x1uduQePZTZgd3Tupf+x9BxJjeJi77Q==",
++      "version": "3.2.1",
++      "resolved": "https://registry.npmjs.org/tinyrainbow/-/tinyrainbow-3.2.1.tgz",
++      "integrity": "sha512-r3yUlyWK2Y942xGPwo7OOb0Qsb6/XtFfcyZxbCbvHjhg5BsyjbWwaWIrubnOprzT22aJQo5JgC4ChRlg6AscgA==",
+       "dev": true,
+       "license": "MIT",
+       "engines": {
+@@ -3474,519 +3576,6 @@
+         }
+       }
+     },
+-    "node_modules/vite-node": {
+-      "version": "2.1.9",
+-      "resolved": "https://registry.npmjs.org/vite-node/-/vite-node-2.1.9.tgz",
+-      "integrity": "sha512-AM9aQ/IPrW/6ENLQg3AGY4K1N2TGZdR5e4gu/MmmR2xR3Ll1+dib+nook92g4TV3PXVyeyxdWwtaCAiUL0hMxA==",
+-      "dev": true,
+-      "license": "MIT",
+-      "dependencies": {
+-        "cac": "^6.7.14",
+-        "debug": "^4.3.7",
+-        "es-module-lexer": "^1.5.4",
+-        "pathe": "^1.1.2",
+-        "vite": "^5.0.0"
+-      },
+-      "bin": {
+-        "vite-node": "vite-node.mjs"
+-      },
+-      "engines": {
+-        "node": "^18.0.0 || >=20.0.0"
+-      },
+-      "funding": {
+-        "url": "https://opencollective.com/vitest"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/aix-ppc64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/aix-ppc64/-/aix-ppc64-0.21.5.tgz",
+-      "integrity": "sha512-1SDgH6ZSPTlggy1yI6+Dbkiz8xzpHJEVAlF/AM1tHPLsf5STom9rwtjE4hKAF20FfXXNTFqEYXyJNWh1GiZedQ==",
+-      "cpu": [
+-        "ppc64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "aix"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/android-arm": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/android-arm/-/android-arm-0.21.5.tgz",
+-      "integrity": "sha512-vCPvzSjpPHEi1siZdlvAlsPxXl7WbOVUBBAowWug4rJHb68Ox8KualB+1ocNvT5fjv6wpkX6o/iEpbDrf68zcg==",
+-      "cpu": [
+-        "arm"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "android"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/android-arm64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/android-arm64/-/android-arm64-0.21.5.tgz",
+-      "integrity": "sha512-c0uX9VAUBQ7dTDCjq+wdyGLowMdtR/GoC2U5IYk/7D1H1JYC0qseD7+11iMP2mRLN9RcCMRcjC4YMclCzGwS/A==",
+-      "cpu": [
+-        "arm64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "android"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/android-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/android-x64/-/android-x64-0.21.5.tgz",
+-      "integrity": "sha512-D7aPRUUNHRBwHxzxRvp856rjUHRFW1SdQATKXH2hqA0kAZb1hKmi02OpYRacl0TxIGz/ZmXWlbZgjwWYaCakTA==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "android"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/darwin-arm64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.21.5.tgz",
+-      "integrity": "sha512-DwqXqZyuk5AiWWf3UfLiRDJ5EDd49zg6O9wclZ7kUMv2WRFr4HKjXp/5t8JZ11QbQfUS6/cRCKGwYhtNAY88kQ==",
+-      "cpu": [
+-        "arm64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "darwin"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/darwin-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/darwin-x64/-/darwin-x64-0.21.5.tgz",
+-      "integrity": "sha512-se/JjF8NlmKVG4kNIuyWMV/22ZaerB+qaSi5MdrXtd6R08kvs2qCN4C09miupktDitvh8jRFflwGFBQcxZRjbw==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "darwin"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/freebsd-arm64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/freebsd-arm64/-/freebsd-arm64-0.21.5.tgz",
+-      "integrity": "sha512-5JcRxxRDUJLX8JXp/wcBCy3pENnCgBR9bN6JsY4OmhfUtIHe3ZW0mawA7+RDAcMLrMIZaf03NlQiX9DGyB8h4g==",
+-      "cpu": [
+-        "arm64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "freebsd"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/freebsd-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/freebsd-x64/-/freebsd-x64-0.21.5.tgz",
+-      "integrity": "sha512-J95kNBj1zkbMXtHVH29bBriQygMXqoVQOQYA+ISs0/2l3T9/kj42ow2mpqerRBxDJnmkUDCaQT/dfNXWX/ZZCQ==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "freebsd"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/linux-arm": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-arm/-/linux-arm-0.21.5.tgz",
+-      "integrity": "sha512-bPb5AHZtbeNGjCKVZ9UGqGwo8EUu4cLq68E95A53KlxAPRmUyYv2D6F0uUI65XisGOL1hBP5mTronbgo+0bFcA==",
+-      "cpu": [
+-        "arm"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/linux-arm64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-arm64/-/linux-arm64-0.21.5.tgz",
+-      "integrity": "sha512-ibKvmyYzKsBeX8d8I7MH/TMfWDXBF3db4qM6sy+7re0YXya+K1cem3on9XgdT2EQGMu4hQyZhan7TeQ8XkGp4Q==",
+-      "cpu": [
+-        "arm64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/linux-ia32": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-ia32/-/linux-ia32-0.21.5.tgz",
+-      "integrity": "sha512-YvjXDqLRqPDl2dvRODYmmhz4rPeVKYvppfGYKSNGdyZkA01046pLWyRKKI3ax8fbJoK5QbxblURkwK/MWY18Tg==",
+-      "cpu": [
+-        "ia32"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/linux-loong64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-loong64/-/linux-loong64-0.21.5.tgz",
+-      "integrity": "sha512-uHf1BmMG8qEvzdrzAqg2SIG/02+4/DHB6a9Kbya0XDvwDEKCoC8ZRWI5JJvNdUjtciBGFQ5PuBlpEOXQj+JQSg==",
+-      "cpu": [
+-        "loong64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/linux-mips64el": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-mips64el/-/linux-mips64el-0.21.5.tgz",
+-      "integrity": "sha512-IajOmO+KJK23bj52dFSNCMsz1QP1DqM6cwLUv3W1QwyxkyIWecfafnI555fvSGqEKwjMXVLokcV5ygHW5b3Jbg==",
+-      "cpu": [
+-        "mips64el"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/linux-ppc64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-ppc64/-/linux-ppc64-0.21.5.tgz",
+-      "integrity": "sha512-1hHV/Z4OEfMwpLO8rp7CvlhBDnjsC3CttJXIhBi+5Aj5r+MBvy4egg7wCbe//hSsT+RvDAG7s81tAvpL2XAE4w==",
+-      "cpu": [
+-        "ppc64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/linux-riscv64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-riscv64/-/linux-riscv64-0.21.5.tgz",
+-      "integrity": "sha512-2HdXDMd9GMgTGrPWnJzP2ALSokE/0O5HhTUvWIbD3YdjME8JwvSCnNGBnTThKGEB91OZhzrJ4qIIxk/SBmyDDA==",
+-      "cpu": [
+-        "riscv64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/linux-s390x": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-s390x/-/linux-s390x-0.21.5.tgz",
+-      "integrity": "sha512-zus5sxzqBJD3eXxwvjN1yQkRepANgxE9lgOW2qLnmr8ikMTphkjgXu1HR01K4FJg8h1kEEDAqDcZQtbrRnB41A==",
+-      "cpu": [
+-        "s390x"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/linux-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-x64/-/linux-x64-0.21.5.tgz",
+-      "integrity": "sha512-1rYdTpyv03iycF1+BhzrzQJCdOuAOtaqHTWJZCWvijKD2N5Xu0TtVC8/+1faWqcP9iBCWOmjmhoH94dH82BxPQ==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/netbsd-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/netbsd-x64/-/netbsd-x64-0.21.5.tgz",
+-      "integrity": "sha512-Woi2MXzXjMULccIwMnLciyZH4nCIMpWQAs049KEeMvOcNADVxo0UBIQPfSmxB3CWKedngg7sWZdLvLczpe0tLg==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "netbsd"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/openbsd-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/openbsd-x64/-/openbsd-x64-0.21.5.tgz",
+-      "integrity": "sha512-HLNNw99xsvx12lFBUwoT8EVCsSvRNDVxNpjZ7bPn947b8gJPzeHWyNVhFsaerc0n3TsbOINvRP2byTZ5LKezow==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "openbsd"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/sunos-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/sunos-x64/-/sunos-x64-0.21.5.tgz",
+-      "integrity": "sha512-6+gjmFpfy0BHU5Tpptkuh8+uw3mnrvgs+dSPQXQOv3ekbordwnzTVEb4qnIvQcYXq6gzkyTnoZ9dZG+D4garKg==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "sunos"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/win32-arm64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/win32-arm64/-/win32-arm64-0.21.5.tgz",
+-      "integrity": "sha512-Z0gOTd75VvXqyq7nsl93zwahcTROgqvuAcYDUr+vOv8uHhNSKROyU961kgtCD1e95IqPKSQKH7tBTslnS3tA8A==",
+-      "cpu": [
+-        "arm64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "win32"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/win32-ia32": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/win32-ia32/-/win32-ia32-0.21.5.tgz",
+-      "integrity": "sha512-SWXFF1CL2RVNMaVs+BBClwtfZSvDgtL//G/smwAc5oVK/UPu2Gu9tIaRgFmYFFKrmg3SyAjSrElf0TiJ1v8fYA==",
+-      "cpu": [
+-        "ia32"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "win32"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/@esbuild/win32-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.21.5.tgz",
+-      "integrity": "sha512-tQd/1efJuzPC6rCFwEvLtci/xNFcTZknmXs98FYDfGE4wP9ClFV98nyKrzJKVPMhdDnjzLhdUyMX4PsQAPjwIw==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "win32"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/esbuild": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/esbuild/-/esbuild-0.21.5.tgz",
+-      "integrity": "sha512-mg3OPMV4hXywwpoDxu3Qda5xCKQi+vCTZq8S9J/EpkhB2HzKXq4SNFZE3+NK93JYxc8VMSep+lOUSC/RVKaBqw==",
+-      "dev": true,
+-      "hasInstallScript": true,
+-      "license": "MIT",
+-      "bin": {
+-        "esbuild": "bin/esbuild"
+-      },
+-      "engines": {
+-        "node": ">=12"
+-      },
+-      "optionalDependencies": {
+-        "@esbuild/aix-ppc64": "0.21.5",
+-        "@esbuild/android-arm": "0.21.5",
+-        "@esbuild/android-arm64": "0.21.5",
+-        "@esbuild/android-x64": "0.21.5",
+-        "@esbuild/darwin-arm64": "0.21.5",
+-        "@esbuild/darwin-x64": "0.21.5",
+-        "@esbuild/freebsd-arm64": "0.21.5",
+-        "@esbuild/freebsd-x64": "0.21.5",
+-        "@esbuild/linux-arm": "0.21.5",
+-        "@esbuild/linux-arm64": "0.21.5",
+-        "@esbuild/linux-ia32": "0.21.5",
+-        "@esbuild/linux-loong64": "0.21.5",
+-        "@esbuild/linux-mips64el": "0.21.5",
+-        "@esbuild/linux-ppc64": "0.21.5",
+-        "@esbuild/linux-riscv64": "0.21.5",
+-        "@esbuild/linux-s390x": "0.21.5",
+-        "@esbuild/linux-x64": "0.21.5",
+-        "@esbuild/netbsd-x64": "0.21.5",
+-        "@esbuild/openbsd-x64": "0.21.5",
+-        "@esbuild/sunos-x64": "0.21.5",
+-        "@esbuild/win32-arm64": "0.21.5",
+-        "@esbuild/win32-ia32": "0.21.5",
+-        "@esbuild/win32-x64": "0.21.5"
+-      }
+-    },
+-    "node_modules/vite-node/node_modules/vite": {
+-      "version": "5.4.21",
+-      "resolved": "https://registry.npmjs.org/vite/-/vite-5.4.21.tgz",
+-      "integrity": "sha512-o5a9xKjbtuhY6Bi5S3+HvbRERmouabWbyUcpXXUA1u+GNUKoROi9byOJ8M0nHbHYHkYICiMlqxkg1KkYmm25Sw==",
+-      "dev": true,
+-      "license": "MIT",
+-      "dependencies": {
+-        "esbuild": "^0.21.3",
+-        "postcss": "^8.4.43",
+-        "rollup": "^4.20.0"
+-      },
+-      "bin": {
+-        "vite": "bin/vite.js"
+-      },
+-      "engines": {
+-        "node": "^18.0.0 || >=20.0.0"
+-      },
+-      "funding": {
+-        "url": "https://github.com/vitejs/vite?sponsor=1"
+-      },
+-      "optionalDependencies": {
+-        "fsevents": "~2.3.3"
+-      },
+-      "peerDependencies": {
+-        "@types/node": "^18.0.0 || >=20.0.0",
+-        "less": "*",
+-        "lightningcss": "^1.21.0",
+-        "sass": "*",
+-        "sass-embedded": "*",
+-        "stylus": "*",
+-        "sugarss": "*",
+-        "terser": "^5.4.0"
+-      },
+-      "peerDependenciesMeta": {
+-        "@types/node": {
+-          "optional": true
+-        },
+-        "less": {
+-          "optional": true
+-        },
+-        "lightningcss": {
+-          "optional": true
+-        },
+-        "sass": {
+-          "optional": true
+-        },
+-        "sass-embedded": {
+-          "optional": true
+-        },
+-        "stylus": {
+-          "optional": true
+-        },
+-        "sugarss": {
+-          "optional": true
+-        },
+-        "terser": {
+-          "optional": true
+-        }
+-      }
+-    },
+     "node_modules/vite/node_modules/fdir": {
+       "version": "6.5.0",
+       "resolved": "https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz",
+@@ -4019,58 +3608,79 @@
+       }
+     },
+     "node_modules/vitest": {
+-      "version": "2.1.9",
+-      "resolved": "https://registry.npmjs.org/vitest/-/vitest-2.1.9.tgz",
+-      "integrity": "sha512-MSmPM9REYqDGBI8439mA4mWhV5sKmDlBKWIYbA3lRb2PTHACE0mgKwA8yQ2xq9vxDTuk4iPrECBAEW2aoFXY0Q==",
++      "version": "4.1.12",
++      "resolved": "https://registry.npmjs.org/vitest/-/vitest-4.1.12.tgz",
++      "integrity": "sha512-5eWdz2yb3ajxWF3C8C4TjkXl7FGm3n2E/VlazALrQHzK7nYMSGFnCZto0bbPNl77AwkOZVLk0YnBAejUu0NiWA==",
+       "dev": true,
+       "license": "MIT",
+       "dependencies": {
+-        "@vitest/expect": "2.1.9",
+-        "@vitest/mocker": "2.1.9",
+-        "@vitest/pretty-format": "^2.1.9",
+-        "@vitest/runner": "2.1.9",
+-        "@vitest/snapshot": "2.1.9",
+-        "@vitest/spy": "2.1.9",
+-        "@vitest/utils": "2.1.9",
+-        "chai": "^5.1.2",
+-        "debug": "^4.3.7",
+-        "expect-type": "^1.1.0",
+-        "magic-string": "^0.30.12",
+-        "pathe": "^1.1.2",
+-        "std-env": "^3.8.0",
++        "@vitest/expect": "4.1.12",
++        "@vitest/mocker": "4.1.12",
++        "@vitest/pretty-format": "4.1.12",
++        "@vitest/runner": "4.1.12",
++        "@vitest/snapshot": "4.1.12",
++        "@vitest/spy": "4.1.12",
++        "@vitest/utils": "4.1.12",
++        "es-module-lexer": "^2.0.0",
++        "expect-type": "^1.3.0",
++        "magic-string": "^0.30.21",
++        "obug": "^2.1.1",
++        "pathe": "^2.0.3",
++        "picomatch": "^4.0.3",
++        "std-env": "^4.0.0-rc.1",
+         "tinybench": "^2.9.0",
+-        "tinyexec": "^0.3.1",
+-        "tinypool": "^1.0.1",
+-        "tinyrainbow": "^1.2.0",
+-        "vite": "^5.0.0",
+-        "vite-node": "2.1.9",
++        "tinyexec": "^1.0.2",
++        "tinyglobby": "^0.2.15",
++        "tinyrainbow": "^3.1.0",
++        "vite": "^6.0.0 || ^7.0.0 || ^8.0.0",
+         "why-is-node-running": "^2.3.0"
+       },
+       "bin": {
+         "vitest": "vitest.mjs"
+       },
+       "engines": {
+-        "node": "^18.0.0 || >=20.0.0"
++        "node": "^20.0.0 || ^22.0.0 || >=24.0.0"
+       },
+       "funding": {
+         "url": "https://opencollective.com/vitest"
+       },
+       "peerDependencies": {
+         "@edge-runtime/vm": "*",
+-        "@types/node": "^18.0.0 || >=20.0.0",
+-        "@vitest/browser": "2.1.9",
+-        "@vitest/ui": "2.1.9",
++        "@opentelemetry/api": "^1.9.0",
++        "@types/node": "^20.0.0 || ^22.0.0 || >=24.0.0",
++        "@vitest/browser-playwright": "4.1.12",
++        "@vitest/browser-preview": "4.1.12",
++        "@vitest/browser-webdriverio": "^4.1.11",
++        "@vitest/coverage-istanbul": "4.1.12",
++        "@vitest/coverage-v8": "4.1.12",
++        "@vitest/ui": "4.1.12",
+         "happy-dom": "*",
+-        "jsdom": "*"
++        "jsdom": "*",
++        "vite": "^6.0.0 || ^7.0.0 || ^8.0.0"
+       },
+       "peerDependenciesMeta": {
+         "@edge-runtime/vm": {
+           "optional": true
+         },
++        "@opentelemetry/api": {
++          "optional": true
++        },
+         "@types/node": {
+           "optional": true
+         },
+-        "@vitest/browser": {
++        "@vitest/browser-playwright": {
++          "optional": true
++        },
++        "@vitest/browser-preview": {
++          "optional": true
++        },
++        "@vitest/browser-webdriverio": {
++          "optional": true
++        },
++        "@vitest/coverage-istanbul": {
++          "optional": true
++        },
++        "@vitest/coverage-v8": {
+           "optional": true
+         },
+         "@vitest/ui": {
+@@ -4081,524 +3691,23 @@
+         },
+         "jsdom": {
+           "optional": true
+-        }
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/aix-ppc64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/aix-ppc64/-/aix-ppc64-0.21.5.tgz",
+-      "integrity": "sha512-1SDgH6ZSPTlggy1yI6+Dbkiz8xzpHJEVAlF/AM1tHPLsf5STom9rwtjE4hKAF20FfXXNTFqEYXyJNWh1GiZedQ==",
+-      "cpu": [
+-        "ppc64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "aix"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/android-arm": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/android-arm/-/android-arm-0.21.5.tgz",
+-      "integrity": "sha512-vCPvzSjpPHEi1siZdlvAlsPxXl7WbOVUBBAowWug4rJHb68Ox8KualB+1ocNvT5fjv6wpkX6o/iEpbDrf68zcg==",
+-      "cpu": [
+-        "arm"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "android"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/android-arm64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/android-arm64/-/android-arm64-0.21.5.tgz",
+-      "integrity": "sha512-c0uX9VAUBQ7dTDCjq+wdyGLowMdtR/GoC2U5IYk/7D1H1JYC0qseD7+11iMP2mRLN9RcCMRcjC4YMclCzGwS/A==",
+-      "cpu": [
+-        "arm64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "android"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/android-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/android-x64/-/android-x64-0.21.5.tgz",
+-      "integrity": "sha512-D7aPRUUNHRBwHxzxRvp856rjUHRFW1SdQATKXH2hqA0kAZb1hKmi02OpYRacl0TxIGz/ZmXWlbZgjwWYaCakTA==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "android"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/darwin-arm64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.21.5.tgz",
+-      "integrity": "sha512-DwqXqZyuk5AiWWf3UfLiRDJ5EDd49zg6O9wclZ7kUMv2WRFr4HKjXp/5t8JZ11QbQfUS6/cRCKGwYhtNAY88kQ==",
+-      "cpu": [
+-        "arm64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "darwin"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/darwin-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/darwin-x64/-/darwin-x64-0.21.5.tgz",
+-      "integrity": "sha512-se/JjF8NlmKVG4kNIuyWMV/22ZaerB+qaSi5MdrXtd6R08kvs2qCN4C09miupktDitvh8jRFflwGFBQcxZRjbw==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "darwin"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/freebsd-arm64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/freebsd-arm64/-/freebsd-arm64-0.21.5.tgz",
+-      "integrity": "sha512-5JcRxxRDUJLX8JXp/wcBCy3pENnCgBR9bN6JsY4OmhfUtIHe3ZW0mawA7+RDAcMLrMIZaf03NlQiX9DGyB8h4g==",
+-      "cpu": [
+-        "arm64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "freebsd"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/freebsd-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/freebsd-x64/-/freebsd-x64-0.21.5.tgz",
+-      "integrity": "sha512-J95kNBj1zkbMXtHVH29bBriQygMXqoVQOQYA+ISs0/2l3T9/kj42ow2mpqerRBxDJnmkUDCaQT/dfNXWX/ZZCQ==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "freebsd"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/linux-arm": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-arm/-/linux-arm-0.21.5.tgz",
+-      "integrity": "sha512-bPb5AHZtbeNGjCKVZ9UGqGwo8EUu4cLq68E95A53KlxAPRmUyYv2D6F0uUI65XisGOL1hBP5mTronbgo+0bFcA==",
+-      "cpu": [
+-        "arm"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/linux-arm64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-arm64/-/linux-arm64-0.21.5.tgz",
+-      "integrity": "sha512-ibKvmyYzKsBeX8d8I7MH/TMfWDXBF3db4qM6sy+7re0YXya+K1cem3on9XgdT2EQGMu4hQyZhan7TeQ8XkGp4Q==",
+-      "cpu": [
+-        "arm64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/linux-ia32": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-ia32/-/linux-ia32-0.21.5.tgz",
+-      "integrity": "sha512-YvjXDqLRqPDl2dvRODYmmhz4rPeVKYvppfGYKSNGdyZkA01046pLWyRKKI3ax8fbJoK5QbxblURkwK/MWY18Tg==",
+-      "cpu": [
+-        "ia32"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/linux-loong64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-loong64/-/linux-loong64-0.21.5.tgz",
+-      "integrity": "sha512-uHf1BmMG8qEvzdrzAqg2SIG/02+4/DHB6a9Kbya0XDvwDEKCoC8ZRWI5JJvNdUjtciBGFQ5PuBlpEOXQj+JQSg==",
+-      "cpu": [
+-        "loong64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/linux-mips64el": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-mips64el/-/linux-mips64el-0.21.5.tgz",
+-      "integrity": "sha512-IajOmO+KJK23bj52dFSNCMsz1QP1DqM6cwLUv3W1QwyxkyIWecfafnI555fvSGqEKwjMXVLokcV5ygHW5b3Jbg==",
+-      "cpu": [
+-        "mips64el"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/linux-ppc64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-ppc64/-/linux-ppc64-0.21.5.tgz",
+-      "integrity": "sha512-1hHV/Z4OEfMwpLO8rp7CvlhBDnjsC3CttJXIhBi+5Aj5r+MBvy4egg7wCbe//hSsT+RvDAG7s81tAvpL2XAE4w==",
+-      "cpu": [
+-        "ppc64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/linux-riscv64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-riscv64/-/linux-riscv64-0.21.5.tgz",
+-      "integrity": "sha512-2HdXDMd9GMgTGrPWnJzP2ALSokE/0O5HhTUvWIbD3YdjME8JwvSCnNGBnTThKGEB91OZhzrJ4qIIxk/SBmyDDA==",
+-      "cpu": [
+-        "riscv64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/linux-s390x": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-s390x/-/linux-s390x-0.21.5.tgz",
+-      "integrity": "sha512-zus5sxzqBJD3eXxwvjN1yQkRepANgxE9lgOW2qLnmr8ikMTphkjgXu1HR01K4FJg8h1kEEDAqDcZQtbrRnB41A==",
+-      "cpu": [
+-        "s390x"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/linux-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/linux-x64/-/linux-x64-0.21.5.tgz",
+-      "integrity": "sha512-1rYdTpyv03iycF1+BhzrzQJCdOuAOtaqHTWJZCWvijKD2N5Xu0TtVC8/+1faWqcP9iBCWOmjmhoH94dH82BxPQ==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "linux"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/netbsd-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/netbsd-x64/-/netbsd-x64-0.21.5.tgz",
+-      "integrity": "sha512-Woi2MXzXjMULccIwMnLciyZH4nCIMpWQAs049KEeMvOcNADVxo0UBIQPfSmxB3CWKedngg7sWZdLvLczpe0tLg==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "netbsd"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/openbsd-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/openbsd-x64/-/openbsd-x64-0.21.5.tgz",
+-      "integrity": "sha512-HLNNw99xsvx12lFBUwoT8EVCsSvRNDVxNpjZ7bPn947b8gJPzeHWyNVhFsaerc0n3TsbOINvRP2byTZ5LKezow==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "openbsd"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/sunos-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/sunos-x64/-/sunos-x64-0.21.5.tgz",
+-      "integrity": "sha512-6+gjmFpfy0BHU5Tpptkuh8+uw3mnrvgs+dSPQXQOv3ekbordwnzTVEb4qnIvQcYXq6gzkyTnoZ9dZG+D4garKg==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "sunos"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/win32-arm64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/win32-arm64/-/win32-arm64-0.21.5.tgz",
+-      "integrity": "sha512-Z0gOTd75VvXqyq7nsl93zwahcTROgqvuAcYDUr+vOv8uHhNSKROyU961kgtCD1e95IqPKSQKH7tBTslnS3tA8A==",
+-      "cpu": [
+-        "arm64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "win32"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/win32-ia32": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/win32-ia32/-/win32-ia32-0.21.5.tgz",
+-      "integrity": "sha512-SWXFF1CL2RVNMaVs+BBClwtfZSvDgtL//G/smwAc5oVK/UPu2Gu9tIaRgFmYFFKrmg3SyAjSrElf0TiJ1v8fYA==",
+-      "cpu": [
+-        "ia32"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "win32"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@esbuild/win32-x64": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.21.5.tgz",
+-      "integrity": "sha512-tQd/1efJuzPC6rCFwEvLtci/xNFcTZknmXs98FYDfGE4wP9ClFV98nyKrzJKVPMhdDnjzLhdUyMX4PsQAPjwIw==",
+-      "cpu": [
+-        "x64"
+-      ],
+-      "dev": true,
+-      "license": "MIT",
+-      "optional": true,
+-      "os": [
+-        "win32"
+-      ],
+-      "engines": {
+-        "node": ">=12"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/@vitest/mocker": {
+-      "version": "2.1.9",
+-      "resolved": "https://registry.npmjs.org/@vitest/mocker/-/mocker-2.1.9.tgz",
+-      "integrity": "sha512-tVL6uJgoUdi6icpxmdrn5YNo3g3Dxv+IHJBr0GXHaEdTcw3F+cPKnsXFhli6nO+f/6SDKPHEK1UN+k+TQv0Ehg==",
+-      "dev": true,
+-      "license": "MIT",
+-      "dependencies": {
+-        "@vitest/spy": "2.1.9",
+-        "estree-walker": "^3.0.3",
+-        "magic-string": "^0.30.12"
+-      },
+-      "funding": {
+-        "url": "https://opencollective.com/vitest"
+-      },
+-      "peerDependencies": {
+-        "msw": "^2.4.9",
+-        "vite": "^5.0.0"
+-      },
+-      "peerDependenciesMeta": {
+-        "msw": {
+-          "optional": true
+         },
+         "vite": {
+-          "optional": true
++          "optional": false
+         }
+       }
+     },
+-    "node_modules/vitest/node_modules/esbuild": {
+-      "version": "0.21.5",
+-      "resolved": "https://registry.npmjs.org/esbuild/-/esbuild-0.21.5.tgz",
+-      "integrity": "sha512-mg3OPMV4hXywwpoDxu3Qda5xCKQi+vCTZq8S9J/EpkhB2HzKXq4SNFZE3+NK93JYxc8VMSep+lOUSC/RVKaBqw==",
++    "node_modules/vitest/node_modules/picomatch": {
++      "version": "4.0.7",
++      "resolved": "https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz",
++      "integrity": "sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==",
+       "dev": true,
+-      "hasInstallScript": true,
+       "license": "MIT",
+-      "bin": {
+-        "esbuild": "bin/esbuild"
+-      },
+       "engines": {
+         "node": ">=12"
+       },
+-      "optionalDependencies": {
+-        "@esbuild/aix-ppc64": "0.21.5",
+-        "@esbuild/android-arm": "0.21.5",
+-        "@esbuild/android-arm64": "0.21.5",
+-        "@esbuild/android-x64": "0.21.5",
+-        "@esbuild/darwin-arm64": "0.21.5",
+-        "@esbuild/darwin-x64": "0.21.5",
+-        "@esbuild/freebsd-arm64": "0.21.5",
+-        "@esbuild/freebsd-x64": "0.21.5",
+-        "@esbuild/linux-arm": "0.21.5",
+-        "@esbuild/linux-arm64": "0.21.5",
+-        "@esbuild/linux-ia32": "0.21.5",
+-        "@esbuild/linux-loong64": "0.21.5",
+-        "@esbuild/linux-mips64el": "0.21.5",
+-        "@esbuild/linux-ppc64": "0.21.5",
+-        "@esbuild/linux-riscv64": "0.21.5",
+-        "@esbuild/linux-s390x": "0.21.5",
+-        "@esbuild/linux-x64": "0.21.5",
+-        "@esbuild/netbsd-x64": "0.21.5",
+-        "@esbuild/openbsd-x64": "0.21.5",
+-        "@esbuild/sunos-x64": "0.21.5",
+-        "@esbuild/win32-arm64": "0.21.5",
+-        "@esbuild/win32-ia32": "0.21.5",
+-        "@esbuild/win32-x64": "0.21.5"
+-      }
+-    },
+-    "node_modules/vitest/node_modules/vite": {
+-      "version": "5.4.21",
+-      "resolved": "https://registry.npmjs.org/vite/-/vite-5.4.21.tgz",
+-      "integrity": "sha512-o5a9xKjbtuhY6Bi5S3+HvbRERmouabWbyUcpXXUA1u+GNUKoROi9byOJ8M0nHbHYHkYICiMlqxkg1KkYmm25Sw==",
+-      "dev": true,
+-      "license": "MIT",
+-      "dependencies": {
+-        "esbuild": "^0.21.3",
+-        "postcss": "^8.4.43",
+-        "rollup": "^4.20.0"
+-      },
+-      "bin": {
+-        "vite": "bin/vite.js"
+-      },
+-      "engines": {
+-        "node": "^18.0.0 || >=20.0.0"
+-      },
+       "funding": {
+-        "url": "https://github.com/vitejs/vite?sponsor=1"
+-      },
+-      "optionalDependencies": {
+-        "fsevents": "~2.3.3"
+-      },
+-      "peerDependencies": {
+-        "@types/node": "^18.0.0 || >=20.0.0",
+-        "less": "*",
+-        "lightningcss": "^1.21.0",
+-        "sass": "*",
+-        "sass-embedded": "*",
+-        "stylus": "*",
+-        "sugarss": "*",
+-        "terser": "^5.4.0"
+-      },
+-      "peerDependenciesMeta": {
+-        "@types/node": {
+-          "optional": true
+-        },
+-        "less": {
+-          "optional": true
+-        },
+-        "lightningcss": {
+-          "optional": true
+-        },
+-        "sass": {
+-          "optional": true
+-        },
+-        "sass-embedded": {
+-          "optional": true
+-        },
+-        "stylus": {
+-          "optional": true
+-        },
+-        "sugarss": {
+-          "optional": true
+-        },
+-        "terser": {
+-          "optional": true
+-        }
++        "url": "https://github.com/sponsors/jonschlinkert"
+       }
+     },
+     "node_modules/why-is-node-running": {
+@@ -4626,9 +3735,9 @@
+       "license": "ISC"
+     },
+     "node_modules/zod": {
+-      "version": "3.25.76",
+-      "resolved": "https://registry.npmjs.org/zod/-/zod-3.25.76.tgz",
+-      "integrity": "sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==",
++      "version": "4.6.7",
++      "resolved": "https://registry.npmjs.org/zod/-/zod-4.6.7.tgz",
++      "integrity": "sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==",
+       "license": "MIT",
+       "funding": {
+         "url": "https://github.com/sponsors/colinhacks"
+diff -ruN '--exclude=node_modules' '--exclude=dist' '--exclude=tsconfig.tsbuildinfo' '--exclude=*.tsbuildinfo' baseline/frontend/package.json work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/package.json
+--- baseline/frontend/package.json	2026-12-10 15:00:54.000000000 +0000
++++ work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/package.json	2026-12-11 00:32:55.461755500 +0000
+@@ -12,14 +12,14 @@
+   },
+   "dependencies": {
+     "@fontsource-variable/source-sans-3": "^5.3.2",
+-    "@hookform/resolvers": "^3.9.1",
++    "@hookform/resolvers": "^5.9.2",
+     "lucide-react": "^0.468.0",
+     "react": "^18.3.1",
+     "react-dom": "^18.3.1",
+     "react-hook-form": "^7.54.2",
+     "react-router-dom": "^7.1.1",
+     "recharts": "^2.15.0",
+-    "zod": "^3.24.1"
++    "zod": "^4.6.7"
+   },
+   "devDependencies": {
+     "@types/react": "^18.3.12",
+@@ -30,6 +30,6 @@
+     "tailwindcss": "^3.4.17",
+     "typescript": "~5.6.2",
+     "vite": "^6.0.5",
+-    "vitest": "^2.1.9"
++    "vitest": "^4.1.12"
+   }
+ }
+diff -ruN '--exclude=node_modules' '--exclude=dist' '--exclude=tsconfig.tsbuildinfo' '--exclude=*.tsbuildinfo' baseline/frontend/src/pages/PatientRegistry.tsx work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/src/pages/PatientRegistry.tsx
+--- baseline/frontend/src/pages/PatientRegistry.tsx	2026-12-10 15:02:03.000000000 +0000
++++ work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/src/pages/PatientRegistry.tsx	2026-12-11 00:33:14.731255292 +0000
+@@ -2,7 +2,7 @@
+ import { Link } from 'react-router-dom';
+ import { useForm } from 'react-hook-form';
+ import { zodResolver } from '@hookform/resolvers/zod';
+-import { z } from 'zod';
++import { patientSchema, type PatientFormInput, type PatientFormValues } from '../schemas/patientForm';
+ import { Edit2, Plus, Search, X } from 'lucide-react';
+ import { api, ApiError } from '../services/api';
+ import type { PatientSummaryRow } from '../types';
+@@ -10,24 +10,11 @@
+ import {
+   formatDateTime,
+   getBrowserTimeZone,
++  resolveEditedLocalDateTime,
+   toLocalDateTimeInput,
+   toUtcIsoFromLocalDateTime,
+ } from '../utils/formatters';
+ 
+-const patientSchema = z.object({
+-  patient_identifier: z.string().min(3, 'Identifier required (e.g. MS-SYN-011)').max(40),
+-  display_label: z.string().min(2, 'Synthetic label required').max(120),
+-  bed_number: z.string().min(1, 'Bed number required').max(24),
+-  admission_time: z.string().optional(),
+-  status: z.enum(['active', 'discharged']),
+-  labour_stage: z.enum(['latent', 'active_first', 'second_stage', 'postpartum']),
+-  gravida: z.coerce.number().int().min(1).max(20),
+-  para: z.coerce.number().int().min(0).max(20),
+-  gestational_age_weeks: z.coerce.number().min(20).max(45),
+-  risk_notes: z.string().optional(),
+-});
+-
+-type PatientFormValues = z.infer<typeof patientSchema>;
+ 
+ function nowLocalDatetimeInput(): string {
+   return toLocalDateTimeInput(new Date().toISOString());
+@@ -41,13 +28,15 @@
+   const [error, setError] = useState<string | null>(null);
+   const [modalOpen, setModalOpen] = useState(false);
+   const [editingId, setEditingId] = useState<string | null>(null);
++  // Stored admission instant of the record being edited; lets an untouched control keep full precision.
++  const [originalAdmission, setOriginalAdmission] = useState<string | null>(null);
+ 
+   const {
+     register,
+     handleSubmit,
+     reset,
+     formState: { errors, isSubmitting },
+-  } = useForm<PatientFormValues>({
++  } = useForm<PatientFormInput, unknown, PatientFormValues>({
+     resolver: zodResolver(patientSchema),
+     defaultValues: {
+       patient_identifier: '',
+@@ -85,6 +74,7 @@
+ 
+   const openCreateModal = () => {
+     setEditingId(null);
++    setOriginalAdmission(null);
+     const nextNum = String(patients.length + 11).padStart(3, '0');
+     reset({
+       patient_identifier: `MS-SYN-${nextNum}`,
+@@ -106,6 +96,7 @@
+       const detail = await api.getPatientDetail(patientId);
+       const p = detail.data.patient;
+       setEditingId(p.id);
++      setOriginalAdmission(p.admission_time);
+       reset({
+         patient_identifier: p.patient_identifier,
+         display_label: p.display_label,
+@@ -128,7 +119,9 @@
+     setError(null);
+     try {
+       const isoAdmission = values.admission_time
+-        ? toUtcIsoFromLocalDateTime(values.admission_time)
++        ? editingId
++          ? resolveEditedLocalDateTime(values.admission_time, originalAdmission)
++          : toUtcIsoFromLocalDateTime(values.admission_time)
+         : undefined;
+       if (editingId) {
+         await api.updatePatient(editingId, {
+diff -ruN '--exclude=node_modules' '--exclude=dist' '--exclude=tsconfig.tsbuildinfo' '--exclude=*.tsbuildinfo' baseline/frontend/src/schemas/patientForm.ts work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/src/schemas/patientForm.ts
+--- baseline/frontend/src/schemas/patientForm.ts	1970-01-01 00:00:00.000000000 +0000
++++ work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/src/schemas/patientForm.ts	2026-12-11 00:33:14.730789164 +0000
+@@ -0,0 +1,19 @@
++import { z } from 'zod';
++
++/** Registry form validation. Strings, enums and numbers only: no z.array/z.set/z.map anywhere. */
++export const patientSchema = z.object({
++  patient_identifier: z.string().min(3, 'Identifier required (e.g. MS-SYN-011)').max(40),
++  display_label: z.string().min(2, 'Synthetic label required').max(120),
++  bed_number: z.string().min(1, 'Bed number required').max(24),
++  admission_time: z.string().optional(),
++  status: z.enum(['active', 'discharged']),
++  labour_stage: z.enum(['latent', 'active_first', 'second_stage', 'postpartum']),
++  gravida: z.coerce.number().int().min(1).max(20),
++  para: z.coerce.number().int().min(0).max(20),
++  gestational_age_weeks: z.coerce.number().min(20).max(45),
++  risk_notes: z.string().optional(),
++});
++
++export type PatientFormValues = z.infer<typeof patientSchema>;
++/** Raw form-control values (z.coerce makes numeric inputs `unknown` in zod 4). */
++export type PatientFormInput = z.input<typeof patientSchema>;
+diff -ruN '--exclude=node_modules' '--exclude=dist' '--exclude=tsconfig.tsbuildinfo' '--exclude=*.tsbuildinfo' baseline/frontend/src/services/offlineCache.ts work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/src/services/offlineCache.ts
+--- baseline/frontend/src/services/offlineCache.ts	2026-12-10 06:23:08.000000000 +0000
++++ work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/src/services/offlineCache.ts	2026-12-10 15:18:55.044906042 +0000
+@@ -1,4 +1,5 @@
+ import { idbAll, idbClear, idbGet, idbPut } from './db';
++import { oldestAndNewestTimestamp } from '../utils/formatters';
+ 
+ /** Last-known server responses, persisted in IndexedDB for offline reads. */
+ export interface CacheEntry<T> {
+@@ -18,8 +19,8 @@
+ 
+ export async function cacheSummary(): Promise<{ entries: number; oldest: string | null; newest: string | null }> {
+   const rows = await idbAll<CacheEntry<unknown>>('cache');
+-  const times = rows.map((r) => r.savedAt).sort();
+-  return { entries: rows.length, oldest: times[0] ?? null, newest: times[times.length - 1] ?? null };
++  const { oldest, newest } = oldestAndNewestTimestamp(rows.map((r) => r.savedAt));
++  return { entries: rows.length, oldest, newest };
+ }
+ 
+ /** Clears cached server responses only. The outbox (unsynced work) is never cleared here. */
+diff -ruN '--exclude=node_modules' '--exclude=dist' '--exclude=tsconfig.tsbuildinfo' '--exclude=*.tsbuildinfo' baseline/frontend/src/utils/formatters.ts work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/src/utils/formatters.ts
+--- baseline/frontend/src/utils/formatters.ts	2026-12-10 15:03:24.000000000 +0000
++++ work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/src/utils/formatters.ts	2026-12-10 15:18:55.044364785 +0000
+@@ -190,6 +190,51 @@
+   ].join('');
+ }
+ 
++/**
++ * Convert a minute-precision datetime-local control value back to a UTC ISO instant when EDITING an
++ * existing timestamp.
++ *
++ * Policy (documented in reports/FRONTEND_COMPLETION_REPORT.md):
++ *  - If the control still shows what the stored instant looks like at minute precision, the user did
++ *    not change it, so the ORIGINAL stored string is returned byte-for-byte. This preserves seconds,
++ *    milliseconds, the original offset, and the correct occurrence of a repeated (DST fall-back) hour.
++ *  - Otherwise the value is a deliberate edit and is converted with toUtcIsoFromLocalDateTime
++ *    (ambiguous fall-back times resolve to the EARLIER instant; spring-forward gaps move forward).
++ */
++export function resolveEditedLocalDateTime(
++  inputValue: string,
++  originalIso: string | null | undefined,
++  timeZone?: string
++): string {
++  if (originalIso) {
++    let unchanged = false;
++    try {
++      unchanged = toLocalDateTimeInput(originalIso, timeZone) === inputValue;
++    } catch {
++      unchanged = false; // unreadable stored value: treat the input as a deliberate edit
++    }
++    if (unchanged) return originalIso;
++  }
++  return toUtcIsoFromLocalDateTime(inputValue, timeZone);
++}
++
++/** Oldest and newest of a list of ISO timestamps by instant. Unparseable values are skipped. */
++export function oldestAndNewestTimestamp(values: string[]): { oldest: string | null; newest: string | null } {
++  let oldest: { value: string; ms: number } | null = null;
++  let newest: { value: string; ms: number } | null = null;
++  for (const value of values) {
++    let ms: number;
++    try {
++      ms = parseOffsetAwareTimestamp(value);
++    } catch {
++      continue;
++    }
++    if (!oldest || ms < oldest.ms) oldest = { value, ms };
++    if (!newest || ms > newest.ms) newest = { value, ms };
++  }
++  return { oldest: oldest?.value ?? null, newest: newest?.value ?? null };
++}
++
+ export function preserveOffsetAwareTimestamp(value: string): string {
+   parseOffsetAwareTimestamp(value);
+   return value;
+diff -ruN '--exclude=node_modules' '--exclude=dist' '--exclude=tsconfig.tsbuildinfo' '--exclude=*.tsbuildinfo' baseline/frontend/tests/formatters.test.ts work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/tests/formatters.test.ts
+--- baseline/frontend/tests/formatters.test.ts	2026-12-10 15:03:24.000000000 +0000
++++ work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/tests/formatters.test.ts	2026-12-11 00:32:03.742528765 +0000
+@@ -4,6 +4,8 @@
+   compareTimestampInstants,
+   formatDateTime,
+   formatTimeShort,
++  oldestAndNewestTimestamp,
++  resolveEditedLocalDateTime,
+   parseOffsetAwareTimestamp,
+   preserveOffsetAwareTimestamp,
+   toLocalDateTimeInput,
+@@ -99,3 +101,87 @@
+     expect(source, label).not.toContain('.toLocaleString(');
+   });
+ });
++
++describe('admission edit precision and DST policy (Stage 1)', () => {
++  const NY = 'America/New_York';
++
++  it('keeps seconds and milliseconds when the datetime-local control is untouched', () => {
++    const stored = '2026-03-05T10:15:42.123Z';
++    const shown = toLocalDateTimeInput(stored, 'UTC');
++    expect(shown).toBe('2026-03-05T10:15');
++    expect(toUtcIsoFromLocalDateTime(shown, 'UTC')).toBe('2026-03-05T10:15:00.000Z'); // the old lossy behaviour
++    expect(resolveEditedLocalDateTime(shown, stored, 'UTC')).toBe(stored);
++  });
++
++  it('keeps the stored offset string byte-for-byte when untouched', () => {
++    const stored = '2026-03-05T15:45:30+05:30';
++    const shown = toLocalDateTimeInput(stored, 'Asia/Kolkata');
++    expect(resolveEditedLocalDateTime(shown, stored, 'Asia/Kolkata')).toBe(stored);
++  });
++
++  it('converts a deliberate edit normally', () => {
++    const stored = '2026-03-05T10:15:42.123Z';
++    expect(resolveEditedLocalDateTime('2026-03-05T11:00', stored, 'UTC')).toBe('2026-03-05T11:00:00.000Z');
++  });
++
++  it('treats a one-minute change as an edit', () => {
++    const stored = '2026-03-05T10:15:42Z';
++    expect(resolveEditedLocalDateTime('2026-03-05T10:16', stored, 'UTC')).toBe('2026-03-05T10:16:00.000Z');
++  });
++
++  it('converts normally when there is no stored value', () => {
++    expect(resolveEditedLocalDateTime('2026-03-05T10:15', null, 'UTC')).toBe('2026-03-05T10:15:00.000Z');
++    expect(resolveEditedLocalDateTime('2026-03-05T10:15', undefined, 'UTC')).toBe('2026-03-05T10:15:00.000Z');
++  });
++
++  it('treats an unreadable stored value as a deliberate edit rather than failing', () => {
++    expect(resolveEditedLocalDateTime('2026-03-05T10:15', 'garbage', 'UTC')).toBe('2026-03-05T10:15:00.000Z');
++  });
++
++  it('still rejects an invalid control value', () => {
++    expect(() => resolveEditedLocalDateTime('2026-02-30T10:15', null, 'UTC')).toThrow(/invalid date or time/);
++  });
++
++  describe('DST fall-back 2026-11-01 01:30 America/New_York (occurs twice)', () => {
++    const earlier = '2026-11-01T05:30:00Z'; // 01:30 EDT
++    const later = '2026-11-01T06:30:00Z'; // 01:30 EST
++
++    it('documented policy: a newly typed ambiguous time resolves to the EARLIER instant', () => {
++      expect(toUtcIsoFromLocalDateTime('2026-11-01T01:30', NY)).toBe('2026-11-01T05:30:00.000Z');
++    });
++
++    it('both occurrences display identically at minute precision', () => {
++      expect(toLocalDateTimeInput(earlier, NY)).toBe('2026-11-01T01:30');
++      expect(toLocalDateTimeInput(later, NY)).toBe('2026-11-01T01:30');
++    });
++
++    it('an untouched LATER occurrence is no longer shifted one hour earlier on save', () => {
++      expect(toUtcIsoFromLocalDateTime('2026-11-01T01:30', NY)).not.toBe(later); // old behaviour
++      expect(resolveEditedLocalDateTime('2026-11-01T01:30', later, NY)).toBe(later);
++    });
++
++    it('an untouched EARLIER occurrence is preserved', () => {
++      expect(resolveEditedLocalDateTime('2026-11-01T01:30', earlier, NY)).toBe(earlier);
++    });
++
++    it('known limitation: deliberately re-typing the same text over a later occurrence keeps it (cannot be told apart)', () => {
++      expect(resolveEditedLocalDateTime('2026-11-01T01:30', later, NY)).toBe(later);
++    });
++  });
++});
++
++describe('oldestAndNewestTimestamp (offline cache summary)', () => {
++  it('orders by instant, not string, across offsets', () => {
++    const values = ['2024-01-01T05:30:00+05:30', '2024-01-01T00:30:00Z', '2023-12-31T23:00:00Z'];
++    // 05:30+05:30 is 00:00Z, so 00:30Z is newest by instant; a plain string sort would wrongly pick '2024-01-01T05:30:00+05:30'
++    expect(oldestAndNewestTimestamp(values)).toEqual({ oldest: '2023-12-31T23:00:00Z', newest: '2024-01-01T00:30:00Z' });
++  });
++
++  it('skips unparseable and timezone-less values and handles empty input', () => {
++    expect(oldestAndNewestTimestamp(['bad', '2024-01-01T00:00:00', '2024-01-02T00:00:00Z'])).toEqual({
++      oldest: '2024-01-02T00:00:00Z',
++      newest: '2024-01-02T00:00:00Z',
++    });
++    expect(oldestAndNewestTimestamp([])).toEqual({ oldest: null, newest: null });
++  });
++});
+diff -ruN '--exclude=node_modules' '--exclude=dist' '--exclude=tsconfig.tsbuildinfo' '--exclude=*.tsbuildinfo' baseline/frontend/tests/patientSchema.test.ts work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/tests/patientSchema.test.ts
+--- baseline/frontend/tests/patientSchema.test.ts	1970-01-01 00:00:00.000000000 +0000
++++ work/MaternaSense_AI_Complete_Research_Prototype/labour_monitoring/frontend/tests/patientSchema.test.ts	2026-12-11 00:34:43.005623542 +0000
+@@ -0,0 +1,92 @@
++import { describe, expect, it } from 'vitest';
++import { patientSchema } from '../src/schemas/patientForm';
++
++const valid = {
++  patient_identifier: 'MS-SYN-011',
++  display_label: 'Synthetic A',
++  bed_number: 'B1',
++  admission_time: '2026-03-05T10:15',
++  status: 'active',
++  labour_stage: 'latent',
++  gravida: '2',
++  para: '1',
++  gestational_age_weeks: '39.5',
++  risk_notes: '',
++};
++
++function issuePaths(input: unknown): string[] {
++  const r = patientSchema.safeParse(input);
++  return r.success ? [] : r.error.issues.map((i) => i.path.join('.')).sort();
++}
++
++describe('patientSchema (form validation behaviour must be identical across zod majors)', () => {
++  it('accepts a valid form and coerces numeric strings to numbers', () => {
++    const r = patientSchema.safeParse(valid);
++    expect(r.success).toBe(true);
++    if (r.success) {
++      expect(r.data.gravida).toBe(2);
++      expect(r.data.para).toBe(1);
++      expect(r.data.gestational_age_weeks).toBe(39.5);
++    }
++  });
++
++  it('allows admission_time and risk_notes to be omitted', () => {
++    const { admission_time, risk_notes, ...rest } = valid;
++    void admission_time; void risk_notes;
++    expect(patientSchema.safeParse(rest).success).toBe(true);
++  });
++
++  it('reports the documented user-facing messages', () => {
++    const r = patientSchema.safeParse({ ...valid, patient_identifier: 'ab', display_label: 'x', bed_number: '' });
++    expect(r.success).toBe(false);
++    if (!r.success) {
++      const byPath = Object.fromEntries(r.error.issues.map((i) => [i.path.join('.'), i.message]));
++      expect(byPath.patient_identifier).toBe('Identifier required (e.g. MS-SYN-011)');
++      expect(byPath.display_label).toBe('Synthetic label required');
++      expect(byPath.bed_number).toBe('Bed number required');
++    }
++  });
++
++  it('enforces length and numeric bounds (inclusive edges accepted, outside rejected)', () => {
++    expect(patientSchema.safeParse({ ...valid, patient_identifier: 'a'.repeat(40) }).success).toBe(true);
++    expect(issuePaths({ ...valid, patient_identifier: 'a'.repeat(41) })).toEqual(['patient_identifier']);
++    expect(issuePaths({ ...valid, display_label: 'a'.repeat(121) })).toEqual(['display_label']);
++    expect(issuePaths({ ...valid, bed_number: 'a'.repeat(25) })).toEqual(['bed_number']);
++    expect(patientSchema.safeParse({ ...valid, gravida: '1', para: '0', gestational_age_weeks: '20' }).success).toBe(true);
++    expect(patientSchema.safeParse({ ...valid, gravida: '20', para: '20', gestational_age_weeks: '45' }).success).toBe(true);
++    expect(issuePaths({ ...valid, gravida: '0' })).toEqual(['gravida']);
++    expect(issuePaths({ ...valid, gravida: '21' })).toEqual(['gravida']);
++    expect(issuePaths({ ...valid, para: '-1' })).toEqual(['para']);
++    expect(issuePaths({ ...valid, gestational_age_weeks: '19.9' })).toEqual(['gestational_age_weeks']);
++    expect(issuePaths({ ...valid, gestational_age_weeks: '45.1' })).toEqual(['gestational_age_weeks']);
++  });
++
++  it('requires integers for gravida and para but allows fractional gestational age', () => {
++    expect(issuePaths({ ...valid, gravida: '2.5' })).toEqual(['gravida']);
++    expect(issuePaths({ ...valid, para: '1.5' })).toEqual(['para']);
++    expect(patientSchema.safeParse({ ...valid, gestational_age_weeks: '38.25' }).success).toBe(true);
++  });
++
++  it('rejects non-numeric text for numeric fields', () => {
++    expect(issuePaths({ ...valid, gravida: 'abc', para: 'x', gestational_age_weeks: 'y' })).toEqual([
++      'gestational_age_weeks',
++      'gravida',
++      'para',
++    ]);
++  });
++
++  it('rejects unknown enum values', () => {
++    expect(issuePaths({ ...valid, status: 'deceased' })).toEqual(['status']);
++    expect(issuePaths({ ...valid, labour_stage: 'third' })).toEqual(['labour_stage']);
++  });
++
++  it('reports missing required fields', () => {
++    expect(issuePaths({})).toEqual(
++      ['bed_number', 'display_label', 'gestational_age_weeks', 'gravida', 'labour_stage', 'para', 'patient_identifier', 'status'].sort()
++    );
++  });
++
++  it('ignores unknown keys (does not throw)', () => {
++    expect(patientSchema.safeParse({ ...valid, extra: 'x' }).success).toBe(true);
++  });
++});

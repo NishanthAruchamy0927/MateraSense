@@ -1,0 +1,25 @@
+﻿{
+    "status":  "PASS",
+    "document":  "research/STAGE48A_SECURITY_DECISION_REGISTER.md",
+    "missing_files":  [
+
+                      ],
+    "missing_required_sections":  [
+
+                                  ],
+    "decision_domains":  [
+                             "identity-provider",
+                             "staff-roles",
+                             "authorization",
+                             "device-enrollment",
+                             "device-revocation",
+                             "sessions",
+                             "offline-authentication",
+                             "TLS-network",
+                             "audit",
+                             "credentials-secrets",
+                             "emergency-recovery",
+                             "sync-identity"
+                         ],
+    "all_statuses_in_allowed_set":  true
+}

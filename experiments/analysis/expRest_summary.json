@@ -1,0 +1,148 @@
+{
+  "A": {
+    "queued_offline": [
+      10,
+      10,
+      [
+        0.7224598312333834,
+        1.0
+      ]
+    ],
+    "app_loads_offline_after_restart": [
+      10,
+      10,
+      [
+        0.7224598312333834,
+        1.0
+      ]
+    ],
+    "persisted_after_restart": [
+      10,
+      10,
+      [
+        0.7224598312333834,
+        1.0
+      ]
+    ],
+    "server_applied_while_answer_lost": [
+      10,
+      10,
+      [
+        0.7224598312333834,
+        1.0
+      ]
+    ],
+    "interrupted_outbox_still_has_op": [
+      10,
+      10,
+      [
+        0.7224598312333834,
+        1.0
+      ]
+    ],
+    "drained_after_retry": [
+      10,
+      10,
+      [
+        0.7224598312333834,
+        1.0
+      ]
+    ],
+    "exactly_one_record_with_expected_value": [
+      10,
+      10,
+      [
+        0.7224598312333834,
+        1.0
+      ]
+    ],
+    "restart_to_outbox_readable_seconds": {
+      "n": 10,
+      "median": 0.409,
+      "p95": 0.48950000000000005,
+      "p99": 0.5075000000000001,
+      "mean": 0.42060000000000003,
+      "stdev": 0.04451516595498663,
+      "min": 0.368,
+      "max": 0.512
+    },
+    "reconnect_to_server_applied_seconds": {
+      "n": 10,
+      "median": 0.515,
+      "p95": 0.57415,
+      "p99": 0.59323,
+      "mean": 0.4928,
+      "stdev": 0.06958895186897288,
+      "min": 0.36,
+      "max": 0.598
+    },
+    "online_to_drained_seconds": {
+      "n": 10,
+      "median": 0.713,
+      "p95": 0.81265,
+      "p99": 0.81373,
+      "mean": 0.7293000000000001,
+      "stdev": 0.06216117044515097,
+      "min": 0.639,
+      "max": 0.814
+    }
+  },
+  "BI": {
+    "baseline": {
+      "trials": 8,
+      "kills": 55,
+      "ops": 3200,
+      "extra": 17,
+      "missing": 0,
+      "unack": 0,
+      "no_receipt": 17,
+      "extra_per_kill": 0.3090909090909091,
+      "extra_ci": [
+        0.003319542030772026,
+        0.008491778478956047
+      ],
+      "restart_median": 0.6463232260000495,
+      "clean": true,
+      "rule_of_three_upper_per_kill": null
+    },
+    "patched_olddeps": {
+      "trials": 8,
+      "kills": 41,
+      "ops": 3200,
+      "extra": 0,
+      "missing": 0,
+      "unack": 0,
+      "no_receipt": 0,
+      "extra_per_kill": 0.0,
+      "extra_ci": [
+        0.0,
+        0.0011990605278363324
+      ],
+      "restart_median": 0.6600979400000142,
+      "clean": true,
+      "rule_of_three_upper_per_kill": 0.07317073170731707
+    },
+    "patched_newdeps": {
+      "trials": 8,
+      "kills": 51,
+      "ops": 3200,
+      "extra": 0,
+      "missing": 0,
+      "unack": 0,
+      "no_receipt": 0,
+      "extra_per_kill": 0.0,
+      "extra_ci": [
+        0.0,
+        0.0011990605278363324
+      ],
+      "restart_median": 0.565541574000008,
+      "clean": true,
+      "rule_of_three_upper_per_kill": 0.058823529411764705
+    }
+  },
+  "E": {
+    "total": 49920,
+    "mismatches": 0
+  },
+  "H": {}
+}

@@ -1,0 +1,45 @@
+{
+  "vectors": 1560,
+  "zones": [
+    "America/New_York",
+    "Europe/London",
+    "Asia/Kolkata",
+    "Australia/Lord_Howe",
+    "Asia/Kathmandu",
+    "UTC"
+  ],
+  "ambiguous_later_occurrence_cases": 10,
+  "results": {
+    "parse_server_string_to_instant(ms)": {
+      "ok": 1560,
+      "bad": 0,
+      "examples": []
+    },
+    "local_wall_clock_matches_oracle": {
+      "ok": 9360,
+      "bad": 0,
+      "examples": []
+    },
+    "untouched_edit_preserves_stored_value": {
+      "ok": 9360,
+      "bad": 0,
+      "examples": []
+    },
+    "retyped_local_minute_equals_instant_truncated_to_minute": {
+      "ok": 9350,
+      "bad": 0,
+      "examples": []
+    },
+    "formatDateTime_matches_oracle(month day hh:mm AM/PM GMT-offset)": {
+      "ok": 9360,
+      "bad": 0,
+      "examples": []
+    },
+    "retyped_ambiguous_later_occurrence_resolves_to_earlier(policy)": {
+      "ok": 10,
+      "bad": 0,
+      "examples": []
+    }
+  },
+  "note": "formatDateTime omits the year by design; year equality is covered by parse_server_string_to_instant."
+}

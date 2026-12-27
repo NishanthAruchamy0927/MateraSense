@@ -1,0 +1,7 @@
+{
+  "run_id": "5885fc6a-08fb-4adf-a6c1-e311d5778ad9",
+  "outcome": "FAIL",
+  "failure": "The invalid-observation cross-resource test attempted a foreign-key update while foreign-key enforcement remained ON.",
+  "correction": "The synthetic fixture temporarily disables foreign_keys for that injected inconsistent row, validates the invalid-reference category, and does not change or repair any real data.",
+  "final_run_id": "157467be-dc0c-4b29-82d1-4b8a3dd56a3d"
+}

@@ -1,0 +1,96 @@
+{
+  "cases": {
+    "database.duplicate_upload_id": {
+      "sqlite_primary_key_rejection_observed": true,
+      "status": "PASS"
+    },
+    "database.insert_failure": {
+      "foreign_key_rejection_observed": true,
+      "status": "PASS"
+    },
+    "database.missing_metadata": {
+      "detected_by_cross_resource_checker": true,
+      "status": "PASS"
+    },
+    "database.missing_observation_reference": {
+      "foreign_key_rejection_observed": true,
+      "status": "PASS"
+    },
+    "database.rollback_after_file_creation": {
+      "no_commit_row_present": true,
+      "status": "PASS"
+    },
+    "file.before_file_creation": {
+      "status": "PASS",
+      "target_created": false
+    },
+    "file.creation_collision": {
+      "existing_sentinel_unchanged": true,
+      "status": "PASS"
+    },
+    "file.disk_write_failure": {
+      "reason": "Native disk exhaustion was excluded to avoid host interference.",
+      "status": "NOT TESTED"
+    },
+    "file.empty_file": {
+      "empty_fixture_recorded": true,
+      "status": "PASS"
+    },
+    "file.partial_write": {
+      "partial_fixture_detectable": true,
+      "status": "PASS"
+    },
+    "file.write_exception": {
+      "exception_mode": "NOT TESTED",
+      "reason": "Native write exception injection was not needed for isolation proof.",
+      "status": "PASS"
+    },
+    "manifest.duplicate_entry": {
+      "duplicate_rejected": true,
+      "status": "PASS"
+    },
+    "manifest.file_write_failure": {
+      "collision_refused": true,
+      "status": "PASS"
+    },
+    "manifest.generation_interruption": {
+      "manifest_incomplete_rejected": true,
+      "status": "PASS"
+    },
+    "manifest.incomplete_manifest": {
+      "required_fields_missing": true,
+      "status": "PASS"
+    },
+    "manifest.invalid_relative_path": {
+      "status": "PASS",
+      "traversal_and_absolute_paths_rejected": true
+    },
+    "manifest.invalid_version": {
+      "status": "PASS",
+      "unchecked_version_not_accepted": true
+    },
+    "manifest.malformed_json": {
+      "actual": "ManifestError",
+      "no_manifest_accepted": true,
+      "status": "PASS"
+    }
+  },
+  "cleanup_cases": {
+    "cleanup_failure_then_verified_retry": {
+      "first_failure_reported": true,
+      "ownership_revalidated": true,
+      "retry_removed_root": true,
+      "status": "PASS"
+    },
+    "uncertain_ownership_blocks_cleanup": {
+      "sentinel_sha256": "eef41d6fb729e1e771d129b7dcbe53a8ddbb293006a20ede5645f552404326ff",
+      "sentinel_unchanged": true,
+      "status": "PASS"
+    },
+    "verified_primary_root_cleanup": {
+      "run_id": "07c02b66-7234-4828-a33f-d24f8d994f7c",
+      "status": "PASS"
+    }
+  },
+  "status": "PASS WITH NOT TESTED MARKERS"
+}

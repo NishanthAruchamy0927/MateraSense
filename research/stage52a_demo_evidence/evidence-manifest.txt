@@ -1,0 +1,11 @@
+Stage52A synthetic browser evidence manifest
+Run database: temporary maternasense-stage52a-cda61e64-9a61-4c06-9d64-fafe503bf221/e2e_demo.db
+Incident fingerprint before: 0
+Browser result: 56/56 checks passed
+Final synthetic counts: 11 patients, 24 observations, 13 alerts, 3 handovers, 2 uploaded signals
+Console errors: []
+Uncaught page errors: none
+
+Evidence files:
+- browser-run-output.txt
+- 17 PNG workflow/screenshots including dashboard, CTG, observation, alert, handover, offline, sync, conflict and settings views.

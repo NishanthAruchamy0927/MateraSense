@@ -1,0 +1,14 @@
+{
+  "status":"CHALLENGE WORKFLOWS IMPROVED — CLINICAL APPROVAL REQUIRED",
+  "implemented_and_tested_out_of_60":18,
+  "coverage_percent":30.0,
+  "backend_passed":46,
+  "frontend_passed":100,
+  "frontend_test_files":9,
+  "frontend_build":"passed",
+  "deterministic_real_browser_run":false,
+  "clinical_thresholds_changed":false,
+  "dataset_or_predictive_work_added":false,
+  "preservation":"passed",
+  "remaining_blockers":["clinical guideline approval","real nurse usability trial","authenticated roles","real multilingual clinical review","governed dataset and CTG validation","real tablet/power/multi-device testing"]
+}

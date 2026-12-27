@@ -1,0 +1,11 @@
+﻿{
+    "status":  "PASS",
+    "method":  "IMPLEMENTED_AND_TESTED rows divided by 60 assessed requirement rows",
+    "total_rows":  60,
+    "implemented_and_tested":  18,
+    "implemented_partially":  12,
+    "documented_only":  2,
+    "not_implemented":  25,
+    "not_verifiable":  3,
+    "coverage_percent":  30
+}

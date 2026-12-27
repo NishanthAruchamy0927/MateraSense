@@ -1,0 +1,90 @@
+{
+  "config": "baseline",
+  "mode": "audit",
+  "n": 300,
+  "p": 0.0,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "wall_seconds": 9.0,
+  "env": {
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "cpu_model": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cpus": 1,
+    "mem_total_mb": 3992,
+    "client_python": "3.12.3",
+    "node": "v22.23.5",
+    "npm": "10.9.9",
+    "sandbox_note": "Shared sandbox/container, not dedicated hardware; absolute timings are indicative only."
+  },
+  "trials": [
+    {
+      "mode": "audit",
+      "n": 300,
+      "p": 0.0,
+      "seed": 1,
+      "http": {
+        "2xx": 300,
+        "5xx": 0,
+        "other": 0
+      },
+      "db": {
+        "patients": 42,
+        "observations": 268,
+        "receipts": 0,
+        "audit_rows": 310,
+        "patients_without_audit": 0,
+        "observations_without_audit": 0,
+        "audit_rows_without_entity": 0,
+        "originals_mutated_by_correction": null
+      },
+      "injected_failures": 0
+    },
+    {
+      "mode": "audit",
+      "n": 300,
+      "p": 0.0,
+      "seed": 2,
+      "http": {
+        "2xx": 300,
+        "5xx": 0,
+        "other": 0
+      },
+      "db": {
+        "patients": 34,
+        "observations": 276,
+        "receipts": 0,
+        "audit_rows": 310,
+        "patients_without_audit": 0,
+        "observations_without_audit": 0,
+        "audit_rows_without_entity": 0,
+        "originals_mutated_by_correction": null
+      },
+      "injected_failures": 0
+    },
+    {
+      "mode": "audit",
+      "n": 300,
+      "p": 0.0,
+      "seed": 3,
+      "http": {
+        "2xx": 300,
+        "5xx": 0,
+        "other": 0
+      },
+      "db": {
+        "patients": 42,
+        "observations": 268,
+        "receipts": 0,
+        "audit_rows": 310,
+        "patients_without_audit": 0,
+        "observations_without_audit": 0,
+        "audit_rows_without_entity": 0,
+        "originals_mutated_by_correction": null
+      },
+      "injected_failures": 0
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+﻿RUN_DATABASE=C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\research\stage63a_output\ui-redesign-e2e-3\runtime\e2e_demo.db
+RUN_UPLOAD_DIR=C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\research\stage63a_output\ui-redesign-e2e-3\runtime\uploads
+INCIDENT_FINGERPRINT_BEFORE=0
+RUN_EVIDENCE_DIR=C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\research\stage63a_output\ui-redesign-e2e-3\screenshots
+BACKEND_HEALTH={"app": "MaternaSense AI", "database_connected": true, "patient_count": 10, "prototype_notice": "Research prototype \u2014 not for clinical decision-making.", "status": "ok", "timestamp": "2026-12-16T17:43:22.780090+00:00", "version": "1.0.0-research-prototype"}
+PASS  0 backend startup health is OK with the seeded database connected
+PASS  1  app loads and shows seeded synthetic patients
+PASS  1  connection indicator shows Online
+PASS  Stage60A API: successful response exposes privacy headers
+PASS  Stage60A API: error response exposes privacy headers without implementation details
+PASS  Stage60A UI: missing-observation filter is visible
+PASS  Stage60A UI: missing-observation filter yields only missing rows or a clear empty state
+PASS  Stage60A UI: overdue filter is visible
+PASS  Stage60A UI: overdue filter yields only overdue rows or a clear empty state
+PASS  Stage60A UI: patient ranking search is visible
+PASS  Stage60A UI: search combines predictably with reset/all filter
+PASS  Stage60A UI: no-result search displays an empty state
+PASS  Stage60A UI: ranking is deterministic across identical reload data
+PASS  Stage60A UI: Hindi and Gujarati dashboard labels render without untranslated keys
+PASS  Stage60A MOBILE: dashboard ranking and filters have no horizontal page overflow
+PASS  1  isolated CTG research route available and clearly labelled
+PASS  1  CTG research route fits mobile viewport
+PASS  2  service worker installed and controlling the page
+PASS  2  app shell + hashed assets precached
+PASS  2  API responses are NOT in the HTTP cache
+PASS  2  offline data copy stored in IndexedDB (warm-meta present)
+PASS  3  register synthetic patient via UI
+PASS  3  duplicate patient identifier is not created
+OBSERVATION_AUDIT={"database_row": {"amniotic_fluid": null, "cervical_dilation_cm": null, "clinician_notes": null, "contraction_duration_sec": null, "contractions_per_10min": null, "diastolic_bp": 76, "fetal_heart_rate": 96, "id": "689cb95d-c640-420c-b353-791a2ff3c621", "maternal_pulse": 88, "maternal_symptoms": [], "patient_id": "8015db63-eae9-4275-aa65-d1ec7fad9b01", "recorded_at": "2026-12-16 17:43:00.000000", "recorded_by": "demo_clinician", "systolic_bp": 118, "temperature_c": null}, "fields_match": true, "http_status": 201, "patient_identity_matches": true, "request": {"allow_warnings": false, "amniotic_fluid": null, "cervical_dilation_cm": null, "contraction_duration_sec": null, "contractions_per_10min": null, "diastolic_bp": 76, "fetal_heart_rate": 96, "is_synthetic": true, "maternal_pulse": 88, "maternal_symptoms": [], "recorded_at": "2026-12-16T17:43:00.000Z", "recorded_by": "demo_clinician", "systolic_bp": 118, "temperature_c": null}, "response_observation": {"amniotic_fluid": null, "cervical_dilation_cm": null, "clinician_notes": null, "contraction_duration_sec": null, "contractions_per_10min": null, "correction_reason": null, "corrects_observation_id": null, "created_at": "2026-12-16T17:43:38.410207+00:00", "data_quality_status": "valid", "diastolic_bp": 76, "fetal_heart_rate": 96, "id": "689cb95d-c640-420c-b353-791a2ff3c621", "is_correction": false, "is_synthetic": true, "maternal_pulse": 88, "maternal_symptoms": [], "patient_id": "8015db63-eae9-4275-aa65-d1ec7fad9b01", "recorded_at": "2026-12-16T17:43:00+00:00", "recorded_by": "demo_clinician", "systolic_bp": 118, "temperature_c": null, "validation_warnings": []}, "timestamps_match": true}
+PASS  4  request, API response, and database observation fields match exactly
+PASS  4  observation saved online; demonstration alert generated
+PASS  5  patient timeline shows the observation
+PASS  6  research assessment shown and labelled experimental / not validated
+PASS  6  rule trace marks the crossed FHR rule
+PASS  7  alert detail explains why and states it is not a validated alarm
+PASS  7  acknowledge alert
+PASS  7A  alert-linked follow-up task remains open with owner and due time
+PASS  8  handover includes patient, observation, acknowledged alert, open owned/due task, notes and actions
+PASS  8  handover receipt is confirmed and stored as a frozen snapshot
+PASS  8  confirmed historical handover reopens read-only from history
+PASS  8  handover review has no horizontal overflow at mobile width
+PASS  9  data persists after refresh (server-side)
+PASS  10 PNG upload shows image-file quality checks and no-interpretation notice
+PASS  10 PNG upload request is accepted and persisted
+UPLOAD_REJECTION_AUDIT={"http_status": 400, "response": {"detail": "Unsupported or unrecognised file. Supported image formats: PNG, JPEG, WebP, SVG. (The file content was inspected; the file name and declared type are not trusted.)"}, "selected_file": {"name": "notes.png", "size": 12, "type": "image/png"}, "signals_after": 2, "signals_before": 2, "upload_files_after": ["8de96a95-814f-4d9b-bba5-fc864335968d.png", "seed-synthetic-ctg-001.svg"], "upload_files_before": ["8de96a95-814f-4d9b-bba5-fc864335968d.png", "seed-synthetic-ctg-001.svg"], "visible_feedback": "Unsupported or unrecognised file. Supported image formats: PNG, JPEG, WebP, SVG. (The file content was inspected; the file name and declared type are not trusted.)"}
+PASS  10 fake .png is selected with the expected name and browser MIME type
+PASS  10 fake .png request is rejected with HTTP 400
+PASS  10 unsupported-file feedback is visible
+PASS  10 rejected file is not persisted
+PASS  11 OFFLINE: app shell loads after reload with network disabled
+FAILURE_SCREENSHOT_ERROR=Event loop is closed! Is Playwright already stopped?
+INCIDENT_FINGERPRINT_AFTER=0
+FINAL_DATABASE_COUNTS={"alerts": 11, "follow_up_tasks": 1, "handovers": 2, "observations": 21, "patients": 11, "uploaded_signals": 2}
+Traceback (most recent call last):
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\e2e\e2e_workflow.py", line 925, in <module>
+    main()
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\e2e\e2e_workflow.py", line 628, in main
+    expect(page.get_by_test_id("offline-banner")).to_be_visible()
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 15028, in to_be_visible
+    self._sync(
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\.venv\Lib\site-packages\playwright\_impl\assertions.py", line 869, in to_be_visible
+    await self._expect_impl(
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\.venv\Lib\site-packages\playwright\_impl\assertions.py", line 122, in _expect_impl
+    _record_soft_or_raise(
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\.venv\Lib\site-packages\playwright\_impl\_assertions.py", line 50, in _record_soft_or_raise
+    raise error
+AssertionError: Locator expected to be visible
+Actual value: None
+Error: element(s) not found 
+Call log:
+  - Expect "to_be_visible" get_by_test_id("offline-banner") with timeout 5000ms
+  - waiting for get_by_test_id("offline-banner")
+System.Management.Automation.RemoteException
+Aria snapshot:
+- link "Skip to content":
+  - /url: "#main"
+- complementary "Primary navigation":
+  - text: MaternaSense Research prototype
+  - navigation "Main navigation":
+    - text: Clinical command
+    - link "Labour Dashboard":
+      - /url: /
+    - link "Patient Records":
+      - /url: /patients
+    - link "Observations":
+      - /url: /labour-care-guide
+    - link "Alerts & Escalations":
+      - /url: /alerts
+    - link "Tasks":
+      - /url: /tasks
+    - link "Shift Handover":
+      - /url: /handover
+    - link "Reports":
+      - /url: /settings#audit
+    - link "Settings":
+      - /url: /settings
+  - button "Help & Support"
+  - text: Research prototype � Synthetic data only � Not for clinical decision-making
+- banner:
+  - heading "AI-Assisted Labour Monitoring and Early Warning" [level=1]
+  - paragraph: Digital Labour Monitoring � Rule-Based Early Warnings � Offline-Capable Research Prototype
+  - strong: Wed, Dec 16
+  - text: 11:13 PM � RN-DEMO-E2E
+  - combobox "Interface language":
+    - option "English" [selected]
+    - option "\u0939\u093f\u0928\u094d\u0926\u0940"
+    - option "\u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0"
+  - status "Backend or browser offline":
+    - img
+    - text: Offline
+- main:
+  - text: Synthetic command centre Offline / cached copy
+  - heading "Labour ward overview" [level=1]
+  - paragraph: Stored observations � rule-based review � no predictive diagnosis or automated CTG interpretation
+  - button "Refresh":
+    - img
+    - text: Refresh
+  - link "Add Observation":
+    - /url: /labour-care-guide
+    - img
+    - text: Add Observation
+  - article: Total in labour 10 Active synthetic records
+  - article: Critical alerts 3 Existing rule status
+  - article: Requires review 7 2 overdue
+  - article: Stable patients 3 No active review flag
+  - article: Application health Degraded sqlite
+  - 'region "MS-SYN-003 Bed LR-03 � 2nd Stage Review FHR 148 bpm Pulse 94 bpm Dilation 10 cm Last: 48m ago � OVERDUE MS-SYN-008 Bed LR-08 � Latent Phase Review FHR 136 bpm Pulse 84 bpm Dilation 3 cm Last: 1h 22m ago � OVERDUE MS-SYN-004 Bed LR-04 � Active 1st Stage Review FHR 166 bpm Pulse 118 bpm Dilation 7 cm Last: 18m ago MS-SYN-001 Bed LR-01 � Active 1st Stage Critical review FHR 96 bpm Pulse 92 bpm Dilation 6.5 cm Last: 14m ago MS-SYN-002 Bed LR-02 � Active 1st Stage Critical review FHR 146 bpm Pulse 96 bpm Dilation 6 cm Last: 20m ago MS-E2E-001 Bed LR-90 � Latent Phase Critical review FHR 96 bpm Pulse 88 bpm Dilation � Last: Just now MS-SYN-005 Bed LR-05 � Active 1st Stage Review FHR 139 bpm Pulse 84 bpm Dilation 4 cm Last: 25m ago MS-SYN-006 Bed LR-06 � Active 1st Stage Stable FHR 138 bpm Pulse 82 bpm Dilation 6.5 cm Last: 12m ago"':
+    - text: Live priority
+    - heading "Patient Priority" [level=2]
+    - link "All records":
+      - /url: /patients
+      - text: All records
+      - img
+    - text: Search patient priority
+    - searchbox "Search patient ranking"
+    - group "Patient priority filter":
+      - button "All patients" [pressed]
+      - button "Critical review"
+      - button "Needs review"
+      - button "Stable"
+      - button "Overdue"
+      - button "Missing observation"
+    - 'button "MS-SYN-003 Bed LR-03 � 2nd Stage Review FHR 148 bpm Pulse 94 bpm Dilation 10 cm Last: 48m ago � OVERDUE"':
+      - text: MS-SYN-003 Bed LR-03 � 2nd Stage Review FHR
+      - strong: 148 bpm
+      - text: Pulse
+      - strong: 94 bpm
+      - text: Dilation
+      - strong: 10 cm
+      - text: "Last: 48m ago � OVERDUE"
+    - 'button "MS-SYN-008 Bed LR-08 � Latent Phase Review FHR 136 bpm Pulse 84 bpm Dilation 3 cm Last: 1h 22m ago � OVERDUE"':
+      - text: MS-SYN-008 Bed LR-08 � Latent Phase Review FHR
+      - strong: 136 bpm
+      - text: Pulse
+      - strong: 84 bpm
+      - text: Dilation
+      - strong: 3 cm
+      - text: "Last: 1h 22m ago � OVERDUE"
+    - 'button "MS-SYN-004 Bed LR-04 � Active 1st Stage Review FHR 166 bpm Pulse 118 bpm Dilation 7 cm Last: 18m ago"':
+      - text: MS-SYN-004 Bed LR-04 � Active 1st Stage Review FHR
+      - strong: 166 bpm
+      - text: Pulse
+      - strong: 118 bpm
+      - text: Dilation
+      - strong: 7 cm
+      - text: "Last: 18m ago"
+    - 'button "MS-SYN-001 Bed LR-01 � Active 1st Stage Critical review FHR 96 bpm Pulse 92 bpm Dilation 6.5 cm Last: 14m ago"':
+      - text: MS-SYN-001 Bed LR-01 � Active 1st Stage Critical review FHR
+      - strong: 96 bpm
+      - text: Pulse
+      - strong: 92 bpm
+      - text: Dilation
+      - strong: 6.5 cm
+      - text: "Last: 14m ago"
+    - 'button "MS-SYN-002 Bed LR-02 � Active 1st Stage Critical review FHR 146 bpm Pulse 96 bpm Dilation 6 cm Last: 20m ago"':
+      - text: MS-SYN-002 Bed LR-02 � Active 1st Stage Critical review FHR
+      - strong: 146 bpm
+      - text: Pulse
+      - strong: 96 bpm
+      - text: Dilation
+      - strong: 6 cm
+      - text: "Last: 20m ago"
+    - 'button "MS-E2E-001 Bed LR-90 � Latent Phase Critical review FHR 96 bpm Pulse 88 bpm Dilation � Last: Just now"':
+      - text: MS-E2E-001 Bed LR-90 � Latent Phase Critical review FHR
+      - strong: 96 bpm
+      - text: Pulse
+      - strong: 88 bpm
+      - text: Dilation
+      - strong: �
+      - text: "Last: Just now"
+    - 'button "MS-SYN-005 Bed LR-05 � Active 1st Stage Review FHR 139 bpm Pulse 84 bpm Dilation 4 cm Last: 25m ago"':
+      - text: MS-SYN-005 Bed LR-05 � Active 1st Stage Review FHR
+      - strong: 139 bpm
+      - text: Pulse
+      - strong: 84 bpm
+      - text: Dilation
+      - strong: 4 cm
+      - text: "Last: 25m ago"
+    - 'button "MS-SYN-006 Bed LR-06 � Active 1st Stage Stable FHR 138 bpm Pulse 82 bpm Dilation 6.5 cm Last: 12m ago"':
+      - text: MS-SYN-006 Bed LR-06 � Active 1st Stage Stable FHR
+      - strong: 138 bpm
+      - text: Pulse
+      - strong: 82 bpm
+      - text: Dilation
+      - strong: 6.5 cm
+      - text: "Last: 12m ago"
+  - region "Fetal heart rate 166 bpm Dec 16, 10:55 PM GMT+5:30 (Asia/Calcutta) Maternal pulse 118 bpm Stored observation Blood pressure 122/76 mmHg Cervical dilation 7 cm Stored observation":
+    - text: Patient workspace
+    - heading "MS-SYN-004 � Bed LR-04" [level=2]
+    - link "Open workspace":
+      - /url: /patients/219f014c-b02c-4dbb-bae6-79058336fe3d
+      - text: Open workspace
+      - img
+    - text: Fetal heart rate
+    - strong: 166 bpm
+    - text: Dec 16, 10:55 PM GMT+5:30 (Asia/Calcutta) Maternal pulse
+    - strong: 118 bpm
+    - text: Stored observation Blood pressure
+    - strong: 122/76
+    - text: mmHg Cervical dilation
+    - strong: 7 cm
+    - text: Stored observation
+    - tablist "Patient monitoring sections":
+      - tab "Observations" [selected]
+      - tab "Labour Progress"
+      - tab "Alerts"
+      - tab "Actions & History"
+    - img: Dec 16 Dec 16 0 45 90 135 180
+  - text: Quick actions
+  - heading "Available workflows" [level=2]
+  - link "Add observation":
+    - /url: /labour-care-guide
+    - text: Add observation
+    - img
+  - link "Review patient":
+    - /url: /patients/219f014c-b02c-4dbb-bae6-79058336fe3d
+    - text: Review patient
+    - img
+  - link "View alerts":
+    - /url: /alerts
+    - text: View alerts
+    - img
+  - link "Record task":
+    - /url: /tasks?patient_id=219f014c-b02c-4dbb-bae6-79058336fe3d
+    - text: Record task
+    - img
+  - link "Open handover":
+    - /url: /handover
+    - text: Open handover
+    - img
+  - text: Rule-based queue
+  - heading "Alert Attention" [level=2]
+  - link "All alerts":
+    - /url: /alerts
+  - text: medium
+  - button "No observation for 82 min (limit 60 min) MS-SYN-008 � Dec 16, 11:13 PM GMT+5:30 (Asia/Calcutta)":
+    - strong: No observation for 82 min (limit 60 min)
+    - text: MS-SYN-008 � Dec 16, 11:13 PM GMT+5:30 (Asia/Calcutta)
+  - button "Acknowledge"
+  - text: medium
+  - button "No observation for 48 min (limit 30 min) MS-SYN-003 � Dec 16, 11:13 PM GMT+5:30 (Asia/Calcutta)":
+    - strong: No observation for 48 min (limit 30 min)
+    - text: MS-SYN-003 � Dec 16, 11:13 PM GMT+5:30 (Asia/Calcutta)
+  - button "Acknowledge"
+  - text: medium
+  - button "Cervical dilation static at 4.0 cm over 4.6h MS-SYN-005 � Dec 16, 11:13 PM GMT+5:30 (Asia/Calcutta)":
+    - strong: Cervical dilation static at 4.0 cm over 4.6h
+    - text: MS-SYN-005 � Dec 16, 11:13 PM GMT+5:30 (Asia/Calcutta)
+  - button "Acknowledge"
+  - text: high
+  - button "Contractions 6/10 min MS-SYN-004 � Dec 16, 11:13 PM GMT+5:30 (Asia/Calcutta)":
+    - strong: Contractions 6/10 min
+    - text: MS-SYN-004 � Dec 16, 11:13 PM GMT+5:30 (Asia/Calcutta)
+  - button "Acknowledge"
+  - text: high
+  - button "Temperature 38.3 �C MS-SYN-004 � Dec 16, 11:13 PM GMT+5:30 (Asia/Calcutta)":
+    - strong: Temperature 38.3 �C
+    - text: MS-SYN-004 � Dec 16, 11:13 PM GMT+5:30 (Asia/Calcutta)
+  - button "Acknowledge"
+  - text: Shift continuity
+  - heading "Handover Summary" [level=2]
+  - link "Open":
+    - /url: /handover
+  - strong: E2E night shift 19:00-07:00
+  - text: Dec 16, 11:13 PM GMT+5:30 (Asia/Calcutta) � completed completed
+  - strong: 10 synthetic patient(s)
+  - text: 2 overdue � 11 active alert(s) Bed distribution
+  - heading "Labour Room Overview" [level=2]
+  - strong: MS-SYN-004 � Bed LR-04
+  - text: Active 1st Stage � Observation recorded review
+  - strong: MS-SYN-001 � Bed LR-01
+  - text: Active 1st Stage � Observation recorded critical
+  - strong: MS-SYN-002 � Bed LR-02
+  - text: Active 1st Stage � Observation recorded critical
+  - strong: MS-E2E-001 � Bed LR-90
+  - text: Latent Phase � Observation recorded critical
+  - strong: MS-SYN-003 � Bed LR-03
+  - text: 2nd Stage � Observation recorded review
+  - strong: MS-SYN-008 � Bed LR-08
+  - text: Latent Phase � Observation recorded review
+  - strong: MS-SYN-005 � Bed LR-05
+  - text: Active 1st Stage � Observation recorded review
+  - strong: MS-SYN-006 � Bed LR-06
+  - text: Active 1st Stage � Observation recorded stable
+  - strong: MS-SYN-009 � Bed LR-09
+  - text: Active 1st Stage � Observation recorded stable
+  - strong: MS-SYN-007 � Bed LR-07
+  - text: Latent Phase � Observation recorded stable Existing alerts
+  - heading "Alarm Workload" [level=2]
+  - link "Report":
+    - /url: /settings#fatigue-h
+  - text: Active
+  - strong: "11"
+  - text: Stored alerts Unacknowledged
+  - strong: "10"
+  - text: Waiting for action Acknowledged
+  - strong: "1"
+  - text: Stored status Critical review
+  - strong: "3"
+  - text: Patient status Local system
+  - heading "System Status" [level=2]
+  - link "Queue":
+    - /url: /settings#sync
+  - text: Backend
+  - strong: Unavailable
+  - text: MaternaSense AI Local database
+  - strong: Available
+  - text: 11 synthetic / stored patients Sync queue
+  - strong: "0"
+  - text: 0 pending � 0 review Last sync
+  - strong: No result
+  - text: Not current guarantee

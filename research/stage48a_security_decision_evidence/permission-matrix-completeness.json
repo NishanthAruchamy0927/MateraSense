@@ -1,0 +1,32 @@
+﻿{
+    "status":  "PASS",
+    "document":  "research/STAGE48A_PERMISSION_MATRIX.md",
+    "roles":  [
+                  "Nurse",
+                  "Doctor/Obstetrician",
+                  "Labour ward supervisor",
+                  "Administrator",
+                  "Device administrator",
+                  "Auditor"
+              ],
+    "actions":  [
+                    "view patient records",
+                    "create/correct observations",
+                    "acknowledge/escalate/resolve alerts",
+                    "shift handover",
+                    "export",
+                    "audit review",
+                    "user administration",
+                    "device enrollment/revocation",
+                    "configuration",
+                    "offline access",
+                    "restore approval"
+                ],
+    "candidate_statuses":  [
+                               "Allow",
+                               "Deny",
+                               "Approval required",
+                               "Hospital decision required"
+                           ],
+    "matrix_reviewable":  true
+}

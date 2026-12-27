@@ -1,0 +1,58 @@
+{
+  "created_at": "2026-12-15T18:24:30.931412+00:00",
+  "database_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage47a-5885fc6a-08fb-4adf-a6c1-e311d5778ad9\\database\\synthetic-upload.sqlite3",
+  "empty_fixture_present": true,
+  "fixture_count": 4,
+  "fixtures": [
+    {
+      "created_at": "2026-12-15T18:24:30.931412+00:00",
+      "file_size_bytes": 0,
+      "media_type": "application/octet-stream",
+      "observation_id": "synthetic-observation-01",
+      "original_filename": "001-empty.bin",
+      "relative_path": "001-empty.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upload_id": "synthetic-upload-001",
+      "upload_status": "PRESENT_AND_VERIFIED"
+    },
+    {
+      "created_at": "2026-12-15T18:24:30.931412+00:00",
+      "file_size_bytes": 33,
+      "media_type": "application/octet-stream",
+      "observation_id": "synthetic-observation-02",
+      "original_filename": "002-small.txt",
+      "relative_path": "002-small.txt",
+      "sha256": "b6b05096e3606e5c091b56d33b7625a28d12af45c51e0c3e10fa9f8c9d82ea20",
+      "upload_id": "synthetic-upload-002",
+      "upload_status": "PRESENT_AND_VERIFIED"
+    },
+    {
+      "created_at": "2026-12-15T18:24:30.931412+00:00",
+      "file_size_bytes": 64,
+      "media_type": "application/octet-stream",
+      "observation_id": "synthetic-observation-04",
+      "original_filename": "004-binary.bin",
+      "relative_path": "004-binary.bin",
+      "sha256": "fdeab9acf3710362bd2658cdc9a29e8f9c757fcf9811603a8c447cd1d9151108",
+      "upload_id": "synthetic-upload-004",
+      "upload_status": "PRESENT_AND_VERIFIED"
+    },
+    {
+      "created_at": "2026-12-15T18:24:30.931412+00:00",
+      "file_size_bytes": 49,
+      "media_type": "application/octet-stream",
+      "observation_id": "synthetic-observation-03",
+      "original_filename": "003-space.txt",
+      "relative_path": "nested/safe unicode café/003-space.txt",
+      "sha256": "e2b3970d985e385d591a05664bb26cb9a80c3f48cd7fb458a0f1daca18cf8807",
+      "upload_id": "synthetic-upload-003",
+      "upload_status": "PRESENT_AND_VERIFIED"
+    }
+  ],
+  "manifest_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage47a-5885fc6a-08fb-4adf-a6c1-e311d5778ad9\\snapshot-manifest\\synthetic-upload-manifest.json",
+  "manifest_version": 1,
+  "nested_unicode_fixture_present": true,
+  "run_id": "5885fc6a-08fb-4adf-a6c1-e311d5778ad9",
+  "status": "PASS",
+  "upload_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage47a-5885fc6a-08fb-4adf-a6c1-e311d5778ad9\\synthetic-uploads"
+}

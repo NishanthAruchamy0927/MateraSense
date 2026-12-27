@@ -1,0 +1,25 @@
+{
+  "stage": "Stage45A",
+  "designation": "synthetic-only",
+  "existing_files_modified": [],
+  "files_added": [
+    "backend/tests/stage45a/test_stage45a_sqlite_preflight.py",
+    "research/STAGE45A_SQLITE_SNAPSHOT_RESTORE_PREFLIGHT_REPORT.md",
+    "research/stage45a_sqlite_preflight_evidence/README.md",
+    "research/stage45a_sqlite_preflight_evidence/capability-results.json",
+    "research/stage45a_sqlite_preflight_evidence/capability-results-final.json",
+    "research/stage45a_sqlite_preflight_evidence/capability-results-final-verified.json",
+    "research/stage45a_sqlite_preflight_evidence/capability-results-final-verified-17.json",
+    "research/stage45a_sqlite_preflight_evidence/environment-filesystem.json",
+    "research/stage45a_sqlite_preflight_evidence/test-results.json",
+    "research/stage45a_sqlite_preflight_evidence/files-created-modified.json"
+  ],
+  "application_source_modified": false,
+  "database_schema_or_configuration_modified": false,
+  "dependency_manifests_modified": false,
+  "deployment_configuration_modified": false,
+  "prior_reports_or_evidence_modified": false,
+  "application_server_or_deployment_started": false,
+  "migrations_or_seeds_run": false,
+  "git_commands_run": false
+}

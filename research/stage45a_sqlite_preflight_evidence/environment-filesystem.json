@@ -1,0 +1,50 @@
+{
+  "stage": "Stage45A",
+  "designation": "synthetic-only",
+  "python": {
+    "version": "3.11.9",
+    "executable": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\.venv\\Scripts\\python.exe"
+  },
+  "sqlite": {
+    "runtime_version": "3.45.1",
+    "python_module_version": "2.6.0",
+    "threadsafety": 3,
+    "connection_backup_available": true,
+    "wal_mode_available": true,
+    "integrity_check_available": true,
+    "foreign_key_check_available": true,
+    "foreign_keys_pragma_enabled": true,
+    "compile_options": [
+      "COMPILER=msvc-1938",
+      "DEFAULT_JOURNAL_SIZE_LIMIT=-1",
+      "DEFAULT_PAGE_SIZE=4096",
+      "DEFAULT_SYNCHRONOUS=2",
+      "DEFAULT_WAL_AUTOCHECKPOINT=1000",
+      "DEFAULT_WAL_SYNCHRONOUS=2",
+      "MUTEX_W32",
+      "THREADSAFE=1"
+    ],
+    "full_compile_options_recorded_in": "capability-results-final-verified-17.json"
+  },
+  "filesystem": {
+    "temporary_path": "C:\\Users\\samik\\AppData\\Local\\Temp",
+    "drive_letter": "C",
+    "file_system": "NTFS",
+    "volume_label": "OS",
+    "health_status": "Healthy",
+    "operational_status": "OK",
+    "query_command": "$temp='C:\\Users\\samik\\AppData\\Local\\Temp'; $drive=[System.IO.Path]::GetPathRoot($temp).Substring(0,1); Get-Volume -DriveLetter $drive | Select-Object DriveLetter,FileSystem,FileSystemLabel,HealthStatus,OperationalStatus,Size,SizeRemaining | Format-List",
+    "query_result": {
+      "drive_letter": "C",
+      "file_system": "NTFS",
+      "file_system_label": "OS",
+      "health_status": "Healthy",
+      "operational_status": "OK",
+      "size_bytes": 377745305600,
+      "size_remaining_bytes": 155794776064
+    },
+    "reparse_components_in_resolved_system_temp": [],
+    "limitation": "Filesystem calls were tested on this NTFS volume only. OS-level power-loss guarantees and native ACL-denial behavior were not tested."
+  },
+  "environment_query_source": "Runtime values were collected inside the disposable-only Stage45A focused test module; no application database was opened."
+}

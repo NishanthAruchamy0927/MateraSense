@@ -1,0 +1,33 @@
+﻿{
+    "status":  "PASS",
+    "reports":  [
+                    "research/STAGE42A_SECURITY_RECOVERY_DEPENDENCY_ROADMAP.md",
+                    "research/STAGE40A_SECURITY_IDENTITY_READINESS_REPORT.md",
+                    "research/STAGE41A_BACKUP_RECOVERY_READINESS_REPORT.md",
+                    "research/STAGE43A_SYNTHETIC_TEST_HARNESS_REPORT.md",
+                    "research/STAGE44A_PROVIDER_NEUTRAL_SECURITY_CONTRACTS_REPORT.md",
+                    "research/STAGE45A_SQLITE_SNAPSHOT_RESTORE_PREFLIGHT_REPORT.md",
+                    "research/STAGE46A_SQLITE_SNAPSHOT_RESTORE_REPORT.md",
+                    "research/STAGE46B_CONCURRENT_SNAPSHOT_CONSISTENCY_REPORT.md",
+                    "research/STAGE47A_UPLOAD_MANIFEST_CONSISTENCY_REPORT.md"
+                ],
+    "source_modules":  [
+                           "backend/app/core/security.py",
+                           "backend/app/core/config.py",
+                           "backend/app/main.py",
+                           "backend/app/api/routers.py",
+                           "backend/app/api/system_routes.py",
+                           "backend/app/models/models.py",
+                           "backend/app/services/audit_service.py",
+                           "backend/app/services/sync_service.py",
+                           "frontend/src/services/appSettings.ts",
+                           "frontend/src/services/api.ts",
+                           "frontend/src/services/sync.ts",
+                           "frontend/src/services/db.ts",
+                           "frontend/src/services/offlineCache.ts",
+                           "frontend/src/services/outbox.ts",
+                           "Dockerfile",
+                           "docker-compose.yml",
+                           ".env.example"
+                       ]
+}

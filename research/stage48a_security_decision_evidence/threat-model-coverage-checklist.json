@@ -1,0 +1,28 @@
+﻿{
+    "status":  "PASS",
+    "required_categories":  [
+                                "Unauthorized staff access",
+                                "Privilege escalation",
+                                "Shared credentials",
+                                "Stolen tablet",
+                                "Unregistered device",
+                                "Spoofed device identity",
+                                "Revoked user operating offline",
+                                "Revoked device reconnecting",
+                                "Session theft",
+                                "Cached data remaining after logout",
+                                "Local network interception",
+                                "Certificate expiry",
+                                "Clock drift",
+                                "Audit tampering",
+                                "Credential leakage",
+                                "Compromised edge server",
+                                "Replayed synchronization requests",
+                                "Unauthorized configuration changes",
+                                "Lost or replaced device",
+                                "Emergency access abuse"
+                            ],
+    "document":  "research/STAGE48A_SECURITY_THREAT_MODEL.md",
+    "coverage":  "all required categories documented",
+    "verification":  "read-only table and checklist only"
+}

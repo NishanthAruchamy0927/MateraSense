@@ -1,0 +1,12 @@
+﻿{
+    "stage":  "Stage49A",
+    "run_id":  "3a2de356-3e2d-4f52-ab4d-d5c26c12303f",
+    "created_at_utc":  "2026-12-15T19:01:31.8722723Z",
+    "designation":  "read-only-clinical-ai-assessment",
+    "project_root":  "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release",
+    "evidence_directory":  "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\research\\stage49a_clinical_ai_evidence",
+    "server_started":  false,
+    "datasets_downloaded":  false,
+    "predictions_generated":  false,
+    "protected_data_accessed":  false
+}

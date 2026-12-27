@@ -1,0 +1,125 @@
+{
+  "bounded_batch_count_per_repetition": 6,
+  "items_per_batch": 6,
+  "repetitions": [
+    {
+      "attempted": 6,
+      "committed": [
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-01-a1696af3-982f-4d84-814f-9800c433dfc7-01",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-01-a1696af3-982f-4d84-814f-9800c433dfc7-02",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-01-a1696af3-982f-4d84-814f-9800c433dfc7-03",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-01-a1696af3-982f-4d84-814f-9800c433dfc7-04",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-01-a1696af3-982f-4d84-814f-9800c433dfc7-05",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-01-a1696af3-982f-4d84-814f-9800c433dfc7-06",
+          "item_count": 6,
+          "transaction_count": 3
+        }
+      ],
+      "failed": [],
+      "repetition_id": "repeat-01-a1696af3-982f-4d84-814f-9800c433dfc7",
+      "rolled_back": [],
+      "writer_run_id": "synthetic-repeat-01-a1696af3-982f-4d84-814f-9800c433dfc7"
+    },
+    {
+      "attempted": 6,
+      "committed": [
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-02-78ccd68a-5088-40c2-ae4a-454d173298ba-01",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-02-78ccd68a-5088-40c2-ae4a-454d173298ba-02",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-02-78ccd68a-5088-40c2-ae4a-454d173298ba-03",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-02-78ccd68a-5088-40c2-ae4a-454d173298ba-04",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-02-78ccd68a-5088-40c2-ae4a-454d173298ba-05",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-02-78ccd68a-5088-40c2-ae4a-454d173298ba-06",
+          "item_count": 6,
+          "transaction_count": 3
+        }
+      ],
+      "failed": [],
+      "repetition_id": "repeat-02-78ccd68a-5088-40c2-ae4a-454d173298ba",
+      "rolled_back": [],
+      "writer_run_id": "synthetic-repeat-02-78ccd68a-5088-40c2-ae4a-454d173298ba"
+    },
+    {
+      "attempted": 6,
+      "committed": [
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-03-68f44dbd-4a48-45f1-a6fa-f929cff8ac4a-01",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-03-68f44dbd-4a48-45f1-a6fa-f929cff8ac4a-02",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-03-68f44dbd-4a48-45f1-a6fa-f929cff8ac4a-03",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-03-68f44dbd-4a48-45f1-a6fa-f929cff8ac4a-04",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-03-68f44dbd-4a48-45f1-a6fa-f929cff8ac4a-05",
+          "item_count": 6,
+          "transaction_count": 3
+        },
+        {
+          "batch_id": "synthetic-batch-synthetic-repeat-03-68f44dbd-4a48-45f1-a6fa-f929cff8ac4a-06",
+          "item_count": 6,
+          "transaction_count": 3
+        }
+      ],
+      "failed": [],
+      "repetition_id": "repeat-03-68f44dbd-4a48-45f1-a6fa-f929cff8ac4a",
+      "rolled_back": [],
+      "writer_run_id": "synthetic-repeat-03-68f44dbd-4a48-45f1-a6fa-f929cff8ac4a"
+    }
+  ],
+  "status": "PASS",
+  "transactions_per_batch": 3
+}

@@ -1,0 +1,525 @@
+{
+  "config": "patched_olddeps",
+  "repeats": 3,
+  "duration_s": 5.0,
+  "levels": [
+    1,
+    4
+  ],
+  "env": {
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "cpu_model": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "logical_cpus": 1,
+    "mem_total_mb": 3992,
+    "client_python": "3.12.3",
+    "node": "v22.23.5",
+    "npm": "10.9.9",
+    "sandbox_note": "Shared sandbox/container, not dedicated hardware; absolute timings are indicative only."
+  },
+  "runs": [
+    {
+      "repeat": 0,
+      "op": "read_list",
+      "concurrency": 1,
+      "requests_ok": 410,
+      "errors": 0,
+      "throughput_rps": 81.71298324440957,
+      "latency_ms": {
+        "n": 410,
+        "median": 11.68589849999968,
+        "p95": 15.780079750000908,
+        "p99": 17.932440940000223,
+        "mean": 12.230638602439072,
+        "stdev": 1.8849731836894525,
+        "min": 9.616997000000183,
+        "max": 21.2801820000017
+      },
+      "server_cpu_seconds": 4.6,
+      "server_cpu_fraction_of_wall": 0.9167798120104487,
+      "server_rss_mb_max": 89.90625
+    },
+    {
+      "repeat": 0,
+      "op": "read_list",
+      "concurrency": 4,
+      "requests_ok": 375,
+      "errors": 0,
+      "throughput_rps": 74.30893024800999,
+      "latency_ms": {
+        "n": 375,
+        "median": 52.23014800000314,
+        "p95": 78.85003049999995,
+        "p99": 92.40629653999912,
+        "mean": 53.756128183999955,
+        "stdev": 14.607008261233634,
+        "min": 19.94352499999863,
+        "max": 130.58183100000065
+      },
+      "server_cpu_seconds": 4.630000000000001,
+      "server_cpu_fraction_of_wall": 0.9174675921287635,
+      "server_rss_mb_max": 92.2578125
+    },
+    {
+      "repeat": 0,
+      "op": "read_detail",
+      "concurrency": 1,
+      "requests_ok": 431,
+      "errors": 0,
+      "throughput_rps": 85.9264768625422,
+      "latency_ms": {
+        "n": 431,
+        "median": 10.734728999999277,
+        "p95": 15.390100500001225,
+        "p99": 17.607966500001023,
+        "mean": 11.63157809744786,
+        "stdev": 5.542250191182548,
+        "min": 8.024323000000777,
+        "max": 78.54479200000242
+      },
+      "server_cpu_seconds": 4.519999999999998,
+      "server_cpu_fraction_of_wall": 0.9011314974911613,
+      "server_rss_mb_max": 93.8046875
+    },
+    {
+      "repeat": 0,
+      "op": "read_detail",
+      "concurrency": 4,
+      "requests_ok": 429,
+      "errors": 0,
+      "throughput_rps": 85.15341585870308,
+      "latency_ms": {
+        "n": 429,
+        "median": 42.1481220000004,
+        "p95": 94.43173279999972,
+        "p99": 117.45717335999761,
+        "mean": 46.90310807692302,
+        "stdev": 18.888221952674503,
+        "min": 19.014209000001614,
+        "max": 144.8732779999986
+      },
+      "server_cpu_seconds": 4.5,
+      "server_cpu_fraction_of_wall": 0.8932176488675149,
+      "server_rss_mb_max": 95.8359375
+    },
+    {
+      "repeat": 0,
+      "op": "write_observation",
+      "concurrency": 1,
+      "requests_ok": 515,
+      "errors": 0,
+      "throughput_rps": 102.76739069734958,
+      "latency_ms": {
+        "n": 515,
+        "median": 8.952790999998683,
+        "p95": 12.607578500000471,
+        "p99": 16.183762080001575,
+        "mean": 9.725337126213452,
+        "stdev": 4.129491504503157,
+        "min": 7.603178000003652,
+        "max": 75.80738199999715
+      },
+      "server_cpu_seconds": 4.3700000000000045,
+      "server_cpu_fraction_of_wall": 0.8720262084415886,
+      "server_rss_mb_max": 96.53125
+    },
+    {
+      "repeat": 0,
+      "op": "write_observation",
+      "concurrency": 4,
+      "requests_ok": 479,
+      "errors": 0,
+      "throughput_rps": 94.5101732050693,
+      "latency_ms": {
+        "n": 479,
+        "median": 26.533204000003252,
+        "p95": 132.6720601000034,
+        "p99": 278.92972233999745,
+        "mean": 42.06107494572014,
+        "stdev": 60.70669988240873,
+        "min": 9.254237999996917,
+        "max": 652.9632510000027
+      },
+      "server_cpu_seconds": 4.439999999999998,
+      "server_cpu_fraction_of_wall": 0.8760441942181784,
+      "server_rss_mb_max": 96.6640625
+    },
+    {
+      "repeat": 0,
+      "op": "sync_op",
+      "concurrency": 1,
+      "requests_ok": 410,
+      "errors": 0,
+      "throughput_rps": 81.58240569005996,
+      "latency_ms": {
+        "n": 410,
+        "median": 11.578541000002218,
+        "p95": 17.185311899998368,
+        "p99": 22.019850159998462,
+        "mean": 12.249232682926808,
+        "stdev": 3.9968801906436044,
+        "min": 8.291331999998874,
+        "max": 72.13681900000068
+      },
+      "server_cpu_seconds": 4.350000000000001,
+      "server_cpu_fraction_of_wall": 0.8655694262238072,
+      "server_rss_mb_max": 98.8828125
+    },
+    {
+      "repeat": 0,
+      "op": "sync_op",
+      "concurrency": 4,
+      "requests_ok": 447,
+      "errors": 0,
+      "throughput_rps": 88.18163286122112,
+      "latency_ms": {
+        "n": 447,
+        "median": 23.72343800000465,
+        "p95": 132.7148059999992,
+        "p99": 452.5775521800036,
+        "mean": 45.14210659507834,
+        "stdev": 76.95180532442107,
+        "min": 9.448955999999953,
+        "max": 954.5094619999973
+      },
+      "server_cpu_seconds": 4.469999999999999,
+      "server_cpu_fraction_of_wall": 0.8818163286122109,
+      "server_rss_mb_max": 100.0859375
+    },
+    {
+      "repeat": 1,
+      "op": "read_list",
+      "concurrency": 1,
+      "requests_ok": 450,
+      "errors": 0,
+      "throughput_rps": 89.76428681028207,
+      "latency_ms": {
+        "n": 450,
+        "median": 10.907090500001715,
+        "p95": 12.965280600002062,
+        "p99": 15.386416179995658,
+        "mean": 11.13535438666653,
+        "stdev": 1.1156181484639895,
+        "min": 9.556420000002674,
+        "max": 19.73679500000003
+      },
+      "server_cpu_seconds": 4.6099999999999985,
+      "server_cpu_fraction_of_wall": 0.9195852493231117,
+      "server_rss_mb_max": 90.0703125
+    },
+    {
+      "repeat": 1,
+      "op": "read_list",
+      "concurrency": 4,
+      "requests_ok": 430,
+      "errors": 0,
+      "throughput_rps": 85.19140035424958,
+      "latency_ms": {
+        "n": 430,
+        "median": 44.72183250000228,
+        "p95": 71.68712184999822,
+        "p99": 104.0165829099983,
+        "mean": 46.84323244651129,
+        "stdev": 14.712616738846132,
+        "min": 20.337158000003797,
+        "max": 124.27653099999958
+      },
+      "server_cpu_seconds": 4.630000000000001,
+      "server_cpu_fraction_of_wall": 0.9172934503259899,
+      "server_rss_mb_max": 92.3828125
+    },
+    {
+      "repeat": 1,
+      "op": "read_detail",
+      "concurrency": 1,
+      "requests_ok": 520,
+      "errors": 0,
+      "throughput_rps": 103.80904772050691,
+      "latency_ms": {
+        "n": 520,
+        "median": 8.91715899999923,
+        "p95": 11.911334649997233,
+        "p99": 16.244262730000685,
+        "mean": 9.628020813461657,
+        "stdev": 4.147256563397502,
+        "min": 7.982716000000778,
+        "max": 67.00224499999763
+      },
+      "server_cpu_seconds": 4.48,
+      "server_cpu_fraction_of_wall": 0.8943548726689826,
+      "server_rss_mb_max": 93.9765625
+    },
+    {
+      "repeat": 1,
+      "op": "read_detail",
+      "concurrency": 4,
+      "requests_ok": 456,
+      "errors": 0,
+      "throughput_rps": 90.60237144614054,
+      "latency_ms": {
+        "n": 456,
+        "median": 39.88794149999819,
+        "p95": 90.18077374999578,
+        "p99": 109.72468154999714,
+        "mean": 44.06415595614028,
+        "stdev": 17.363894543246438,
+        "min": 18.15926900000875,
+        "max": 128.36175299999297
+      },
+      "server_cpu_seconds": 4.520000000000003,
+      "server_cpu_fraction_of_wall": 0.8980761380187621,
+      "server_rss_mb_max": 96.046875
+    },
+    {
+      "repeat": 1,
+      "op": "write_observation",
+      "concurrency": 1,
+      "requests_ok": 542,
+      "errors": 0,
+      "throughput_rps": 108.12650160467133,
+      "latency_ms": {
+        "n": 542,
+        "median": 8.657693000003519,
+        "p95": 11.927606349998856,
+        "p99": 15.576154960008234,
+        "mean": 9.243655049815628,
+        "stdev": 2.9465841615087514,
+        "min": 7.423025000008465,
+        "max": 56.92674899999872
+      },
+      "server_cpu_seconds": 4.299999999999997,
+      "server_cpu_fraction_of_wall": 0.8578301787824473,
+      "server_rss_mb_max": 96.046875
+    },
+    {
+      "repeat": 1,
+      "op": "write_observation",
+      "concurrency": 4,
+      "requests_ok": 550,
+      "errors": 0,
+      "throughput_rps": 108.434335668354,
+      "latency_ms": {
+        "n": 550,
+        "median": 18.950592499997754,
+        "p95": 57.91964820000569,
+        "p99": 720.9117398299995,
+        "mean": 36.658987900000234,
+        "stdev": 103.4671805796664,
+        "min": 10.209978000006004,
+        "max": 1054.4359240000035
+      },
+      "server_cpu_seconds": 4.43,
+      "server_cpu_fraction_of_wall": 0.8733892854741967,
+      "server_rss_mb_max": 96.984375
+    },
+    {
+      "repeat": 1,
+      "op": "sync_op",
+      "concurrency": 1,
+      "requests_ok": 510,
+      "errors": 0,
+      "throughput_rps": 101.70785831438438,
+      "latency_ms": {
+        "n": 510,
+        "median": 9.372677499996485,
+        "p95": 12.489537199995482,
+        "p99": 14.641641570009092,
+        "mean": 9.826943194117687,
+        "stdev": 3.174890392042587,
+        "min": 7.913447999996492,
+        "max": 74.95923800000526
+      },
+      "server_cpu_seconds": 4.399999999999995,
+      "server_cpu_fraction_of_wall": 0.8774795619280211,
+      "server_rss_mb_max": 99.4921875
+    },
+    {
+      "repeat": 1,
+      "op": "sync_op",
+      "concurrency": 4,
+      "requests_ok": 607,
+      "errors": 0,
+      "throughput_rps": 120.81364717661977,
+      "latency_ms": {
+        "n": 607,
+        "median": 21.837655999988215,
+        "p95": 97.29959490000375,
+        "p99": 247.42361940000643,
+        "mean": 33.07029064415138,
+        "stdev": 52.46366041475494,
+        "min": 9.614526000007118,
+        "max": 957.3779979999983
+      },
+      "server_cpu_seconds": 4.450000000000003,
+      "server_cpu_fraction_of_wall": 0.8857013672750549,
+      "server_rss_mb_max": 100.55859375
+    },
+    {
+      "repeat": 2,
+      "op": "read_list",
+      "concurrency": 1,
+      "requests_ok": 434,
+      "errors": 0,
+      "throughput_rps": 86.48960555006865,
+      "latency_ms": {
+        "n": 434,
+        "median": 11.196248499999228,
+        "p95": 14.55114660000021,
+        "p99": 16.64732925999858,
+        "mean": 11.55694044930837,
+        "stdev": 1.6163329668696895,
+        "min": 9.364590000004114,
+        "max": 21.89725500001316
+      },
+      "server_cpu_seconds": 4.6,
+      "server_cpu_fraction_of_wall": 0.9167101049085615,
+      "server_rss_mb_max": 90.0390625
+    },
+    {
+      "repeat": 2,
+      "op": "read_list",
+      "concurrency": 4,
+      "requests_ok": 369,
+      "errors": 0,
+      "throughput_rps": 73.35828736283908,
+      "latency_ms": {
+        "n": 369,
+        "median": 53.028238999999644,
+        "p95": 84.40113200000218,
+        "p99": 112.32556919999804,
+        "mean": 54.441589726287546,
+        "stdev": 16.634366932104957,
+        "min": 23.48829299999977,
+        "max": 135.82581100000368
+      },
+      "server_cpu_seconds": 4.59,
+      "server_cpu_fraction_of_wall": 0.9125055257328764,
+      "server_rss_mb_max": 92.33203125
+    },
+    {
+      "repeat": 2,
+      "op": "read_detail",
+      "concurrency": 1,
+      "requests_ok": 506,
+      "errors": 0,
+      "throughput_rps": 100.94572786664425,
+      "latency_ms": {
+        "n": 506,
+        "median": 8.93616399999786,
+        "p95": 13.422234999996618,
+        "p99": 16.55659454999281,
+        "mean": 9.901183666007874,
+        "stdev": 4.983813935522613,
+        "min": 8.078556999990383,
+        "max": 68.8527040000082
+      },
+      "server_cpu_seconds": 4.489999999999998,
+      "server_cpu_fraction_of_wall": 0.8957437117020406,
+      "server_rss_mb_max": 93.8125
+    },
+    {
+      "repeat": 2,
+      "op": "read_detail",
+      "concurrency": 4,
+      "requests_ok": 458,
+      "errors": 0,
+      "throughput_rps": 90.62300670442598,
+      "latency_ms": {
+        "n": 458,
+        "median": 40.636368999997785,
+        "p95": 90.75272699999886,
+        "p99": 105.34170893000282,
+        "mean": 44.10055477729278,
+        "stdev": 16.948528257629572,
+        "min": 21.642045000007215,
+        "max": 125.47380999998836
+      },
+      "server_cpu_seconds": 4.540000000000003,
+      "server_cpu_fraction_of_wall": 0.898315393969638,
+      "server_rss_mb_max": 96.09375
+    },
+    {
+      "repeat": 2,
+      "op": "write_observation",
+      "concurrency": 1,
+      "requests_ok": 545,
+      "errors": 0,
+      "throughput_rps": 108.66488789582557,
+      "latency_ms": {
+        "n": 545,
+        "median": 8.693222000005107,
+        "p95": 11.315760000007907,
+        "p99": 14.513703920005092,
+        "mean": 9.196984533944768,
+        "stdev": 3.0089475195720574,
+        "min": 7.6073329999957195,
+        "max": 65.55087499999956
+      },
+      "server_cpu_seconds": 4.309999999999999,
+      "server_cpu_fraction_of_wall": 0.8593498473963451,
+      "server_rss_mb_max": 96.7265625
+    },
+    {
+      "repeat": 2,
+      "op": "write_observation",
+      "concurrency": 4,
+      "requests_ok": 488,
+      "errors": 0,
+      "throughput_rps": 95.45251853507297,
+      "latency_ms": {
+        "n": 488,
+        "median": 23.731507000007923,
+        "p95": 108.18554114999725,
+        "p99": 358.50481341000574,
+        "mean": 41.42598042213145,
+        "stdev": 98.08620622181567,
+        "min": 11.46647100000564,
+        "max": 1461.8085120000046
+      },
+      "server_cpu_seconds": 4.440000000000001,
+      "server_cpu_fraction_of_wall": 0.8684614391305822,
+      "server_rss_mb_max": 97.64453125
+    },
+    {
+      "repeat": 2,
+      "op": "sync_op",
+      "concurrency": 1,
+      "requests_ok": 491,
+      "errors": 0,
+      "throughput_rps": 97.90016102020334,
+      "latency_ms": {
+        "n": 491,
+        "median": 9.526208000011138,
+        "p95": 13.160982000002264,
+        "p99": 17.362038799976187,
+        "mean": 10.209032617107887,
+        "stdev": 4.160487240856671,
+        "min": 7.956153000009181,
+        "max": 75.29736099999695
+      },
+      "server_cpu_seconds": 4.359999999999996,
+      "server_cpu_fraction_of_wall": 0.8693374787130064,
+      "server_rss_mb_max": 100.0625
+    },
+    {
+      "repeat": 2,
+      "op": "sync_op",
+      "concurrency": 4,
+      "requests_ok": 526,
+      "errors": 0,
+      "throughput_rps": 102.48178394375893,
+      "latency_ms": {
+        "n": 526,
+        "median": 20.42055100000084,
+        "p95": 106.66170050000545,
+        "p99": 336.97495925,
+        "mean": 38.424006083650326,
+        "stdev": 84.04697255941102,
+        "min": 10.540813000005755,
+        "max": 1167.5458910000032
+      },
+      "server_cpu_seconds": 4.430000000000007,
+      "server_cpu_fraction_of_wall": 0.8631070396784273,
+      "server_rss_mb_max": 100.96875
+    }
+  ]
+}

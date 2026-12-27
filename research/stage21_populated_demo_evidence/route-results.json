@@ -1,0 +1,74 @@
+[
+  {
+    "route": "/",
+    "title": "MaternaSense AI \u2014 Labour Monitoring Prototype",
+    "url": "http://127.0.0.1:5173/",
+    "scrollWidth": 1366,
+    "innerWidth": 1366,
+    "bodyTextLength": 4813,
+    "h1": "Ward overview"
+  },
+  {
+    "route": "/patients",
+    "title": "MaternaSense AI \u2014 Labour Monitoring Prototype",
+    "url": "http://127.0.0.1:5173/patients",
+    "scrollWidth": 1366,
+    "innerWidth": 1366,
+    "bodyTextLength": 1677,
+    "h1": "Patient registry"
+  },
+  {
+    "route": "/labour-care-guide",
+    "title": "MaternaSense AI \u2014 Labour Monitoring Prototype",
+    "url": "http://127.0.0.1:5173/labour-care-guide",
+    "scrollWidth": 1366,
+    "innerWidth": 1366,
+    "bodyTextLength": 1865,
+    "h1": "Labour Care Guide"
+  },
+  {
+    "route": "/alerts",
+    "title": "MaternaSense AI \u2014 Labour Monitoring Prototype",
+    "url": "http://127.0.0.1:5173/alerts",
+    "scrollWidth": 1366,
+    "innerWidth": 1366,
+    "bodyTextLength": 2941,
+    "h1": "Alerts"
+  },
+  {
+    "route": "/handover",
+    "title": "MaternaSense AI \u2014 Labour Monitoring Prototype",
+    "url": "http://127.0.0.1:5173/handover",
+    "scrollWidth": 1366,
+    "innerWidth": 1366,
+    "bodyTextLength": 3179,
+    "h1": "Shift handover"
+  },
+  {
+    "route": "/signals",
+    "title": "MaternaSense AI \u2014 Labour Monitoring Prototype",
+    "url": "http://127.0.0.1:5173/signals",
+    "scrollWidth": 1366,
+    "innerWidth": 1366,
+    "bodyTextLength": 1738,
+    "h1": "Signal analysis"
+  },
+  {
+    "route": "/settings",
+    "title": "MaternaSense AI \u2014 Labour Monitoring Prototype",
+    "url": "http://127.0.0.1:5173/settings",
+    "scrollWidth": 1366,
+    "innerWidth": 1366,
+    "bodyTextLength": 5119,
+    "h1": "Settings & synchronisation"
+  },
+  {
+    "route": "/patients/{valid-synthetic-id}",
+    "url": "http://127.0.0.1:5173/patients/5f094d5c-84aa-4a9c-9063-554ec60aafd0",
+    "title": "MaternaSense AI \u2014 Labour Monitoring Prototype",
+    "scrollWidth": 1366,
+    "innerWidth": 1366,
+    "bodyTextLength": 1683,
+    "synthetic_patient_id": "5f094d5c-84aa-4a9c-9063-554ec60aafd0"
+  }
+]

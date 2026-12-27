@@ -1,0 +1,156 @@
+{
+  "config": "patched_olddeps",
+  "mode": "sync-concurrent",
+  "n": 40,
+  "p": 0.0,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "wall_seconds": 12.3,
+  "env": {
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "cpu_model": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cpus": 1,
+    "mem_total_mb": 3992,
+    "client_python": "3.12.3",
+    "node": "v22.23.5",
+    "npm": "10.9.9",
+    "sandbox_note": "Shared sandbox/container, not dedicated hardware; absolute timings are indicative only."
+  },
+  "trials": [
+    {
+      "mode": "sync-concurrent",
+      "n": 40,
+      "p": 0.0,
+      "seed": 1,
+      "concurrent_status_histogram": {
+        "applied": 40,
+        "duplicate": 200,
+        "rejected": 0,
+        "error": 0,
+        "null": 0
+      },
+      "unique_ops": 40,
+      "acknowledged_ops": 40,
+      "send_attempts": 240,
+      "db": {
+        "patients": 10,
+        "observations": 40,
+        "receipts": 40,
+        "audit_rows": 50,
+        "clinical_rows_for_workload_ops": 40,
+        "duplicate_clinical_rows": 0,
+        "observations_without_receipt": 0
+      },
+      "injected_failures": 0
+    },
+    {
+      "mode": "sync-concurrent",
+      "n": 40,
+      "p": 0.0,
+      "seed": 2,
+      "concurrent_status_histogram": {
+        "applied": 40,
+        "duplicate": 200,
+        "rejected": 0,
+        "error": 0,
+        "null": 0
+      },
+      "unique_ops": 40,
+      "acknowledged_ops": 40,
+      "send_attempts": 240,
+      "db": {
+        "patients": 10,
+        "observations": 40,
+        "receipts": 40,
+        "audit_rows": 50,
+        "clinical_rows_for_workload_ops": 40,
+        "duplicate_clinical_rows": 0,
+        "observations_without_receipt": 0
+      },
+      "injected_failures": 0
+    },
+    {
+      "mode": "sync-concurrent",
+      "n": 40,
+      "p": 0.0,
+      "seed": 3,
+      "concurrent_status_histogram": {
+        "applied": 40,
+        "duplicate": 200,
+        "rejected": 0,
+        "error": 0,
+        "null": 0
+      },
+      "unique_ops": 40,
+      "acknowledged_ops": 40,
+      "send_attempts": 240,
+      "db": {
+        "patients": 10,
+        "observations": 40,
+        "receipts": 40,
+        "audit_rows": 50,
+        "clinical_rows_for_workload_ops": 40,
+        "duplicate_clinical_rows": 0,
+        "observations_without_receipt": 0
+      },
+      "injected_failures": 0
+    },
+    {
+      "mode": "sync-concurrent",
+      "n": 40,
+      "p": 0.0,
+      "seed": 4,
+      "concurrent_status_histogram": {
+        "applied": 40,
+        "duplicate": 200,
+        "rejected": 0,
+        "error": 0,
+        "null": 0
+      },
+      "unique_ops": 40,
+      "acknowledged_ops": 40,
+      "send_attempts": 240,
+      "db": {
+        "patients": 10,
+        "observations": 40,
+        "receipts": 40,
+        "audit_rows": 50,
+        "clinical_rows_for_workload_ops": 40,
+        "duplicate_clinical_rows": 0,
+        "observations_without_receipt": 0
+      },
+      "injected_failures": 0
+    },
+    {
+      "mode": "sync-concurrent",
+      "n": 40,
+      "p": 0.0,
+      "seed": 5,
+      "concurrent_status_histogram": {
+        "applied": 40,
+        "duplicate": 200,
+        "rejected": 0,
+        "error": 0,
+        "null": 0
+      },
+      "unique_ops": 40,
+      "acknowledged_ops": 40,
+      "send_attempts": 240,
+      "db": {
+        "patients": 10,
+        "observations": 40,
+        "receipts": 40,
+        "audit_rows": 50,
+        "clinical_rows_for_workload_ops": 40,
+        "duplicate_clinical_rows": 0,
+        "observations_without_receipt": 0
+      },
+      "injected_failures": 0
+    }
+  ]
+}

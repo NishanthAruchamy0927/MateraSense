@@ -1,0 +1,157 @@
+{
+  "application_database_opened": false,
+  "application_server_started": false,
+  "browser_context_profile_identifier": null,
+  "browser_state_accessed": false,
+  "cleanup": {
+    "status": "pending"
+  },
+  "cleanup_status": "FAIL",
+  "cleanup_verification": "cleanup-verification.json",
+  "command": "Set-Location 'C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release'; & '.\\.venv\\Scripts\\python.exe' -m pytest -q -c backend\\pytest.ini --confcutdir=backend\\tests\\stage46a backend\\tests\\stage46a\\test_stage46a_sqlite_snapshot_restore.py",
+  "created_at_utc": "2026-12-15T17:52:00.546599+00:00",
+  "database_paths": {
+    "restore": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-3ae75ead-b5f5-4eba-9b23-3853325b0557\\primary-proof\\synthetic-restored.sqlite3",
+    "snapshot": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-3ae75ead-b5f5-4eba-9b23-3853325b0557\\primary-proof\\synthetic-snapshot.sqlite3",
+    "source": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-3ae75ead-b5f5-4eba-9b23-3853325b0557\\primary-proof\\synthetic-source.sqlite3"
+  },
+  "dataset_manifest": "logical-dataset-manifest.json",
+  "designation": "synthetic-only",
+  "environment": {
+    "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "reparse_components": [],
+    "sqlite_module_version": "2.6.0",
+    "sqlite_runtime_version": "3.45.1",
+    "system_temp": "C:\\Users\\samik\\AppData\\Local\\Temp"
+  },
+  "evidence_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\research\\stage46a_sqlite_snapshot_restore_evidence\\run-3ae75ead-b5f5-4eba-9b23-3853325b0557",
+  "failure_injection_results": "failure-injection-results.json",
+  "failure_injections": {
+    "cases": {
+      "restore.backup_api_failure": {
+        "outcome": "PASS",
+        "partial_restore_rejected": true,
+        "verified_snapshot_preserved": true
+      },
+      "restore.destination_collision": {
+        "existing_synthetic_sentinel_unchanged": true,
+        "outcome": "PASS"
+      },
+      "restore.destination_outside_owned_root": {
+        "outcome": "PASS",
+        "rejected_before_filesystem_probe_or_open": true
+      },
+      "restore.incomplete_snapshot": {
+        "incomplete_snapshot_rejected_before_restore": true,
+        "outcome": "PASS"
+      },
+      "restore.invalid_snapshot": {
+        "invalid_snapshot_rejected_before_restore_destination_creation": true,
+        "outcome": "PASS"
+      },
+      "restore.restored_integrity_failure": {
+        "non_ok_integrity_result_rejected": true,
+        "outcome": "PASS",
+        "physical_corruption_used": false
+      },
+      "restore.restored_relationship_mismatch": {
+        "outcome": "PASS",
+        "referentially_valid_but_unexpected_relationship_rejected": true
+      },
+      "snapshot.backup_api_failure": {
+        "outcome": "PASS",
+        "partial_destination_rejected": true,
+        "source_preserved": true
+      },
+      "snapshot.destination_collision": {
+        "existing_synthetic_sentinel_unchanged": true,
+        "outcome": "PASS",
+        "sqlite_opened": false
+      },
+      "snapshot.destination_outside_owned_root": {
+        "outcome": "PASS",
+        "rejected_before_filesystem_probe_or_open": true
+      },
+      "snapshot.foreign_key_verification_failure": {
+        "outcome": "PASS",
+        "synthetic_orphan_rejected": true
+      },
+      "snapshot.incomplete_snapshot": {
+        "empty_database_not_accepted": true,
+        "outcome": "PASS"
+      },
+      "snapshot.integrity_check_failure": {
+        "non_ok_integrity_result_rejected": true,
+        "outcome": "PASS",
+        "physical_corruption_used": false
+      },
+      "snapshot.source_open_failure": {
+        "missing_source_rejected_before_destination_creation": true,
+        "outcome": "PASS"
+      }
+    },
+    "cleanup_cases": {
+      "cleanup_failure_and_verified_retry": {
+        "first_failure_reported": true,
+        "ownership_revalidated_before_retry": true,
+        "retry_removed_root": true,
+        "root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-cleanup-failure-7ae87dd4-6a36-44ae-85dd-8b23e529d648",
+        "root_retained_after_failure": true,
+        "run_id": "7ae87dd4-6a36-44ae-85dd-8b23e529d648",
+        "status": "PASS"
+      },
+      "uncertain_ownership_blocks_cleanup": {
+        "root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-cleanup-uncertain-8559a720-6430-4bb7-9913-f5eb15faecf7",
+        "root_retained": true,
+        "run_id": "8559a720-6430-4bb7-9913-f5eb15faecf7",
+        "sentinel_unchanged": true,
+        "status": "PASS"
+      },
+      "verified_ownership_cleanup": {
+        "root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-cleanup-valid-c8ab9e03-9b47-4cd2-b71b-4bc5163c25f7",
+        "root_removed": true,
+        "run_id": "c8ab9e03-9b47-4cd2-b71b-4bc5163c25f7",
+        "status": "PASS"
+      }
+    },
+    "interrupted_operations": {
+      "after_restore_before_verification": {
+        "destination_exists_but_was_unverified_at_interruption": true,
+        "status": "PASS",
+        "subsequent_independent_verification": true
+      },
+      "after_snapshot_before_verification": {
+        "destination_exists_but_was_unverified_at_interruption": true,
+        "status": "PASS",
+        "subsequent_independent_verification": true
+      },
+      "before_restore_creation": {
+        "destination_exists": false,
+        "status": "PASS"
+      },
+      "before_snapshot_creation": {
+        "destination_exists": false,
+        "status": "PASS"
+      },
+      "during_restore": {
+        "partial_destination_accepted": false,
+        "partial_destination_exists": true,
+        "status": "PASS"
+      },
+      "during_snapshot_creation": {
+        "partial_destination_accepted": false,
+        "partial_destination_exists": true,
+        "status": "PASS"
+      }
+    }
+  },
+  "prior_stage_evidence_written": false,
+  "resolved_temporary_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-3ae75ead-b5f5-4eba-9b23-3853325b0557",
+  "restore_verification": "restore-verification.json",
+  "run_id": "3ae75ead-b5f5-4eba-9b23-3853325b0557",
+  "setup_outcome": "PASS",
+  "snapshot_verification": "snapshot-verification.json",
+  "teardown_outcome": "FAIL",
+  "temporary_root_removed": false,
+  "upload_fixture_directory": null
+}

@@ -1,0 +1,26 @@
+{
+  "application_database_opened": false,
+  "application_server_started": false,
+  "browser_state_accessed": false,
+  "cleanup_status": "PASS",
+  "created_at_utc": "2026-12-15T18:17:48.269954+00:00",
+  "designation": "synthetic-only",
+  "evidence_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\research\\stage46b_concurrent_snapshot_evidence\\run-eed85712-8e7f-4f4a-88c9-25365edf5836",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "resolved_temporary_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46b-eed85712-8e7f-4f4a-88c9-25365edf5836",
+  "run_id": "eed85712-8e7f-4f4a-88c9-25365edf5836",
+  "snapshot_database_paths": [
+    "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46b-eed85712-8e7f-4f4a-88c9-25365edf5836\\repetitions\\repeat-01-a1696af3-982f-4d84-814f-9800c433dfc7\\synthetic-snapshot.sqlite3",
+    "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46b-eed85712-8e7f-4f4a-88c9-25365edf5836\\repetitions\\repeat-02-78ccd68a-5088-40c2-ae4a-454d173298ba\\synthetic-snapshot.sqlite3",
+    "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46b-eed85712-8e7f-4f4a-88c9-25365edf5836\\repetitions\\repeat-03-68f44dbd-4a48-45f1-a6fa-f929cff8ac4a\\synthetic-snapshot.sqlite3"
+  ],
+  "source_database_paths": [
+    "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46b-eed85712-8e7f-4f4a-88c9-25365edf5836\\repetitions\\repeat-01-a1696af3-982f-4d84-814f-9800c433dfc7\\synthetic-source.sqlite3",
+    "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46b-eed85712-8e7f-4f4a-88c9-25365edf5836\\repetitions\\repeat-02-78ccd68a-5088-40c2-ae4a-454d173298ba\\synthetic-source.sqlite3",
+    "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46b-eed85712-8e7f-4f4a-88c9-25365edf5836\\repetitions\\repeat-03-68f44dbd-4a48-45f1-a6fa-f929cff8ac4a\\synthetic-source.sqlite3"
+  ],
+  "sqlite_module_version": "2.6.0",
+  "sqlite_runtime_version": "3.45.1",
+  "stage": "Stage46B",
+  "teardown_outcome": "PASS"
+}

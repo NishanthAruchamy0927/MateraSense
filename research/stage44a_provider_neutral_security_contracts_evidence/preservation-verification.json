@@ -1,0 +1,87 @@
+{
+  "stage": "Stage44A",
+  "designation": "synthetic-only",
+  "generated_at_utc": "2026-12-15T17:21:46.0667669Z",
+  "existing_source_hashes": {
+    "backend/tests/conftest.py": {
+      "sha256": "ACCBBE656EC71D27263E6495408DEE6EB2D7D53B733BC900691A2C107323C617",
+      "matches_stage43a_baseline": true
+    },
+    "backend/pytest.ini": {
+      "sha256": "B160D82F7811555051F8966D8E02750A985227C1D022208C784E606946F2EADA",
+      "matches_stage43a_baseline": true
+    },
+    "frontend/package.json": {
+      "sha256": "2E17D62F716EC020BAEE75A939BC56072733A5161E0200ACE511751BFDC61951",
+      "matches_stage43a_baseline": true
+    },
+    "frontend/vitest.config.ts": {
+      "sha256": "162CC91F9259279703060C0A7BA3C3F13D6635FFBBB866E980205BA04AA94566",
+      "matches_stage43a_baseline": true
+    },
+    "research/STAGE42A_SECURITY_RECOVERY_DEPENDENCY_ROADMAP.md": {
+      "sha256": "1572CF931F0AC05E62D149ACEBD9AD5BD5C69885F79D1295668C1FAD040B2E65",
+      "matches_stage43a_baseline": true
+    },
+    "research/STAGE38_EDGE_PERSISTENCE_IMPLEMENTATION_REPORT.md": {
+      "sha256": "0021568F0347F7543E3AB0154035944C80AF19AEC2D1D2707428C8AB9A60A152",
+      "matches_stage43a_baseline": true
+    },
+    "research/STAGE39_SYNC_ENGINE_IMPLEMENTATION_REPORT.md": {
+      "sha256": "DC032E30045B7103EA46FF930CC0C443DB31E24AB2862031A8CA3F259CEBC7EF",
+      "matches_stage43a_baseline": true
+    },
+    "research/STAGE39A_POST_REDESIGN_INTEGRATION_REPORT.md": {
+      "sha256": "1481230C937EE28BE8614AD5495891D26297491E84D4B04323859C697263721F",
+      "matches_stage43a_baseline": true
+    }
+  },
+  "stage44a_source_hashes": {
+    "backend/tests/security_contracts.py": "A5403F228D6199B35EEBCE67E5171CA8AABABF6313A5C5A2671A4908810E8016",
+    "backend/tests/synthetic_security_providers.py": "4EA3F21A930B15CEF6A311D142CDB576F9EE54F40C7E4D4F791EF5540ED6EFF5",
+    "backend/tests/test_stage44a_security_contracts.py": "27AF0C9A74902A7D9335EDDE881CC0963CF2C3A81C893A9256D2902F3396152D"
+  },
+  "stage43a_evidence_recovery": {
+    "prior_run_records_before_stage44a_tests": 40,
+    "preexisting_files_before_cleanup": 42,
+    "stage44a_records_temporarily_written_to_stage43a": 124,
+    "stage44a_records_removed": 124,
+    "preexisting_files_preserved_with_hashes_identical_across_cleanup": 42,
+    "final_stage43a_run_record_count": 40,
+    "final_stage43a_directory_file_count": 42,
+    "residual_stage44a_records": 0,
+    "note": "The Stage43A harness originally hard-coded its evidence path. The Stage44A fixture now redirects that path to the new Stage44A evidence directory. Existing Stage43A file contents were preserved; the directory timestamp may reflect the cleanup operation."
+  },
+  "stage44a_run_metadata": {
+    "records": 124,
+    "unique_run_ids": 124,
+    "unique_roots": 124,
+    "unique_database_paths": 124,
+    "unique_upload_directories": 124,
+    "all_setup_and_teardown_succeeded": true,
+    "all_temporary_roots_database_paths_and_upload_directories_removed": true,
+    "browser_state_used": false,
+    "browser_context_or_profile_ids": null
+  },
+  "protected_artifacts_not_opened_or_hashed": [
+    "Stage20 protected database",
+    "Stage22 backup",
+    "Original incident database and incident evidence",
+    "Existing application databases and upload/user data",
+    "Existing browser profiles and IndexedDB",
+    "Unresolved Stage39 operation records",
+    "Verified release ZIP and manifest",
+    "Deployment secrets, production configuration, and live service settings"
+  ],
+  "other_preservation_checks": {
+    "production_application_files_changed": false,
+    "database_schema_or_migration_changed": false,
+    "dependency_manifests_changed": false,
+    "deployment_configuration_changed": false,
+    "application_server_or_deployment_started": false,
+    "seeds_or_migrations_run": false,
+    "git_commands_run": false,
+    "protected_database_or_backup_opened_or_hashed": false,
+    "existing_browser_state_accessed": false
+  }
+}

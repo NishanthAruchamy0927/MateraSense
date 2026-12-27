@@ -1,0 +1,463 @@
+{
+  "restore_artifact_retained": false,
+  "restore_independent_verification": {
+    "foreign_key_check": "pass",
+    "foreign_key_violations": [],
+    "integrity_check": "ok",
+    "logical_manifest": {
+      "designation": "synthetic-only",
+      "expected_relationships": {
+        "audit_events_to_observations_and_patients": [
+          {
+            "event_id": "synthetic-audit-001",
+            "observation_id": "synthetic-observation-001",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "event_id": "synthetic-audit-002",
+            "observation_id": "synthetic-observation-002",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "event_id": "synthetic-audit-003",
+            "observation_id": "synthetic-observation-003",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "event_id": "synthetic-audit-004",
+            "observation_id": "synthetic-observation-004",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "event_id": "synthetic-audit-005",
+            "observation_id": "synthetic-observation-005",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "event_id": "synthetic-audit-006",
+            "observation_id": "synthetic-observation-006",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "event_id": "synthetic-audit-007",
+            "observation_id": "synthetic-observation-007",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "event_id": "synthetic-audit-008",
+            "observation_id": "synthetic-observation-008",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "event_id": "synthetic-audit-009",
+            "observation_id": "synthetic-observation-009",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "event_id": "synthetic-audit-010",
+            "observation_id": "synthetic-observation-010",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "event_id": "synthetic-audit-011",
+            "observation_id": "synthetic-observation-011",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "event_id": "synthetic-audit-012",
+            "observation_id": "synthetic-observation-012",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "event_id": "synthetic-audit-013",
+            "observation_id": "synthetic-observation-013",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "event_id": "synthetic-audit-014",
+            "observation_id": "synthetic-observation-014",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "event_id": "synthetic-audit-015",
+            "observation_id": "synthetic-observation-015",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "event_id": "synthetic-audit-016",
+            "observation_id": "synthetic-observation-016",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "event_id": "synthetic-audit-017",
+            "observation_id": "synthetic-observation-017",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "event_id": "synthetic-audit-018",
+            "observation_id": "synthetic-observation-018",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "event_id": "synthetic-audit-019",
+            "observation_id": "synthetic-observation-019",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "event_id": "synthetic-audit-020",
+            "observation_id": "synthetic-observation-020",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "event_id": "synthetic-audit-021",
+            "observation_id": "synthetic-observation-021",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "event_id": "synthetic-audit-022",
+            "observation_id": "synthetic-observation-022",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "event_id": "synthetic-audit-023",
+            "observation_id": "synthetic-observation-023",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "event_id": "synthetic-audit-024",
+            "observation_id": "synthetic-observation-024",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "event_id": "synthetic-audit-025",
+            "observation_id": "synthetic-observation-025",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "event_id": "synthetic-audit-026",
+            "observation_id": "synthetic-observation-026",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "event_id": "synthetic-audit-027",
+            "observation_id": "synthetic-observation-027",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "event_id": "synthetic-audit-028",
+            "observation_id": "synthetic-observation-028",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "event_id": "synthetic-audit-029",
+            "observation_id": "synthetic-observation-029",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "event_id": "synthetic-audit-030",
+            "observation_id": "synthetic-observation-030",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "event_id": "synthetic-audit-031",
+            "observation_id": "synthetic-observation-031",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "event_id": "synthetic-audit-032",
+            "observation_id": "synthetic-observation-032",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "event_id": "synthetic-audit-033",
+            "observation_id": "synthetic-observation-033",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "event_id": "synthetic-audit-034",
+            "observation_id": "synthetic-observation-034",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "event_id": "synthetic-audit-035",
+            "observation_id": "synthetic-observation-035",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "event_id": "synthetic-audit-036",
+            "observation_id": "synthetic-observation-036",
+            "patient_id": "synthetic-patient-03"
+          }
+        ],
+        "observations_to_patients": [
+          {
+            "observation_id": "synthetic-observation-001",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "observation_id": "synthetic-observation-002",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "observation_id": "synthetic-observation-003",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "observation_id": "synthetic-observation-004",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "observation_id": "synthetic-observation-005",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "observation_id": "synthetic-observation-006",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "observation_id": "synthetic-observation-007",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "observation_id": "synthetic-observation-008",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "observation_id": "synthetic-observation-009",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "observation_id": "synthetic-observation-010",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "observation_id": "synthetic-observation-011",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "observation_id": "synthetic-observation-012",
+            "patient_id": "synthetic-patient-01"
+          },
+          {
+            "observation_id": "synthetic-observation-013",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "observation_id": "synthetic-observation-014",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "observation_id": "synthetic-observation-015",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "observation_id": "synthetic-observation-016",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "observation_id": "synthetic-observation-017",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "observation_id": "synthetic-observation-018",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "observation_id": "synthetic-observation-019",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "observation_id": "synthetic-observation-020",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "observation_id": "synthetic-observation-021",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "observation_id": "synthetic-observation-022",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "observation_id": "synthetic-observation-023",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "observation_id": "synthetic-observation-024",
+            "patient_id": "synthetic-patient-02"
+          },
+          {
+            "observation_id": "synthetic-observation-025",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "observation_id": "synthetic-observation-026",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "observation_id": "synthetic-observation-027",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "observation_id": "synthetic-observation-028",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "observation_id": "synthetic-observation-029",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "observation_id": "synthetic-observation-030",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "observation_id": "synthetic-observation-031",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "observation_id": "synthetic-observation-032",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "observation_id": "synthetic-observation-033",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "observation_id": "synthetic-observation-034",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "observation_id": "synthetic-observation-035",
+            "patient_id": "synthetic-patient-03"
+          },
+          {
+            "observation_id": "synthetic-observation-036",
+            "patient_id": "synthetic-patient-03"
+          }
+        ]
+      },
+      "schema_columns": {
+        "synthetic_audit_events": [
+          "event_id",
+          "observation_id",
+          "patient_id",
+          "action",
+          "designation"
+        ],
+        "synthetic_observations": [
+          "observation_id",
+          "patient_id",
+          "sequence_number",
+          "synthetic_payload",
+          "designation"
+        ],
+        "synthetic_patients": [
+          "patient_id",
+          "display_label",
+          "designation"
+        ]
+      },
+      "schema_version": 1,
+      "tables": {
+        "synthetic_audit_events": {
+          "expected_row_count": 36,
+          "stable_identifiers": [
+            "synthetic-audit-001",
+            "synthetic-audit-002",
+            "synthetic-audit-003",
+            "synthetic-audit-004",
+            "synthetic-audit-005",
+            "synthetic-audit-006",
+            "synthetic-audit-007",
+            "synthetic-audit-008",
+            "synthetic-audit-009",
+            "synthetic-audit-010",
+            "synthetic-audit-011",
+            "synthetic-audit-012",
+            "synthetic-audit-013",
+            "synthetic-audit-014",
+            "synthetic-audit-015",
+            "synthetic-audit-016",
+            "synthetic-audit-017",
+            "synthetic-audit-018",
+            "synthetic-audit-019",
+            "synthetic-audit-020",
+            "synthetic-audit-021",
+            "synthetic-audit-022",
+            "synthetic-audit-023",
+            "synthetic-audit-024",
+            "synthetic-audit-025",
+            "synthetic-audit-026",
+            "synthetic-audit-027",
+            "synthetic-audit-028",
+            "synthetic-audit-029",
+            "synthetic-audit-030",
+            "synthetic-audit-031",
+            "synthetic-audit-032",
+            "synthetic-audit-033",
+            "synthetic-audit-034",
+            "synthetic-audit-035",
+            "synthetic-audit-036"
+          ]
+        },
+        "synthetic_observations": {
+          "expected_row_count": 36,
+          "stable_identifiers": [
+            "synthetic-observation-001",
+            "synthetic-observation-002",
+            "synthetic-observation-003",
+            "synthetic-observation-004",
+            "synthetic-observation-005",
+            "synthetic-observation-006",
+            "synthetic-observation-007",
+            "synthetic-observation-008",
+            "synthetic-observation-009",
+            "synthetic-observation-010",
+            "synthetic-observation-011",
+            "synthetic-observation-012",
+            "synthetic-observation-013",
+            "synthetic-observation-014",
+            "synthetic-observation-015",
+            "synthetic-observation-016",
+            "synthetic-observation-017",
+            "synthetic-observation-018",
+            "synthetic-observation-019",
+            "synthetic-observation-020",
+            "synthetic-observation-021",
+            "synthetic-observation-022",
+            "synthetic-observation-023",
+            "synthetic-observation-024",
+            "synthetic-observation-025",
+            "synthetic-observation-026",
+            "synthetic-observation-027",
+            "synthetic-observation-028",
+            "synthetic-observation-029",
+            "synthetic-observation-030",
+            "synthetic-observation-031",
+            "synthetic-observation-032",
+            "synthetic-observation-033",
+            "synthetic-observation-034",
+            "synthetic-observation-035",
+            "synthetic-observation-036"
+          ]
+        },
+        "synthetic_patients": {
+          "expected_row_count": 3,
+          "stable_identifiers": [
+            "synthetic-patient-01",
+            "synthetic-patient-02",
+            "synthetic-patient-03"
+          ]
+        }
+      }
+    },
+    "logical_manifest_match": true,
+    "path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-1126f984-3028-4a35-9283-0b74fb0f1063\\primary-proof\\synthetic-restored.sqlite3"
+  },
+  "restore_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-1126f984-3028-4a35-9283-0b74fb0f1063\\primary-proof\\synthetic-restored.sqlite3",
+  "restore_target_was_new_and_distinct": true,
+  "snapshot_logically_unchanged_after_restore": true,
+  "snapshot_verified_before_restore": true,
+  "source_logically_unchanged_after_restore": true,
+  "status": "PASS"
+}

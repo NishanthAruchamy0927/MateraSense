@@ -1,0 +1,80 @@
+{
+  "results": [
+    {
+      "expected": "authentication required",
+      "id": "INV-01",
+      "result": "PASS"
+    },
+    {
+      "expected": "session validation required",
+      "id": "INV-02",
+      "result": "PASS"
+    },
+    {
+      "expected": "device validation required",
+      "id": "INV-03",
+      "result": "PASS"
+    },
+    {
+      "expected": "scope enforced",
+      "id": "INV-04",
+      "result": "PASS"
+    },
+    {
+      "expected": "revoked identity denied",
+      "id": "INV-05",
+      "result": "PASS"
+    },
+    {
+      "expected": "revoked device denied",
+      "id": "INV-06",
+      "result": "PASS"
+    },
+    {
+      "expected": "expired session denied",
+      "id": "INV-07",
+      "result": "PASS"
+    },
+    {
+      "expected": "offline policy explicit",
+      "id": "INV-08",
+      "result": "PASS"
+    },
+    {
+      "expected": "provider failure denied",
+      "id": "INV-09",
+      "result": "PASS"
+    },
+    {
+      "expected": "client identity cannot override",
+      "id": "INV-10",
+      "result": "PASS"
+    },
+    {
+      "expected": "audit actor matches",
+      "id": "INV-11",
+      "result": "PASS"
+    },
+    {
+      "expected": "audit device matches",
+      "id": "INV-12",
+      "result": "PASS"
+    },
+    {
+      "expected": "audit session matches",
+      "id": "INV-13",
+      "result": "PASS"
+    },
+    {
+      "expected": "denial blocks action",
+      "id": "INV-14",
+      "result": "PASS"
+    },
+    {
+      "expected": "missing policy denies",
+      "id": "INV-15",
+      "result": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

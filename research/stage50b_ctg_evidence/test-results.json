@@ -1,0 +1,5 @@
+{
+  "backend_ctg_and_existing_regression":{"command":"& '.\\.venv\\Scripts\\python.exe' -m pytest -q -c backend\\pytest.ini backend\\tests\\stage50a\\test_stage50a_ctg_research.py backend\\tests\\test_signals_security.py backend\\tests\\test_api.py","exit_code":0,"passed":63,"failed":0,"skipped":0,"warning":"one Starlette/httpx deprecation warning"},
+  "frontend":{"command":"npm test -- --reporter=dot","exit_code":0,"test_files_passed":8,"passed":97,"failed":0,"skipped":0},
+  "frontend_build":{"command":"npm run build","exit_code":0,"typescript":"passed","vite":"passed","warnings":["Zod PURE-comment warnings","bundle-size warning"]}
+}

@@ -1,0 +1,141 @@
+{
+  "scope": "new disposable synthetic SQLite DB and new persistent Chromium profile",
+  "project_root": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release",
+  "preservation": {
+    "existing_browser_profile_opened": false,
+    "stage39_uncertain_operations_touched": false,
+    "previous_evidence_overwritten": false,
+    "application_source_modified": false,
+    "protected_database_used": false
+  },
+  "checks": [
+    {
+      "name": "Disposable backend and synthetic baseline created",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "name": "Dashboard loads",
+      "result": "PASS",
+      "detail": 200
+    },
+    {
+      "name": "Patient detail contains synthetic case",
+      "result": "PASS",
+      "detail": "Skip to content\nMaternaSense\nRESEARCH PROTOTYPE\n\nWORKSPACE\n\nLabour Dashboard\nPatient Records\nLabour Care Guide\nAlerts & Escalations\nShift Reports\n\nTOOLS\n\nSignal Analysis\nSettings\nHelp & Support\nNot a medical device\nControlled research prototype. Synthetic data only; not clinically validated.\nAI-Assisted Labour Monitoring & Early Warning\nResearch prototype · rule-based review of stored observations · synthetic data only\nPatient workspace\nTue, Dec 15\n09:58 PM\nSelf-declared operator\ndemo_clinician\n"
+    },
+    {
+      "name": "Dashboard, patient list/detail, alerts and handover routes",
+      "result": "PASS",
+      "detail": [
+        {
+          "route": "/",
+          "label": "dashboard",
+          "status": 200,
+          "body_characters": 3255,
+          "loaded": true
+        },
+        {
+          "route": "/patients",
+          "label": "patient registry",
+          "status": 200,
+          "body_characters": 794,
+          "loaded": true
+        },
+        {
+          "route": "/patients/72b003b2-9796-4d01-be9c-eedef03fa109",
+          "label": "patient detail",
+          "status": 200,
+          "body_characters": 1564,
+          "loaded": true
+        },
+        {
+          "route": "/alerts",
+          "label": "alerts",
+          "status": 200,
+          "body_characters": 973,
+          "loaded": true
+        },
+        {
+          "route": "/handover",
+          "label": "handover",
+          "status": 200,
+          "body_characters": 861,
+          "loaded": true
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    "01-dashboard-desktop.png",
+    "02-alerts-desktop.png",
+    "03-handover-desktop.png"
+  ],
+  "errors": [
+    "Error: Locator.click: Error: strict mode violation: get_by_role(\"link\", name=\"Patient Records\") resolved to 2 elements:\n    1) <a href=\"/patients\" data-discover=\"true\" class=\"group relative flex min-h-10 items-center gap-3 rounded-lg px-3 text-[13px] font-medium transition-colors text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800/70 dark:hover:text-slate-100\">…</a> aka get_by_role(\"link\", name=\"Patient Records\", exact=True)\n    2) <a href=\"/patients\" data-discover=\"true\" class=\"inline-flex items-center gap-1 text-xs font-semibold text-sky-300 hover:text-sky-200\">…</a> aka get_by_role(\"link\", name=\"All patient records\")\n\nCall log:\n  - waiting for get_by_role(\"link\", name=\"Patient Records\")\n"
+  ],
+  "runtime": {
+    "python_database": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage39a-hg_9gz5y\\synthetic.sqlite",
+    "database_outside_project": true,
+    "browser_profile": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage39a-hg_9gz5y\\chromium-profile",
+    "server_pid": 17076,
+    "url": "http://127.0.0.1:51805"
+  },
+  "synthetic_patient": {
+    "id": "72b003b2-9796-4d01-be9c-eedef03fa109",
+    "identifier": "MS-STAGE39A-BE4D5E3B",
+    "initial_observations": 1
+  },
+  "service_worker_controlled_before_offline": true,
+  "route_results": [
+    {
+      "route": "/",
+      "label": "dashboard",
+      "status": 200,
+      "body_characters": 3255,
+      "loaded": true
+    },
+    {
+      "route": "/patients",
+      "label": "patient registry",
+      "status": 200,
+      "body_characters": 794,
+      "loaded": true
+    },
+    {
+      "route": "/patients/72b003b2-9796-4d01-be9c-eedef03fa109",
+      "label": "patient detail",
+      "status": 200,
+      "body_characters": 1564,
+      "loaded": true
+    },
+    {
+      "route": "/alerts",
+      "label": "alerts",
+      "status": 200,
+      "body_characters": 973,
+      "loaded": true
+    },
+    {
+      "route": "/handover",
+      "label": "handover",
+      "status": 200,
+      "body_characters": 861,
+      "loaded": true
+    }
+  ],
+  "overall_browser_result": "failed",
+  "sqlite_integrity": {
+    "counts": {
+      "patients": 1,
+      "observations": 1,
+      "sync_receipts": 0
+    },
+    "integrity_check": "ok",
+    "foreign_key_check": []
+  },
+  "failure": "Error: Locator.click: Error: strict mode violation: get_by_role(\"link\", name=\"Patient Records\") resolved to 2 elements:\n    1) <a href=\"/patients\" data-discover=\"true\" class=\"group relative flex min-h-10 items-center gap-3 rounded-lg px-3 text-[13px] font-medium transition-colors text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800/70 dark:hover:text-slate-100\">…</a> aka get_by_role(\"link\", name=\"Patient Records\", exact=True)\n    2) <a href=\"/patients\" data-discover=\"true\" class=\"inline-flex items-center gap-1 text-xs font-semibold text-sky-300 hover:text-sky-200\">…</a> aka get_by_role(\"link\", name=\"All patient records\")\n\nCall log:\n  - waiting for get_by_role(\"link\", name=\"Patient Records\")\n",
+  "run_evidence_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\research\\stage39a_integration_evidence\\run-129d432b",
+  "sync_requests": [],
+  "temporary_runtime_cleaned": true
+}

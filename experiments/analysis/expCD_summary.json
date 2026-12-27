@@ -1,0 +1,198 @@
+{
+  "D": {
+    "baseline_p0.0": {
+      "trials": 3,
+      "requests": 900,
+      "http_5xx": 0,
+      "injected": 0,
+      "committed_clinical_rows": 900,
+      "unaudited_committed_rows": 0,
+      "unaudited_fraction": 0.0,
+      "unaudited_fraction_ci95": [
+        4.318375942142756e-19,
+        0.0042503022653526895
+      ],
+      "orphan_audit_rows": 0,
+      "per_trial_unaudited": [
+        0,
+        0,
+        0
+      ],
+      "per_trial_median": 0,
+      "per_trial_median_ci95": [
+        0,
+        0
+      ]
+    },
+    "baseline_p0.2": {
+      "trials": 10,
+      "requests": 3000,
+      "http_5xx": 627,
+      "injected": 627,
+      "committed_clinical_rows": 3000,
+      "unaudited_committed_rows": 627,
+      "unaudited_fraction": 0.209,
+      "unaudited_fraction_ci95": [
+        0.19482691012005787,
+        0.22391740715685848
+      ],
+      "orphan_audit_rows": 0,
+      "per_trial_unaudited": [
+        53,
+        66,
+        56,
+        64,
+        69,
+        61,
+        75,
+        65,
+        64,
+        54
+      ],
+      "per_trial_median": 64.0,
+      "per_trial_median_ci95": [
+        56.0,
+        67.5
+      ]
+    },
+    "patched_olddeps_p0.0": {
+      "trials": 3,
+      "requests": 900,
+      "http_5xx": 0,
+      "injected": 0,
+      "committed_clinical_rows": 900,
+      "unaudited_committed_rows": 0,
+      "unaudited_fraction": 0.0,
+      "unaudited_fraction_ci95": [
+        4.318375942142756e-19,
+        0.0042503022653526895
+      ],
+      "orphan_audit_rows": 0,
+      "per_trial_unaudited": [
+        0,
+        0,
+        0
+      ],
+      "per_trial_median": 0,
+      "per_trial_median_ci95": [
+        0,
+        0
+      ]
+    },
+    "patched_olddeps_p0.2": {
+      "trials": 10,
+      "requests": 3000,
+      "http_5xx": 627,
+      "injected": 627,
+      "committed_clinical_rows": 2373,
+      "unaudited_committed_rows": 0,
+      "unaudited_fraction": 0.0,
+      "unaudited_fraction_ci95": [
+        0.0,
+        0.0016162625225004475
+      ],
+      "orphan_audit_rows": 0,
+      "per_trial_unaudited": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_trial_median": 0.0,
+      "per_trial_median_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "C_crash": {
+    "baseline": {
+      "trials": 10,
+      "unique_ops": 1500,
+      "clinical_rows": 1777,
+      "extra_rows_beyond_unique_ops": 277,
+      "extra_fraction_ci95": [
+        0.16584388344667103,
+        0.20510050324937465
+      ],
+      "acknowledged_ops": 1395,
+      "unacknowledged_ops": 105,
+      "unack_fraction_ci95": [
+        0.058156030002077155,
+        0.08404086094707601
+      ],
+      "send_attempts": 2512,
+      "injected": 382,
+      "clinical_rows_without_receipt": 382,
+      "trials_with_extra_rows": 10
+    },
+    "patched_olddeps": {
+      "trials": 10,
+      "unique_ops": 1500,
+      "clinical_rows": 1500,
+      "extra_rows_beyond_unique_ops": 0,
+      "extra_fraction_ci95": [
+        2.1628651032505772e-19,
+        0.0025545243594804127
+      ],
+      "acknowledged_ops": 1500,
+      "unacknowledged_ops": 0,
+      "unack_fraction_ci95": [
+        2.1628651032505772e-19,
+        0.0025545243594804127
+      ],
+      "send_attempts": 1898,
+      "injected": 398,
+      "clinical_rows_without_receipt": 0,
+      "trials_with_extra_rows": 0
+    }
+  },
+  "C_replay": {
+    "baseline_sync-replay": {
+      "trials": 5,
+      "unique_ops": 500,
+      "clinical_rows": 500,
+      "extra": 0,
+      "status_hist": {}
+    },
+    "baseline_sync-concurrent": {
+      "trials": 5,
+      "unique_ops": 200,
+      "clinical_rows": 1024,
+      "extra": 824,
+      "status_hist": {
+        "applied": 200,
+        "duplicate": 8,
+        "rejected": 168,
+        "error": 0,
+        "null": 824
+      }
+    },
+    "patched_olddeps_sync-replay": {
+      "trials": 5,
+      "unique_ops": 500,
+      "clinical_rows": 500,
+      "extra": 0,
+      "status_hist": {}
+    },
+    "patched_olddeps_sync-concurrent": {
+      "trials": 5,
+      "unique_ops": 200,
+      "clinical_rows": 200,
+      "extra": 0,
+      "status_hist": {
+        "applied": 200,
+        "duplicate": 1000,
+        "rejected": 0,
+        "error": 0,
+        "null": 0
+      }
+    }
+  }
+}

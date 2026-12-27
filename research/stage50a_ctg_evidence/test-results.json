@@ -1,0 +1,6 @@
+{
+  "backend_ctg_module": {"command":"& '.\\.venv\\Scripts\\python.exe' -m pytest -q -c backend\\pytest.ini backend\\tests\\stage50a\\test_stage50a_ctg_research.py","exit_code":0,"passed":18,"failed":0,"skipped":0},
+  "backend_existing_regression": {"command":"& '.\\.venv\\Scripts\\python.exe' -m pytest -q -c backend\\pytest.ini backend\\tests\\test_signals_security.py backend\\tests\\test_api.py","exit_code":0,"passed":39,"failed":0,"skipped":0,"warnings":1},
+  "frontend_tests": {"command":"npm test -- --reporter=dot","exit_code":0,"test_files_passed":8,"passed":97,"failed":0,"skipped":0},
+  "frontend_build": {"command":"npm run build","exit_code":0,"typescript":"passed","vite":"passed","warnings":["Zod PURE-comment warnings","bundle-size warning"]}
+}

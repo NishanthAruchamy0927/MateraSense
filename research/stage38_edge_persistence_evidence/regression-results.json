@@ -1,0 +1,60 @@
+{
+  "runtime": {
+    "python": "3.11.9",
+    "node": "24.8.0",
+    "npm": "11.6.0"
+  },
+  "validation": [
+    {
+      "command": "backend/.venv/Scripts/python.exe -m pytest -q",
+      "result": "passed",
+      "passed": 193,
+      "failed": 0,
+      "skipped": 0,
+      "warnings": [
+        "StarletteDeprecationWarning: httpx integration in starlette.testclient; no dependency changes made."
+      ]
+    },
+    {
+      "command": "backend/.venv/Scripts/python.exe -m pytest tests/test_offline_sync.py tests/test_audit_integrity.py tests/test_stage38_process_restart.py -q",
+      "result": "passed",
+      "passed": 45,
+      "failed": 0
+    },
+    {
+      "command": "npm test",
+      "result": "passed",
+      "test_files_passed": 7,
+      "tests_passed": 80,
+      "failed": 0
+    },
+    {
+      "command": "npx tsc -b --pretty false",
+      "result": "passed"
+    },
+    {
+      "command": "npm run build",
+      "result": "passed",
+      "warnings": [
+        "Rollup removed two unsupported-position PURE comments from installed zod sources.",
+        "The minified JavaScript bundle exceeded the configured 900 kB warning threshold."
+      ]
+    },
+    {
+      "command": "backend/.venv/Scripts/python.exe -m pytest tests/test_stage38_process_restart.py -q",
+      "result": "passed",
+      "passed": 1,
+      "failed": 0,
+      "evidence": "backend-process-restart.json"
+    }
+  ],
+  "preservation": {
+    "stage20_database_sha256_before_after": "E3BA06536F7DBBA337DEE3C1C5F01B43660CE276ABB54C5CEE2D5DEFC5B970AA",
+    "stage22_backup_sha256_before_after": "E3BA06536F7DBBA337DEE3C1C5F01B43660CE276ABB54C5CEE2D5DEFC5B970AA",
+    "verified_zip_sha256": "F4A541351B423B9A77F1AEA19346A268C48BD67E6664A0C6C022DD3BD7FDE01A",
+    "release_manifest_sha256": "BE317E23A0BD00973A482B8D383B0E90CBCD12EE34C12D710DD4916EDD2BDB6E",
+    "dependency_manifests_modified": false,
+    "release_zip_or_manifest_modified": false,
+    "protected_database_used_for_tests": false
+  }
+}

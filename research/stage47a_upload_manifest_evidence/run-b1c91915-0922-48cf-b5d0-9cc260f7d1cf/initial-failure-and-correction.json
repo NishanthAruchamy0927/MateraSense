@@ -1,0 +1,12 @@
+{
+  "run_id": "b1c91915-0922-48cf-b5d0-9cc260f7d1cf",
+  "outcome": "FAIL",
+  "failures": {
+    "absolute_path_rejection": "A POSIX-only leading slash check initially missed Windows/C:/forms and /outside.txt; the _safe_relative check was corrected to reject backslashes and leading slash explicitly.",
+    "missing_file_classification": "The cross-resource mismatch assertion did not accept the checker output; the checker was corrected to report MISSING_FILE and INVALID_MANIFEST for a manifest path that differs from the database path.",
+    "case_directory_creation": "The database/write test created child directories before their parent case directory; parents=True was added."
+  },
+  "correction_verified_by_later_reruns": true,
+  "first_rerun_run_id": "5885fc6a-08fb-4adf-a6c1-e311d5778ad9",
+  "final_run_id": "157467be-dc0c-4b29-82d1-4b8a3dd56a3d"
+}

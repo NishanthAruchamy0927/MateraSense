@@ -1,0 +1,20 @@
+{
+  "application_database_opened": false,
+  "application_server_started": false,
+  "application_source_modified": false,
+  "browser_state_accessed": false,
+  "database_schema_or_configuration_modified": false,
+  "dependency_manifests_modified": false,
+  "deployment_configuration_modified": false,
+  "designation": "synthetic-only",
+  "existing_files_modified": [],
+  "files_added": [
+    "backend/tests/stage46b/conftest.py",
+    "backend/tests/stage46b/test_stage46b_concurrent_snapshot.py",
+    "research/STAGE46B_CONCURRENT_SNAPSHOT_CONSISTENCY_REPORT.md",
+    "research/stage46b_concurrent_snapshot_evidence/README.md"
+  ],
+  "git_commands_run": false,
+  "prior_evidence_modified": false,
+  "stage": "Stage46B"
+}

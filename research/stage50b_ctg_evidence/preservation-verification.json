@@ -1,0 +1,19 @@
+{
+  "status":"PASS",
+  "protected_database_accessed":false,
+  "incident_database_accessed":false,
+  "existing_application_database_accessed":false,
+  "existing_upload_directory_read":false,
+  "browser_profile_accessed":false,
+  "indexeddb_accessed":false,
+  "previous_evidence_modified":false,
+  "release_zip_or_manifest_modified":false,
+  "application_server_started":false,
+  "migrations_or_seeds_run":false,
+  "patient_records_written":false,
+  "clinical_alerts_generated":false,
+  "clinical_thresholds_changed":false,
+  "dataset_downloaded":false,
+  "model_trained":false,
+  "git_commands_run":false
+}

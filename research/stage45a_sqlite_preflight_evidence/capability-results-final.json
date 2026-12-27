@@ -1,0 +1,204 @@
+{
+  "application_database_opened": false,
+  "browser_state_accessed": false,
+  "cleanup": {
+    "ownership_marker_matched": true,
+    "resolved_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage45a-main-bc489e55-ebb4-41bb-bea9-0df5de0f7417",
+    "status": "PASS",
+    "temporary_root_removed": true
+  },
+  "created_at_utc": "2026-12-15T17:38:42.956286+00:00",
+  "designation": "synthetic-only",
+  "environment": {
+    "connection_backup_available": true,
+    "foreign_key_pragma_available": true,
+    "foreign_keys_pragma_enabled": true,
+    "integrity_check_available": true,
+    "python_executable": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\.venv\\Scripts\\python.exe",
+    "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "reparse_components_in_temp_path": [],
+    "sqlite_compile_options": [
+      "ATOMIC_INTRINSICS=0",
+      "COMPILER=msvc-1938",
+      "DEFAULT_AUTOVACUUM",
+      "DEFAULT_CACHE_SIZE=-2000",
+      "DEFAULT_FILE_FORMAT=4",
+      "DEFAULT_JOURNAL_SIZE_LIMIT=-1",
+      "DEFAULT_MMAP_SIZE=0",
+      "DEFAULT_PAGE_SIZE=4096",
+      "DEFAULT_PCACHE_INITSZ=20",
+      "DEFAULT_RECURSIVE_TRIGGERS",
+      "DEFAULT_SECTOR_SIZE=4096",
+      "DEFAULT_SYNCHRONOUS=2",
+      "DEFAULT_WAL_AUTOCHECKPOINT=1000",
+      "DEFAULT_WAL_SYNCHRONOUS=2",
+      "DEFAULT_WORKER_THREADS=0",
+      "DIRECT_OVERFLOW_READ",
+      "ENABLE_FTS3",
+      "ENABLE_FTS4",
+      "ENABLE_FTS5",
+      "ENABLE_MATH_FUNCTIONS",
+      "ENABLE_RTREE",
+      "MALLOC_SOFT_LIMIT=1024",
+      "MAX_ATTACHED=10",
+      "MAX_COLUMN=2000",
+      "MAX_COMPOUND_SELECT=500",
+      "MAX_DEFAULT_PAGE_SIZE=8192",
+      "MAX_EXPR_DEPTH=1000",
+      "MAX_FUNCTION_ARG=127",
+      "MAX_LENGTH=1000000000",
+      "MAX_LIKE_PATTERN_LENGTH=50000",
+      "MAX_MMAP_SIZE=0x7fff0000",
+      "MAX_PAGE_COUNT=0xfffffffe",
+      "MAX_PAGE_SIZE=65536",
+      "MAX_SQL_LENGTH=1000000000",
+      "MAX_TRIGGER_DEPTH=1000",
+      "MAX_VARIABLE_NUMBER=32766",
+      "MAX_VDBE_OP=250000000",
+      "MAX_WORKER_THREADS=8",
+      "MUTEX_W32",
+      "OMIT_AUTOINIT",
+      "SYSTEM_MALLOC",
+      "TEMP_STORE=1",
+      "THREADSAFE=1"
+    ],
+    "sqlite_module_version": "2.6.0",
+    "sqlite_runtime_version": "3.45.1",
+    "sqlite_threadsafety": 3,
+    "wal_journal_mode_result": "wal"
+  },
+  "evidence_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\research\\stage45a_sqlite_preflight_evidence",
+  "existing_app_server_started": false,
+  "failure_injection": {
+    "backup_api_error": {
+      "method": "backup to a deliberately closed in-memory disposable connection raises ProgrammingError",
+      "source_connection_closed": true,
+      "status": "PASS"
+    },
+    "cleanup_failure_and_retry": {
+      "explicit_verified_retry_removed_root": true,
+      "first_attempt_reported": true,
+      "owned_root_retained_after_failure": true,
+      "run_id": "db867ce7-9ef3-476c-a2a1-2b014d94ea85",
+      "status": "PASS"
+    },
+    "database_open_failure": {
+      "method": "SQLite open beneath a missing disposable parent",
+      "status": "PASS",
+      "target_created": false
+    },
+    "file_creation_denial": {
+      "method": "injected PermissionError at exclusive open; no ACL changes",
+      "status": "PASS",
+      "target_created": false
+    },
+    "file_write_failure": {
+      "method": "injected OSError from the exclusive-write stream; no ACL changes",
+      "status": "PASS",
+      "target_created": false
+    },
+    "incomplete_destination": {
+      "existing_file_overwritten": false,
+      "integrity_check": "ok",
+      "required_synthetic_schema": "missing; rejected",
+      "status": "PASS"
+    },
+    "integrity_check_failure": {
+      "method": "synthetic integrity-result injection; no database corruption",
+      "status": "PASS",
+      "validator_rejected_non_ok_result": true
+    },
+    "project_path_rejection": {
+      "actual_protected_artifacts_consulted": false,
+      "application_database_path_rejected": true,
+      "protected_project_path_placeholder_rejected": true,
+      "sqlite_connect_called": false,
+      "status": "PASS"
+    },
+    "replace_failure": {
+      "method": "injected PermissionError; source and destination remain unchanged",
+      "status": "PASS"
+    },
+    "temporary_path_collision": {
+      "collision_fixture_removed_after_marker_validation": true,
+      "existing_owned_root_reused": false,
+      "sentinel_sha256_unchanged_before_owned_cleanup": true,
+      "status": "PASS"
+    },
+    "uncertain_ownership_cleanup": {
+      "cleanup_refused": true,
+      "path_retained_until_owned_parent_cleanup": true,
+      "sentinel_sha256_unchanged": true,
+      "status": "PASS"
+    }
+  },
+  "filesystem": {
+    "create_write_read_rename": {
+      "bytes_written": 32,
+      "path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage45a-main-bc489e55-ebb4-41bb-bea9-0df5de0f7417\\filesystem-rename",
+      "sha256": "a7b9355ad50abc71558d831bf68a4e443f2e84164335c2bc3a581f3539b3b6b8",
+      "status": "PASS"
+    },
+    "name_collision": {
+      "existing_file_preserved": true,
+      "sha256_before_and_after": "cff502629a181b98f184ae7a12a3a11de117cc1e8ba6d5e00113ace726b719b0",
+      "status": "PASS"
+    },
+    "os_replace": {
+      "atomic_crash_durability_proven": false,
+      "destination_bytes_after": 22,
+      "limitation": "This proves the tested Windows API call replaced this disposable file; it does not prove crash consistency, power-loss durability, or behavior on other filesystems.",
+      "old_source_absent": true,
+      "operation": "os.replace(temp_file, existing_disposable_file) in the same directory and volume",
+      "status": "PASS"
+    },
+    "root_isolation": {
+      "direct_child_of_system_temp": true,
+      "new_root_created_exclusively": true,
+      "outside_project_and_evidence": true,
+      "reparse_components": [],
+      "resolved_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage45a-main-bc489e55-ebb4-41bb-bea9-0df5de0f7417"
+    }
+  },
+  "harness_compatibility": {
+    "notes": [
+      "Stage43A allocates unique direct children of system temp and validates database/upload containment before opening the database.",
+      "Stage43A checks WAL and foreign-key pragmas; its focused tests check sidecar containment when WAL/SHM files exist.",
+      "Stage43A cleanup verifies a direct temp child, matching synthetic ownership marker, and absence of symlinks/path escapes before removal.",
+      "Stage43A metadata is hard-coded to its own evidence directory; Stage45A does not invoke that harness to avoid writing to prior evidence.",
+      "Future Stage3 runs must direct new metadata to a new stage-specific evidence directory and retain sidecars within each owned run root."
+    ],
+    "status": "reviewed"
+  },
+  "prior_evidence_written": false,
+  "project_root": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release",
+  "resolved_temporary_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage45a-main-bc489e55-ebb4-41bb-bea9-0df5de0f7417",
+  "run_id": "bc489e55-ebb4-41bb-bea9-0df5de0f7417",
+  "sqlite": {
+    "backup_api": {
+      "api_available_and_called": true,
+      "both_connections_closed": true,
+      "destination_foreign_key_check_violations": [],
+      "destination_integrity_check": "ok",
+      "new_destination_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage45a-main-bc489e55-ebb4-41bb-bea9-0df5de0f7417\\sqlite-backup-api\\synthetic-backup-destination.sqlite3",
+      "source_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage45a-main-bc489e55-ebb4-41bb-bea9-0df5de0f7417\\sqlite-backup-api\\synthetic-backup-source.sqlite3",
+      "status": "PASS",
+      "synthetic_row_present": true
+    },
+    "disposable_database": {
+      "connections_closed": true,
+      "database_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage45a-main-bc489e55-ebb4-41bb-bea9-0df5de0f7417\\sqlite-wal\\synthetic-source.sqlite3",
+      "foreign_key_check_violations": [],
+      "integrity_check": "ok",
+      "journal_mode": "wal",
+      "sidecars_within_owned_root": true,
+      "status": "PASS",
+      "synthetic_row_reopened": true,
+      "wal_sidecars_visible_during_open_write_transaction": {
+        "shm": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage45a-main-bc489e55-ebb4-41bb-bea9-0df5de0f7417\\sqlite-wal\\synthetic-source.sqlite3-shm",
+        "wal": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage45a-main-bc489e55-ebb4-41bb-bea9-0df5de0f7417\\sqlite-wal\\synthetic-source.sqlite3-wal"
+      }
+    }
+  },
+  "system_temp": "C:\\Users\\samik\\AppData\\Local\\Temp"
+}

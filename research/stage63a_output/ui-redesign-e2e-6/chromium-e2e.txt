@@ -1,0 +1,85 @@
+﻿RUN_DATABASE=C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\research\stage63a_output\ui-redesign-e2e-6\runtime\e2e_demo.db
+RUN_UPLOAD_DIR=C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\research\stage63a_output\ui-redesign-e2e-6\runtime\uploads
+INCIDENT_FINGERPRINT_BEFORE=0
+RUN_EVIDENCE_DIR=C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\research\stage63a_output\ui-redesign-e2e-6\screenshots
+BACKEND_HEALTH={"app": "MaternaSense AI", "database_connected": true, "patient_count": 10, "prototype_notice": "Research prototype \u2014 not for clinical decision-making.", "status": "ok", "timestamp": "2026-12-16T17:50:44.101746+00:00", "version": "1.0.0-research-prototype"}
+PASS  0 backend startup health is OK with the seeded database connected
+PASS  1  app loads and shows seeded synthetic patients
+PASS  1  connection indicator shows Online
+PASS  Stage60A API: successful response exposes privacy headers
+PASS  Stage60A API: error response exposes privacy headers without implementation details
+PASS  Stage60A UI: missing-observation filter is visible
+PASS  Stage60A UI: missing-observation filter yields only missing rows or a clear empty state
+PASS  Stage60A UI: overdue filter is visible
+PASS  Stage60A UI: overdue filter yields only overdue rows or a clear empty state
+PASS  Stage60A UI: patient ranking search is visible
+PASS  Stage60A UI: search combines predictably with reset/all filter
+PASS  Stage60A UI: no-result search displays an empty state
+PASS  Stage60A UI: ranking is deterministic across identical reload data
+PASS  Stage60A UI: Hindi and Gujarati dashboard labels render without untranslated keys
+PASS  Stage60A MOBILE: dashboard ranking and filters have no horizontal page overflow
+PASS  1  isolated CTG research route available and clearly labelled
+PASS  1  CTG research route fits mobile viewport
+PASS  2  service worker installed and controlling the page
+PASS  2  app shell + hashed assets precached
+PASS  2  API responses are NOT in the HTTP cache
+PASS  2  offline data copy stored in IndexedDB (warm-meta present)
+PASS  3  register synthetic patient via UI
+PASS  3  duplicate patient identifier is not created
+OBSERVATION_AUDIT={"database_row": {"amniotic_fluid": null, "cervical_dilation_cm": null, "clinician_notes": null, "contraction_duration_sec": null, "contractions_per_10min": null, "diastolic_bp": 76, "fetal_heart_rate": 96, "id": "916bdbb3-5a01-401c-9ef3-386c8a9e5f19", "maternal_pulse": 88, "maternal_symptoms": [], "patient_id": "6aac6203-87b3-48fa-a57e-ade3137bc306", "recorded_at": "2026-12-16 17:50:00.000000", "recorded_by": "demo_clinician", "systolic_bp": 118, "temperature_c": null}, "fields_match": true, "http_status": 201, "patient_identity_matches": true, "request": {"allow_warnings": false, "amniotic_fluid": null, "cervical_dilation_cm": null, "contraction_duration_sec": null, "contractions_per_10min": null, "diastolic_bp": 76, "fetal_heart_rate": 96, "is_synthetic": true, "maternal_pulse": 88, "maternal_symptoms": [], "recorded_at": "2026-12-16T17:50:00.000Z", "recorded_by": "demo_clinician", "systolic_bp": 118, "temperature_c": null}, "response_observation": {"amniotic_fluid": null, "cervical_dilation_cm": null, "clinician_notes": null, "contraction_duration_sec": null, "contractions_per_10min": null, "correction_reason": null, "corrects_observation_id": null, "created_at": "2026-12-16T17:51:00.667108+00:00", "data_quality_status": "valid", "diastolic_bp": 76, "fetal_heart_rate": 96, "id": "916bdbb3-5a01-401c-9ef3-386c8a9e5f19", "is_correction": false, "is_synthetic": true, "maternal_pulse": 88, "maternal_symptoms": [], "patient_id": "6aac6203-87b3-48fa-a57e-ade3137bc306", "recorded_at": "2026-12-16T17:50:00+00:00", "recorded_by": "demo_clinician", "systolic_bp": 118, "temperature_c": null, "validation_warnings": []}, "timestamps_match": true}
+PASS  4  request, API response, and database observation fields match exactly
+PASS  4  observation saved online; demonstration alert generated
+PASS  5  patient timeline shows the observation
+PASS  6  research assessment shown and labelled experimental / not validated
+PASS  6  rule trace marks the crossed FHR rule
+PASS  7  alert detail explains why and states it is not a validated alarm
+PASS  7  acknowledge alert
+PASS  7A  alert-linked follow-up task remains open with owner and due time
+PASS  8  handover includes patient, observation, acknowledged alert, open owned/due task, notes and actions
+PASS  8  handover receipt is confirmed and stored as a frozen snapshot
+PASS  8  confirmed historical handover reopens read-only from history
+PASS  8  handover review has no horizontal overflow at mobile width
+PASS  9  data persists after refresh (server-side)
+PASS  10 PNG upload shows image-file quality checks and no-interpretation notice
+PASS  10 PNG upload request is accepted and persisted
+UPLOAD_REJECTION_AUDIT={"http_status": 400, "response": {"detail": "Unsupported or unrecognised file. Supported image formats: PNG, JPEG, WebP, SVG. (The file content was inspected; the file name and declared type are not trusted.)"}, "selected_file": {"name": "notes.png", "size": 12, "type": "image/png"}, "signals_after": 2, "signals_before": 2, "upload_files_after": ["e32d1464-2e03-4391-9e0c-f7e1e2c9a866.png", "seed-synthetic-ctg-001.svg"], "upload_files_before": ["e32d1464-2e03-4391-9e0c-f7e1e2c9a866.png", "seed-synthetic-ctg-001.svg"], "visible_feedback": "Unsupported or unrecognised file. Supported image formats: PNG, JPEG, WebP, SVG. (The file content was inspected; the file name and declared type are not trusted.)"}
+PASS  10 fake .png is selected with the expected name and browser MIME type
+PASS  10 fake .png request is rejected with HTTP 400
+PASS  10 unsupported-file feedback is visible
+PASS  10 rejected file is not persisted
+PASS  11 OFFLINE: app shell loads after reload with network disabled
+PASS  11 OFFLINE: clear offline indicator and banner
+PASS  11 OFFLINE: dashboard shows locally stored patients
+PASS  12 OFFLINE: navigate to Patient Records
+PASS  12 OFFLINE: navigate to Alerts & Escalations
+FAILURE_SCREENSHOT_ERROR=Event loop is closed! Is Playwright already stopped?
+INCIDENT_FINGERPRINT_AFTER=0
+FINAL_DATABASE_COUNTS={"alerts": 11, "follow_up_tasks": 1, "handovers": 2, "observations": 21, "patients": 11, "uploaded_signals": 2}
+Traceback (most recent call last):
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\e2e\e2e_workflow.py", line 925, in <module>
+    main()
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\e2e\e2e_workflow.py", line 638, in main
+    page.get_by_role("link", name=label, exact=True).click()
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 11227, in click
+    self._sync(
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\.venv\Lib\site-packages\playwright\_impl\locator.py", line 224, in click
+    return await self._frame.click(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\.venv\Lib\site-packages\playwright\_impl\frame.py", line 575, in click
+    return await self._channel.click(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("link", name="Observations", exact=True)
+System.Management.Automation.RemoteException

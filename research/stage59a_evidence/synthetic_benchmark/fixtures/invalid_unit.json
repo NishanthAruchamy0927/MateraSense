@@ -1,0 +1,13 @@
+{
+  "format": "maternasense-ctg-research-json/v1",
+  "synthetic": true,
+  "record_id": "stage59a-synthetic-invalid-unit",
+  "sampling_hz": 4.0,
+  "channels": [
+    {"id": "fhr", "name": "Synthetic FHR", "unit": "millivolt", "role": "engineering_signal"}
+  ],
+  "samples": [
+    {"time_s": 0.0, "values": {"fhr": 140.0}},
+    {"time_s": 0.25, "values": {"fhr": 142.0}}
+  ]
+}

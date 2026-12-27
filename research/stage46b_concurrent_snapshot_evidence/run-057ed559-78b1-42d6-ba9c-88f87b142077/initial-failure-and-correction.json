@@ -1,0 +1,14 @@
+{
+  "run_id": "057ed559-78b1-42d6-ba9c-88f87b142077",
+  "outcome": "FAIL",
+  "failure": "First pytest run raised an INTERNALERROR in the Stage46B pytest log/session evidence hooks.",
+  "logreport_cause": "TestReport has no config attribute; the report hook incorrectly looked for report.config._stage46b_outcomes.",
+  "sessionfinish_cause": "run-metadata teardown key was initially missing.",
+  "correction": "Use a module-local outcomes list and initialize the teardown_outcome key before evidence persistence.",
+  "test_bodies_verified_by_final_run": true,
+  "temporary_root_ownership_verified_before_cleanup": true,
+  "marker_run_id": "057ed559-78b1-42d6-ba9c-88f87b142077",
+  "marker_designation": "synthetic-only",
+  "resolved_root_removed_after_ownership_check": true,
+  "source_or_protected_data_touched": false
+}

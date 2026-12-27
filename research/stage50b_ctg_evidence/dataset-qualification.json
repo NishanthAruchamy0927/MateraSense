@@ -1,0 +1,9 @@
+{
+  "status":"DATASET ACCESS BLOCKED",
+  "real_data_used":false,
+  "candidates":[
+    {"name":"CTU-UHB","status":"FORMAT PLAUSIBLE — LICENCE UNVERIFIED","format":"WFDB 4 Hz","license_verified":false},
+    {"name":"UCI Cardiotocography","status":"NOT RAW-SIGNAL COMPATIBLE — LICENCE UNVERIFIED","format":"tabular","license_verified":false},
+    {"name":"ADFECGDB","status":"SEPARATE EDF ADAPTER REQUIRED — LICENCE UNVERIFIED","format":"EDF/EDF+ fetal ECG","license_verified":false}
+  ]
+}

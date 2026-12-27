@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "mappings": [
+    {"requirement": "manual labour observations", "source": "backend/app/models/models.py; frontend/src/pages/LabourCareGuide.tsx", "test": "backend/tests/test_api.py"},
+    {"requirement": "timestamped charting", "source": "backend/app/models/models.py; frontend/src/utils/formatters.ts", "test": "backend/tests/test_timestamp_contract.py; frontend/tests/formatters.test.ts"},
+    {"requirement": "physiological validation", "source": "backend/app/services/validation_service.py", "test": "backend/tests/test_api.py; backend/tests/test_alert_and_handover_lifecycle.py"},
+    {"requirement": "rule-based alerts", "source": "backend/app/services/alert_engine.py; backend/app/core/config.py", "test": "backend/tests/test_alert_and_handover_lifecycle.py"},
+    {"requirement": "alert lifecycle", "source": "backend/app/api/routers.py; backend/app/models/models.py", "test": "backend/tests/test_alert_and_handover_lifecycle.py"},
+    {"requirement": "CTG upload and manual annotation", "source": "backend/app/services/signal_service.py; backend/app/api/routers.py", "test": "backend/tests/test_signals_security.py; research/STAGE24A_BROWSER_UPLOAD_VERIFICATION_REPORT.md"},
+    {"requirement": "offline capture and sync", "source": "frontend/src/services/db.ts; outbox.ts; sync.ts", "test": "frontend/tests/offline.test.ts; experiments/EXPERIMENT_RESULTS.md"},
+    {"requirement": "handover", "source": "frontend/src/pages/ShiftHandover.tsx; backend/app/services/handover_service.py", "test": "backend/tests/test_alert_and_handover_lifecycle.py"},
+    {"requirement": "predictive AI", "source": "No implementation found", "test": "No model evaluation found"},
+    {"requirement": "raw CTG signal processing", "source": "No implementation found", "test": "No signal feature/model test found"}
+  ]
+}

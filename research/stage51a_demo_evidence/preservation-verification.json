@@ -1,0 +1,14 @@
+{
+  "status":"PASS",
+  "protected_database_accessed":false,
+  "existing_browser_indexeddb_accessed":false,
+  "uncertain_stage39_records_accessed":false,
+  "previous_evidence_modified":false,
+  "release_zip_or_manifest_modified":false,
+  "existing_application_database_modified":false,
+  "server_started":false,
+  "migration_or_seed_run":false,
+  "git_commands_run":false,
+  "clinical_threshold_changed":false,
+  "predictive_model_added":false
+}

@@ -1,0 +1,63 @@
+{
+  "database_scope": "per-test temporary SQLite databases with synthetic records only",
+  "results": [
+    {
+      "case": "same operation ID and same payload",
+      "result": "applied then duplicate",
+      "verified": "one observation; receipt observation_id and original received_at returned on retry"
+    },
+    {
+      "case": "same operation ID and changed payload",
+      "result": "conflict",
+      "verified": "original persisted observation remained unchanged"
+    },
+    {
+      "case": "same operation ID and different operation type",
+      "result": "conflict",
+      "verified": "no second mutation"
+    },
+    {
+      "case": "invalid observation payload",
+      "result": "rejected",
+      "verified": "no observation and no accepted receipt"
+    },
+    {
+      "case": "unsupported payload version",
+      "result": "rejected",
+      "verified": "no observation and no accepted receipt"
+    },
+    {
+      "case": "audit-write failure after observation flush",
+      "result": "retryable_error",
+      "verified": "observation, generated events/alerts, and receipt rolled back; same ID retry applied"
+    },
+    {
+      "case": "injected SQLite receipt constraint failure",
+      "result": "retryable_error",
+      "verified": "observation and receipt rolled back; same ID retry applied after removing test trigger"
+    },
+    {
+      "case": "six concurrent requests with the same operation ID",
+      "result": "one applied and five duplicate",
+      "verified": "exactly one observation and one receipt"
+    },
+    {
+      "case": "database path unavailable before receipt lookup",
+      "result": "retryable_error",
+      "verified": "operation left without a receipt"
+    },
+    {
+      "case": "backend restart after committed request with response dropped",
+      "result": "duplicate after restart",
+      "verified": "same observation ID and original receipt timestamp; see backend-process-restart.json"
+    }
+  ],
+  "sqlite_integrity": {
+    "integrity_check": "ok",
+    "foreign_key_violations": 0
+  },
+  "not_run": [
+    "physical disk-full simulation was skipped because safely forcing host filesystem exhaustion is not appropriate for this isolated prototype verification",
+    "multi-process concurrent writers were not tested; the implemented serialization is process-local"
+  ]
+}

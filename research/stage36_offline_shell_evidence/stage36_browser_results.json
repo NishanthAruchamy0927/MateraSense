@@ -1,0 +1,110 @@
+{
+  "base": "http://127.0.0.1:4173",
+  "warm_http_status": 200,
+  "warm_reload_http_status": 200,
+  "shell": {
+    "registrations": [
+      {
+        "scope": "http://127.0.0.1:4173/",
+        "active": "activated",
+        "controller": true
+      }
+    ],
+    "names": [
+      "maternasense-shell-68f8f65e4768"
+    ],
+    "shellCaches": [
+      "maternasense-shell-68f8f65e4768"
+    ],
+    "entries": [
+      "http://127.0.0.1:4173/",
+      "http://127.0.0.1:4173/index.html",
+      "http://127.0.0.1:4173/manifest.webmanifest",
+      "http://127.0.0.1:4173/apple-touch-icon.png",
+      "http://127.0.0.1:4173/assets/index-CJDqEBj6.css",
+      "http://127.0.0.1:4173/assets/index-CMdQIOmS.js",
+      "http://127.0.0.1:4173/assets/source-sans-3-cyrillic-ext-wght-normal-c-5QAGAI.woff2",
+      "http://127.0.0.1:4173/assets/source-sans-3-cyrillic-wght-normal-BMDVbyM7.woff2",
+      "http://127.0.0.1:4173/assets/source-sans-3-greek-ext-wght-normal-BXZfsJY4.woff2",
+      "http://127.0.0.1:4173/assets/source-sans-3-greek-wght-normal-Cc-u-6OI.woff2",
+      "http://127.0.0.1:4173/assets/source-sans-3-latin-ext-wght-normal-C8iNium2.woff2",
+      "http://127.0.0.1:4173/assets/source-sans-3-latin-wght-normal-Bo_j9asI.woff2",
+      "http://127.0.0.1:4173/assets/source-sans-3-vietnamese-wght-normal-BDs68eHQ.woff2",
+      "http://127.0.0.1:4173/icon-192.png",
+      "http://127.0.0.1:4173/icon-512.png",
+      "http://127.0.0.1:4173/icon-maskable-512.png",
+      "http://127.0.0.1:4173/icon.svg"
+    ]
+  },
+  "outbox_seed": true,
+  "route_results": [
+    {
+      "route": "/",
+      "http_status": 200,
+      "heading": "Ward overview",
+      "connection_status": "Browser offline",
+      "navigator_on_line": false
+    },
+    {
+      "route": "/patients",
+      "http_status": 200,
+      "heading": "Patient registry",
+      "connection_status": "Browser offline",
+      "navigator_on_line": false
+    },
+    {
+      "route": "/labour-care-guide",
+      "http_status": 200,
+      "heading": "Labour Care Guide",
+      "connection_status": "Browser offline",
+      "navigator_on_line": false
+    },
+    {
+      "route": "/alerts",
+      "http_status": 200,
+      "heading": "Alerts",
+      "connection_status": "Browser offline",
+      "navigator_on_line": false
+    },
+    {
+      "route": "/handover",
+      "http_status": 200,
+      "heading": "Shift handover",
+      "connection_status": "Browser offline",
+      "navigator_on_line": false
+    },
+    {
+      "route": "/signals",
+      "http_status": 200,
+      "heading": "Signal analysis",
+      "connection_status": "Browser offline",
+      "navigator_on_line": false
+    },
+    {
+      "route": "/settings",
+      "http_status": 200,
+      "heading": "Settings & synchronisation",
+      "connection_status": "Browser offline",
+      "navigator_on_line": false
+    }
+  ],
+  "patient_detail": {
+    "http_status": 200,
+    "heading": "Patient workspace"
+  },
+  "backend_unavailable_status": "Backend unavailable",
+  "backend_unavailable_banner": "Backend unavailable.\nThe browser has network access, but the backend did not pass its health check. Showing the copy stored on this device (refreshed Dec 15, 12:02 AM GMT+5:30 (Asia/Calcutta)). Supported observations, alert actions and handovers may be saved on this device and sent when a reachable backend returns. Other devices' changes are not visible.",
+  "cache_cleanup": {
+    "cacheNamesRemaining": [],
+    "outboxRows": [
+      {
+        "key": "stage36-synthetic-op",
+        "state": "pending",
+        "op_type": "observation.create",
+        "payload": {
+          "synthetic": true
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+Set-Location C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release
+$env:DATABASE_URL="sqlite:///C:/Users/samik/Downloads/MaternaSense_AI_Research_Release/MaternaSense_AI_Research_Release/research/stage61a_evidence/manual-preview/runtime/demo.db"
+$env:UPLOAD_DIR="C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\research\stage61a_evidence\manual-preview\runtime\uploads"
+$env:FRONTEND_DIST="C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\frontend\dist"
+$env:APP_ENV="test"
+& "C:\Users\samik\Downloads\MaternaSense_AI_Research_Release\MaternaSense_AI_Research_Release\.venv\Scripts\python.exe" -m uvicorn app.main:app --host 127.0.0.1 --port 18000 --log-level warning

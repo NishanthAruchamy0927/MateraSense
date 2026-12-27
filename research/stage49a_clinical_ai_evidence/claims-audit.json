@@ -1,0 +1,55 @@
+﻿{
+    "status":  "PASS",
+    "claims":  [
+                   {
+                       "claim":  "AI-powered labour monitoring",
+                       "status":  "NOT_SUPPORTED",
+                       "alternative":  "rule-based labour-monitoring research prototype"
+                   },
+                   {
+                       "claim":  "Predictive fetal distress detection",
+                       "status":  "NOT_SUPPORTED",
+                       "alternative":  "no predictive capability implemented"
+                   },
+                   {
+                       "claim":  "30–45-minute early warning",
+                       "status":  "NOT_SUPPORTED",
+                       "alternative":  "future governed research target"
+                   },
+                   {
+                       "claim":  "CTG interpretation",
+                       "status":  "NOT_SUPPORTED",
+                       "alternative":  "image upload/manual annotation/generic quality checks"
+                   },
+                   {
+                       "claim":  "Automated clinical recommendations",
+                       "status":  "NOT_SUPPORTED",
+                       "alternative":  "demonstration explanations for clinician review"
+                   },
+                   {
+                       "claim":  "Offline-ready clinical operation",
+                       "status":  "SUPPORTED_WITH_LIMITATIONS",
+                       "alternative":  "offline capture for tested synthetic workflows"
+                   },
+                   {
+                       "claim":  "Secure hospital deployment",
+                       "status":  "NOT_SUPPORTED",
+                       "alternative":  "local prototype with unresolved security decisions"
+                   },
+                   {
+                       "claim":  "WHO Labour Care Guide compliance",
+                       "status":  "NOT_SUPPORTED",
+                       "alternative":  "Labour Care Guide-inspired UI"
+                   },
+                   {
+                       "claim":  "HMIS/ABDM integration",
+                       "status":  "NOT_IMPLEMENTED",
+                       "alternative":  "no current integration"
+                   },
+                   {
+                       "claim":  "Clinical validation",
+                       "status":  "NOT_SUPPORTED",
+                       "alternative":  "software prototype with synthetic testing"
+                   }
+               ]
+}

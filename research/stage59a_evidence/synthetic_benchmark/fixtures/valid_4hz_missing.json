@@ -1,0 +1,16 @@
+{
+  "format": "maternasense-ctg-research-json/v1",
+  "synthetic": true,
+  "record_id": "stage59a-synthetic-valid-4hz-missing",
+  "sampling_hz": 4.0,
+  "channels": [
+    {"id": "fhr", "name": "Synthetic FHR", "unit": "engineering-bpm", "role": "engineering_signal"},
+    {"id": "uc", "name": "Synthetic UC", "unit": "normalized-index", "role": "engineering_signal"}
+  ],
+  "samples": [
+    {"time_s": 0.0, "values": {"fhr": 140.0, "uc": 10.0}},
+    {"time_s": 0.25, "values": {"fhr": 142.0, "uc": 11.0}},
+    {"time_s": 0.5, "values": {"fhr": null, "uc": 12.0}},
+    {"time_s": 0.75, "values": {"fhr": 146.0, "uc": 13.0}}
+  ]
+}

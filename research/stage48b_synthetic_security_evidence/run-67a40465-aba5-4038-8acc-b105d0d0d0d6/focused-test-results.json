@@ -1,0 +1,413 @@
+{
+  "command": "& '.\\.venv\\Scripts\\python.exe' -m pytest -q -c backend\\pytest.ini --confcutdir=backend\\tests\\stage48b backend\\tests\\stage48b",
+  "designation": "synthetic-only",
+  "exit_code": 0,
+  "failed": 0,
+  "passed": 80,
+  "skipped": 0,
+  "stage": "Stage48B",
+  "status": "PASS",
+  "tests": [
+    {
+      "duration_seconds": 0.0002069000038318336,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_audit_event_with_verified_identity"
+    },
+    {
+      "duration_seconds": 0.00013869999384041876,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_missing_actor_is_rejected_as_missing_binding"
+    },
+    {
+      "duration_seconds": 0.0001644000003580004,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_missing_session_is_rejected_as_missing_binding"
+    },
+    {
+      "duration_seconds": 0.00019189999147783965,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_client_supplied_actor_never_populates_verified_fields"
+    },
+    {
+      "duration_seconds": 0.0002781999937724322,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_client_supplied_device_never_populates_verified_fields"
+    },
+    {
+      "duration_seconds": 0.00015049999637994915,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_duplicate_audit_event_id_rejected_by_provider_set"
+    },
+    {
+      "duration_seconds": 0.00023010000586509705,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_audit_missing_timezone"
+    },
+    {
+      "duration_seconds": 0.0002660000027390197,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_audit_sensitive_values_absent"
+    },
+    {
+      "duration_seconds": 0.00011979999544564635,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_provider_unavailable_is_separate_from_invalid_identity"
+    },
+    {
+      "duration_seconds": 0.00010599999222904444,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_device_registry_unavailable_is_separate_from_unknown_device"
+    },
+    {
+      "duration_seconds": 0.000585700006922707,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_malformed_identity_does_not_authenticate"
+    },
+    {
+      "duration_seconds": 0.00017339999612886459,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_revoked_session_cannot_be_active"
+    },
+    {
+      "duration_seconds": 0.00027550000231713057,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_offline_policy_must_be_explicit"
+    },
+    {
+      "duration_seconds": 0.00011779999476857483,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_session_expiry_cannot_be_extended_by_clock_change"
+    },
+    {
+      "duration_seconds": 0.00013110000872984529,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_revoked_device_cannot_be_verified_active"
+    },
+    {
+      "duration_seconds": 0.0001694000093266368,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_provider_timeout_is_explicit_failure_mode"
+    },
+    {
+      "duration_seconds": 0.00010299999848939478,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_malformed_provider_response_is_not_allow"
+    },
+    {
+      "duration_seconds": 0.00011629999789875001,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_clock_drift_is_explicit"
+    },
+    {
+      "duration_seconds": 0.013083599988021888,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_cleanup_uncertain_owner_is_rejected"
+    },
+    {
+      "duration_seconds": 0.00012670000432990491,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_audit_identity.py::test_security_invariants_are_recorded"
+    },
+    {
+      "duration_seconds": 0.00019859999883919954,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_explicit_allow[observation.create]"
+    },
+    {
+      "duration_seconds": 0.00014910000027157366,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_explicit_allow[alert.acknowledge]"
+    },
+    {
+      "duration_seconds": 0.00014089999604038894,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_explicit_allow[device.enroll]"
+    },
+    {
+      "duration_seconds": 0.00014439999358728528,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_observation_creation_allow"
+    },
+    {
+      "duration_seconds": 0.00013390000094659626,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_missing_principal_denies"
+    },
+    {
+      "duration_seconds": 0.0001412999990861863,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_missing_policy_denies"
+    },
+    {
+      "duration_seconds": 0.0001472000003559515,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_empty_scope_denies"
+    },
+    {
+      "duration_seconds": 0.00014620000729337335,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_wildcard_scope_denies"
+    },
+    {
+      "duration_seconds": 0.0001483999949414283,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_resource_outside_scope_denies"
+    },
+    {
+      "duration_seconds": 0.000149200001033023,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_permission_without_grant_denies"
+    },
+    {
+      "duration_seconds": 0.00014000000373926014,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_conflicting_permission_effect_denies_by_policy"
+    },
+    {
+      "duration_seconds": 0.00014029999147169292,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_role_membership_alone_does_not_grant_access"
+    },
+    {
+      "duration_seconds": 0.00016009999671950936,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_resource_scope_cannot_be_overridden_by_permission"
+    },
+    {
+      "duration_seconds": 0.00013910001143813133,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_approval_required_outcome"
+    },
+    {
+      "duration_seconds": 0.00010320000001229346,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_authorization.py::test_authorization_results_are_recorded"
+    },
+    {
+      "duration_seconds": 0.0001610999897820875,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_device_lifecycle_states[UNREGISTERED]"
+    },
+    {
+      "duration_seconds": 0.00023770000552758574,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_device_lifecycle_states[PENDING_APPROVAL]"
+    },
+    {
+      "duration_seconds": 0.00013610000314656645,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_device_lifecycle_states[ACTIVE]"
+    },
+    {
+      "duration_seconds": 0.0001176999940071255,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_device_lifecycle_states[SUSPENDED]"
+    },
+    {
+      "duration_seconds": 0.0001545999984955415,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_device_lifecycle_states[REVOKED]"
+    },
+    {
+      "duration_seconds": 0.00012090000382158905,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_replaced_device_state"
+    },
+    {
+      "duration_seconds": 0.00013919999764766544,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_unknown_device_is_unregistered"
+    },
+    {
+      "duration_seconds": 0.00014649999502580613,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_enrollment_transition_requires_approval"
+    },
+    {
+      "duration_seconds": 0.0002359000063734129,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_pending_to_active"
+    },
+    {
+      "duration_seconds": 0.00012919999426230788,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_revocation_then_reuse_denied"
+    },
+    {
+      "duration_seconds": 0.00013320001016836613,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_active_to_replaced_requires_replacement_identifier"
+    },
+    {
+      "duration_seconds": 0.00012250000145286322,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_replacement_without_approval_is_invalid"
+    },
+    {
+      "duration_seconds": 0.0001213000068673864,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_duplicate_registration_is_rejected_as_duplicate_fixture"
+    },
+    {
+      "duration_seconds": 0.00013600000238511711,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_ownership_mismatch"
+    },
+    {
+      "duration_seconds": 0.00011920000542886555,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_reassignment_without_approval"
+    },
+    {
+      "duration_seconds": 0.00017420000222045928,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_replaced_device_requires_replacement_id"
+    },
+    {
+      "duration_seconds": 9.919999865815043e-05,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_client_supplied_device_id_alone_is_not_verification"
+    },
+    {
+      "duration_seconds": 0.00012080000306013972,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_device_contracts.py::test_device_contract_results_are_recorded"
+    },
+    {
+      "duration_seconds": 0.00016670000331941992,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_principal.py::test_valid_principal"
+    },
+    {
+      "duration_seconds": 0.00019750000501517206,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_principal.py::test_missing_principal_fields_fail[subject_id]"
+    },
+    {
+      "duration_seconds": 0.00017159999697469175,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_principal.py::test_missing_principal_fields_fail[issuer_id]"
+    },
+    {
+      "duration_seconds": 0.00016739999409765005,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_principal.py::test_missing_principal_fields_fail[session_id]"
+    },
+    {
+      "duration_seconds": 0.00015859999984968454,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_principal.py::test_missing_timezone_fails"
+    },
+    {
+      "duration_seconds": 0.000149200001033023,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_principal.py::test_duplicate_roles_fail"
+    },
+    {
+      "duration_seconds": 0.00014139999984763563,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_principal.py::test_duplicate_permissions_fail"
+    },
+    {
+      "duration_seconds": 0.00014400000509340316,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_principal.py::test_empty_resource_scope_fails_closed"
+    },
+    {
+      "duration_seconds": 0.00021500000730156898,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_principal.py::test_wildcard_resource_scope_is_rejected_by_contract"
+    },
+    {
+      "duration_seconds": 0.00014649999502580613,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_principal.py::test_non_synthetic_designation_is_rejected"
+    },
+    {
+      "duration_seconds": 0.00012349999451544136,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_principal.py::test_principal_does_not_accept_client_actor_as_subject"
+    },
+    {
+      "duration_seconds": 0.00016009999671950936,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_principal.py::test_empty_roles_fail"
+    },
+    {
+      "duration_seconds": 0.0001137000072048977,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_principal.py::test_contract_results_are_recorded"
+    },
+    {
+      "duration_seconds": 0.0001387999946018681,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_session_policy.py::test_session_creation_and_active_validation"
+    },
+    {
+      "duration_seconds": 0.00012660000356845558,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_session_policy.py::test_session_expiration"
+    },
+    {
+      "duration_seconds": 0.00013949999993201345,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_session_policy.py::test_explicit_logout_revoke_state"
+    },
+    {
+      "duration_seconds": 0.00011269999959040433,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_session_policy.py::test_missing_session_is_invalid"
+    },
+    {
+      "duration_seconds": 0.0001277999981539324,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_session_policy.py::test_offline_without_policy_is_unconfigured"
+    },
+    {
+      "duration_seconds": 0.00013740001304540783,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_session_policy.py::test_offline_policy_missing_limit_is_unconfigured"
+    },
+    {
+      "duration_seconds": 0.00014930000179447234,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_session_policy.py::test_offline_expired_lease_requires_reauthentication"
+    },
+    {
+      "duration_seconds": 0.00013100000796839595,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_session_policy.py::test_offline_active_within_lease"
+    },
+    {
+      "duration_seconds": 0.00013050000416114926,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_session_policy.py::test_reconnection_after_expiry_stays_expired"
+    },
+    {
+      "duration_seconds": 0.0001357000001007691,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_session_policy.py::test_revocation_discovered_after_reconnection"
+    },
+    {
+      "duration_seconds": 0.00014289999671746045,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_session_policy.py::test_clock_moving_backwards_is_rejected"
+    },
+    {
+      "duration_seconds": 0.0001568000006955117,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_session_policy.py::test_session_creation_rejects_expiry_before_issue"
+    },
+    {
+      "duration_seconds": 0.00011439999798312783,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_session_policy.py::test_missing_clock_information_is_rejected"
+    },
+    {
+      "duration_seconds": 0.00010350000229664147,
+      "outcome": "passed",
+      "test": "tests/stage48b/test_stage48b_session_policy.py::test_session_contract_results_are_recorded"
+    }
+  ],
+  "working_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release"
+}

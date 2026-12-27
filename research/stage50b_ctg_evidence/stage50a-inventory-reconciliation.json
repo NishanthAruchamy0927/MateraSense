@@ -1,0 +1,12 @@
+{
+  "status":"NO INDEPENDENT 28-FILE COUNT VERIFIED",
+  "stage50a_pipeline_report_source_files_listed":15,
+  "stage50a_pipeline_report_reports_listed":5,
+  "stage50a_evidence_directory_listed":true,
+  "claim_28_changed_files_checked":true,
+  "claim_28_supported_by_stage50a_reports":false,
+  "reason":"No Git baseline/diff was permitted and the Stage50A reports did not provide an exact 28-file inventory",
+  "actual_stage50a_source_test_files_in_pipeline_report":[
+    "backend/app/ctg_research/__init__.py","backend/app/ctg_research/contracts.py","backend/app/ctg_research/ingestion.py","backend/app/ctg_research/quality.py","backend/app/ctg_research/features.py","backend/tests/stage50a/test_stage50a_ctg_research.py","frontend/src/research/ctgVisualization.ts","frontend/src/pages/CtgResearch.tsx","frontend/src/App.tsx","frontend/src/layouts/AppLayout.tsx","frontend/src/utils/connectionStatus.ts","frontend/sw-template.js","frontend/tests/appShellRoutes.test.ts","frontend/tests/connectionStatus.test.ts","frontend/tests/ctgResearch.test.ts"
+  ]
+}

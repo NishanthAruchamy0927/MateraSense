@@ -1,0 +1,15 @@
+{
+  "run_id": "16ab316d-410a-44fd-a033-299f3c63da98",
+  "created_at": "2026-12-16T07:24:31.476273+00:00",
+  "resolved_temporary_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage43a-16ab316d-410a-44fd-a033-299f3c63da98",
+  "database_path": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage43a-16ab316d-410a-44fd-a033-299f3c63da98\\database\\synthetic.sqlite3",
+  "upload_fixture_directory": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage43a-16ab316d-410a-44fd-a033-299f3c63da98\\uploads",
+  "browser_context_or_profile_id": null,
+  "browser_state_used": false,
+  "designation": "synthetic-only",
+  "setup_outcome": "succeeded",
+  "teardown_outcome": "succeeded",
+  "teardown_attempts": [
+    "succeeded"
+  ]
+}

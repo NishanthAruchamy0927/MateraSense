@@ -1,0 +1,22 @@
+Stage59A focused verification results
+
+Backend focused CTG and benchmark:
+Command: .\.venv\Scripts\python.exe -m pytest -q -c backend\pytest.ini backend\tests\stage50a\test_stage50a_ctg_research.py backend\tests\test_ctg_stage59a.py
+Result: 34 passed, 0 failed, exit 0
+
+Existing research/platform regression:
+Command: .\.venv\Scripts\python.exe -m pytest -q -c backend\pytest.ini backend\tests\test_research_and_platform.py
+Result: 19 passed, 0 failed, exit 0
+One existing Starlette/httpx deprecation warning.
+
+Frontend CTG test:
+Command: npm test -- --run tests/ctgResearch.test.ts
+Result: 8 passed, 0 failed, exit 0
+
+TypeScript:
+Command: npx tsc -b
+Result: exit 0
+
+Production build:
+Command: npm run build
+Result: exit 0; existing Zod PURE-annotation notices and 900 kB chunk-size warning remained non-fatal.

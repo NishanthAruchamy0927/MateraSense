@@ -1,0 +1,270 @@
+{
+  "warm_http_status": 200,
+  "success_text": "Saved on this device as a pending synthetic observation (op-16843d1d-e295-4088-a5a6-55d3ae2340f7). The backend is unreachable; this record is not server-acknowledged and keeps its original observation time.",
+  "first_queues": {
+    "outbox": [
+      {
+        "key": "op-16843d1d-e295-4088-a5a6-55d3ae2340f7",
+        "op_type": "observation.create",
+        "queued_at": "2026-12-14T19:03:32.835Z",
+        "payload_version": 1,
+        "locally_created_at": "2026-12-14T19:03:32.835Z",
+        "synthetic": true,
+        "payload": {
+          "recorded_at": "2026-12-14T19:03:00.000Z",
+          "fetal_heart_rate": 137,
+          "maternal_pulse": 91,
+          "systolic_bp": 118,
+          "diastolic_bp": 76,
+          "temperature_c": null,
+          "contractions_per_10min": null,
+          "contraction_duration_sec": null,
+          "cervical_dilation_cm": null,
+          "amniotic_fluid": "clear",
+          "maternal_symptoms": [],
+          "clinician_notes": null,
+          "recorded_by": "demo_clinician",
+          "allow_warnings": false,
+          "is_synthetic": true,
+          "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b"
+        },
+        "label": "Synthetic observation for MS-SYN-001",
+        "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b",
+        "patient_identifier": "MS-SYN-001",
+        "state": "pending",
+        "attempts": 0
+      }
+    ],
+    "observationQueue": [
+      {
+        "key": "op-16843d1d-e295-4088-a5a6-55d3ae2340f7",
+        "payload_version": 1,
+        "locally_created_at": "2026-12-14T19:03:32.835Z",
+        "observed_at": "2026-12-14T19:03:00.000Z",
+        "synthetic": true,
+        "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b",
+        "patient_identifier": "MS-SYN-001",
+        "payload": {
+          "recorded_at": "2026-12-14T19:03:00.000Z",
+          "fetal_heart_rate": 137,
+          "maternal_pulse": 91,
+          "systolic_bp": 118,
+          "diastolic_bp": 76,
+          "temperature_c": null,
+          "contractions_per_10min": null,
+          "contraction_duration_sec": null,
+          "cervical_dilation_cm": null,
+          "amniotic_fluid": "clear",
+          "maternal_symptoms": [],
+          "clinician_notes": null,
+          "recorded_by": "demo_clinician",
+          "allow_warnings": false,
+          "is_synthetic": true,
+          "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b"
+        },
+        "state": "pending",
+        "attempts": 0
+      }
+    ]
+  },
+  "second_queues": {
+    "outbox": [
+      {
+        "key": "op-16843d1d-e295-4088-a5a6-55d3ae2340f7",
+        "op_type": "observation.create",
+        "queued_at": "2026-12-14T19:03:32.835Z",
+        "payload_version": 1,
+        "locally_created_at": "2026-12-14T19:03:32.835Z",
+        "synthetic": true,
+        "payload": {
+          "recorded_at": "2026-12-14T19:03:00.000Z",
+          "fetal_heart_rate": 137,
+          "maternal_pulse": 91,
+          "systolic_bp": 118,
+          "diastolic_bp": 76,
+          "temperature_c": null,
+          "contractions_per_10min": null,
+          "contraction_duration_sec": null,
+          "cervical_dilation_cm": null,
+          "amniotic_fluid": "clear",
+          "maternal_symptoms": [],
+          "clinician_notes": null,
+          "recorded_by": "demo_clinician",
+          "allow_warnings": false,
+          "is_synthetic": true,
+          "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b"
+        },
+        "label": "Synthetic observation for MS-SYN-001",
+        "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b",
+        "patient_identifier": "MS-SYN-001",
+        "state": "pending",
+        "attempts": 0
+      }
+    ],
+    "observationQueue": [
+      {
+        "key": "op-16843d1d-e295-4088-a5a6-55d3ae2340f7",
+        "payload_version": 1,
+        "locally_created_at": "2026-12-14T19:03:32.835Z",
+        "observed_at": "2026-12-14T19:03:00.000Z",
+        "synthetic": true,
+        "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b",
+        "patient_identifier": "MS-SYN-001",
+        "payload": {
+          "recorded_at": "2026-12-14T19:03:00.000Z",
+          "fetal_heart_rate": 137,
+          "maternal_pulse": 91,
+          "systolic_bp": 118,
+          "diastolic_bp": 76,
+          "temperature_c": null,
+          "contractions_per_10min": null,
+          "contraction_duration_sec": null,
+          "cervical_dilation_cm": null,
+          "amniotic_fluid": "clear",
+          "maternal_symptoms": [],
+          "clinician_notes": null,
+          "recorded_by": "demo_clinician",
+          "allow_warnings": false,
+          "is_synthetic": true,
+          "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b"
+        },
+        "state": "pending",
+        "attempts": 0
+      }
+    ]
+  },
+  "reopened_status": "Browser offline",
+  "reopened_queue": {
+    "outbox": [
+      {
+        "key": "op-16843d1d-e295-4088-a5a6-55d3ae2340f7",
+        "op_type": "observation.create",
+        "queued_at": "2026-12-14T19:03:32.835Z",
+        "payload_version": 1,
+        "locally_created_at": "2026-12-14T19:03:32.835Z",
+        "synthetic": true,
+        "payload": {
+          "recorded_at": "2026-12-14T19:03:00.000Z",
+          "fetal_heart_rate": 137,
+          "maternal_pulse": 91,
+          "systolic_bp": 118,
+          "diastolic_bp": 76,
+          "temperature_c": null,
+          "contractions_per_10min": null,
+          "contraction_duration_sec": null,
+          "cervical_dilation_cm": null,
+          "amniotic_fluid": "clear",
+          "maternal_symptoms": [],
+          "clinician_notes": null,
+          "recorded_by": "demo_clinician",
+          "allow_warnings": false,
+          "is_synthetic": true,
+          "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b"
+        },
+        "label": "Synthetic observation for MS-SYN-001",
+        "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b",
+        "patient_identifier": "MS-SYN-001",
+        "state": "pending",
+        "attempts": 0
+      }
+    ],
+    "observationQueue": [
+      {
+        "key": "op-16843d1d-e295-4088-a5a6-55d3ae2340f7",
+        "payload_version": 1,
+        "locally_created_at": "2026-12-14T19:03:32.835Z",
+        "observed_at": "2026-12-14T19:03:00.000Z",
+        "synthetic": true,
+        "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b",
+        "patient_identifier": "MS-SYN-001",
+        "payload": {
+          "recorded_at": "2026-12-14T19:03:00.000Z",
+          "fetal_heart_rate": 137,
+          "maternal_pulse": 91,
+          "systolic_bp": 118,
+          "diastolic_bp": 76,
+          "temperature_c": null,
+          "contractions_per_10min": null,
+          "contraction_duration_sec": null,
+          "cervical_dilation_cm": null,
+          "amniotic_fluid": "clear",
+          "maternal_symptoms": [],
+          "clinician_notes": null,
+          "recorded_by": "demo_clinician",
+          "allow_warnings": false,
+          "is_synthetic": true,
+          "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b"
+        },
+        "state": "pending",
+        "attempts": 0
+      }
+    ]
+  },
+  "cache_cleanup_remaining_names": [],
+  "after_cache_cleanup": {
+    "outbox": [
+      {
+        "key": "op-16843d1d-e295-4088-a5a6-55d3ae2340f7",
+        "op_type": "observation.create",
+        "queued_at": "2026-12-14T19:03:32.835Z",
+        "payload_version": 1,
+        "locally_created_at": "2026-12-14T19:03:32.835Z",
+        "synthetic": true,
+        "payload": {
+          "recorded_at": "2026-12-14T19:03:00.000Z",
+          "fetal_heart_rate": 137,
+          "maternal_pulse": 91,
+          "systolic_bp": 118,
+          "diastolic_bp": 76,
+          "temperature_c": null,
+          "contractions_per_10min": null,
+          "contraction_duration_sec": null,
+          "cervical_dilation_cm": null,
+          "amniotic_fluid": "clear",
+          "maternal_symptoms": [],
+          "clinician_notes": null,
+          "recorded_by": "demo_clinician",
+          "allow_warnings": false,
+          "is_synthetic": true,
+          "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b"
+        },
+        "label": "Synthetic observation for MS-SYN-001",
+        "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b",
+        "patient_identifier": "MS-SYN-001",
+        "state": "pending",
+        "attempts": 0
+      }
+    ],
+    "observationQueue": [
+      {
+        "key": "op-16843d1d-e295-4088-a5a6-55d3ae2340f7",
+        "payload_version": 1,
+        "locally_created_at": "2026-12-14T19:03:32.835Z",
+        "observed_at": "2026-12-14T19:03:00.000Z",
+        "synthetic": true,
+        "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b",
+        "patient_identifier": "MS-SYN-001",
+        "payload": {
+          "recorded_at": "2026-12-14T19:03:00.000Z",
+          "fetal_heart_rate": 137,
+          "maternal_pulse": 91,
+          "systolic_bp": 118,
+          "diastolic_bp": 76,
+          "temperature_c": null,
+          "contractions_per_10min": null,
+          "contraction_duration_sec": null,
+          "cervical_dilation_cm": null,
+          "amniotic_fluid": "clear",
+          "maternal_symptoms": [],
+          "clinician_notes": null,
+          "recorded_by": "demo_clinician",
+          "allow_warnings": false,
+          "is_synthetic": true,
+          "patient_id": "019e44ab-c812-4fdf-9398-dc0092a6be5b"
+        },
+        "state": "pending",
+        "attempts": 0
+      }
+    ]
+  }
+}

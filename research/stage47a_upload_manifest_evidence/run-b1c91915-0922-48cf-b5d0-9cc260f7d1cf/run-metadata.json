@@ -1,0 +1,15 @@
+{
+  "application_database_opened": false,
+  "application_server_started": false,
+  "browser_state_accessed": false,
+  "cleanup_status": "FAIL",
+  "created_at_utc": "2026-12-15T18:23:29.257096+00:00",
+  "designation": "synthetic-only",
+  "evidence_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\research\\stage47a_upload_manifest_evidence\\run-b1c91915-0922-48cf-b5d0-9cc260f7d1cf",
+  "existing_upload_directory_read": false,
+  "protected_data_hashed": false,
+  "resolved_temporary_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage47a-b1c91915-0922-48cf-b5d0-9cc260f7d1cf",
+  "run_id": "b1c91915-0922-48cf-b5d0-9cc260f7d1cf",
+  "stage": "Stage47A",
+  "teardown_outcome": "FAIL: PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\\\Users\\\\samik\\\\AppData\\\\Local\\\\Temp\\\\maternasense-stage47a-b1c91915-0922-48cf-b5d0-9cc260f7d1cf\\\\cross-resource-cases\\\\database\\\\synthetic-cross-resource.sqlite3'"
+}

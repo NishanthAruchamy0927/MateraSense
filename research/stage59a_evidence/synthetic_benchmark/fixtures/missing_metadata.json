@@ -1,0 +1,12 @@
+{
+  "format": "maternasense-ctg-research-json/v1",
+  "synthetic": true,
+  "record_id": "stage59a-synthetic-missing-metadata",
+  "sampling_hz": 4.0,
+  "channels": [
+    {"id": "fhr", "name": "", "unit": "engineering-bpm", "role": "engineering_signal"}
+  ],
+  "samples": [
+    {"time_s": 0.0, "values": {"fhr": 140.0}}
+  ]
+}

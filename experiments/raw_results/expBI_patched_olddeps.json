@@ -1,0 +1,374 @@
+{
+  "config": "patched_olddeps",
+  "ops": 400,
+  "batch": 2,
+  "cap_seconds": 30.0,
+  "env": {
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "cpu_model": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "logical_cpus": 1,
+    "mem_total_mb": 3992,
+    "client_python": "3.12.3",
+    "node": "v22.23.5",
+    "npm": "10.9.9",
+    "sandbox_note": "Shared sandbox/container, not dedicated hardware; absolute timings are indicative only."
+  },
+  "trials": [
+    {
+      "seed": 1,
+      "unique_ops": 400,
+      "acknowledged": 400,
+      "kills": 5,
+      "client_connection_or_5xx_errors": 75,
+      "clinical_rows": 400,
+      "lost_ops": 0,
+      "missing_rows": 0,
+      "extra_rows": 0,
+      "receipts": 400,
+      "audit_rows_sync_success": 400,
+      "observations_without_receipt": 0,
+      "sqlite_integrity_check": "ok",
+      "fk_violations": 0,
+      "restart_seconds": [
+        0.7529990380000982,
+        0.6397313120000945,
+        0.7124614980000388,
+        0.6516965629998595,
+        0.6389378249998572
+      ],
+      "kill_to_healthy_seconds": [
+        1.0073383120000017,
+        0.7163429009999618,
+        0.8474011089999749,
+        0.8884028610000314,
+        0.647519475000081
+      ],
+      "kill_to_first_successful_batch_seconds": [
+        1.023803530000123,
+        2.281239275000189,
+        1.9469149280000693,
+        2.186250688999962,
+        1.7776941370000259
+      ],
+      "wall_seconds": 6.53,
+      "hit_time_cap": false,
+      "unacknowledged_at_end": 0
+    },
+    {
+      "seed": 2,
+      "unique_ops": 400,
+      "acknowledged": 400,
+      "kills": 4,
+      "client_connection_or_5xx_errors": 59,
+      "clinical_rows": 400,
+      "lost_ops": 0,
+      "missing_rows": 0,
+      "extra_rows": 0,
+      "receipts": 400,
+      "audit_rows_sync_success": 400,
+      "observations_without_receipt": 0,
+      "sqlite_integrity_check": "ok",
+      "fk_violations": 0,
+      "restart_seconds": [
+        0.6497783570000593,
+        0.6566654700000072,
+        0.66341202600006,
+        0.6793925700001182
+      ],
+      "kill_to_healthy_seconds": [
+        0.9342249389999324,
+        0.6822102139999515,
+        0.8842927449998115,
+        0.7719228750002003
+      ],
+      "kill_to_first_successful_batch_seconds": [
+        0.9423278699998718,
+        1.7993146379999416,
+        2.1095928489999096,
+        2.1286528250000174
+      ],
+      "wall_seconds": 5.66,
+      "hit_time_cap": false,
+      "unacknowledged_at_end": 0
+    },
+    {
+      "seed": 3,
+      "unique_ops": 400,
+      "acknowledged": 400,
+      "kills": 5,
+      "client_connection_or_5xx_errors": 72,
+      "clinical_rows": 400,
+      "lost_ops": 0,
+      "missing_rows": 0,
+      "extra_rows": 0,
+      "receipts": 400,
+      "audit_rows_sync_success": 400,
+      "observations_without_receipt": 0,
+      "sqlite_integrity_check": "ok",
+      "fk_violations": 0,
+      "restart_seconds": [
+        0.6752015080001001,
+        0.6614544820001811,
+        0.6424937560000217,
+        0.6332178420000218,
+        0.6618008570001166
+      ],
+      "kill_to_healthy_seconds": [
+        0.8385588220000955,
+        0.8427594419999878,
+        0.6622307799998453,
+        0.8846549320001031,
+        0.732186873000046
+      ],
+      "kill_to_first_successful_batch_seconds": [
+        0.8496837679999771,
+        2.007403847999967,
+        2.0027416830000675,
+        1.7235120399998323,
+        1.9041984660000253
+      ],
+      "wall_seconds": 6.17,
+      "hit_time_cap": false,
+      "unacknowledged_at_end": 0
+    },
+    {
+      "seed": 4,
+      "unique_ops": 400,
+      "acknowledged": 400,
+      "kills": 5,
+      "client_connection_or_5xx_errors": 69,
+      "clinical_rows": 400,
+      "lost_ops": 0,
+      "missing_rows": 0,
+      "extra_rows": 0,
+      "receipts": 400,
+      "audit_rows_sync_success": 400,
+      "observations_without_receipt": 0,
+      "sqlite_integrity_check": "ok",
+      "fk_violations": 0,
+      "restart_seconds": [
+        0.6479913680000209,
+        0.7042737949998354,
+        0.6603207000000566,
+        0.6441735179998886,
+        0.6600979400000142
+      ],
+      "kill_to_healthy_seconds": [
+        0.6790266069999689,
+        0.7508579929999541,
+        0.780888571000105,
+        0.8843999230000463,
+        0.7267659999999978
+      ],
+      "kill_to_first_successful_batch_seconds": [
+        0.7270919100001265,
+        1.770169947000113,
+        1.7332054119999611,
+        2.2377301890001036,
+        2.118214564000027
+      ],
+      "wall_seconds": 6.22,
+      "hit_time_cap": false,
+      "unacknowledged_at_end": 0
+    },
+    {
+      "seed": 5,
+      "unique_ops": 400,
+      "acknowledged": 400,
+      "kills": 4,
+      "client_connection_or_5xx_errors": 64,
+      "clinical_rows": 400,
+      "lost_ops": 0,
+      "missing_rows": 0,
+      "extra_rows": 0,
+      "receipts": 400,
+      "audit_rows_sync_success": 400,
+      "observations_without_receipt": 0,
+      "sqlite_integrity_check": "ok",
+      "fk_violations": 0,
+      "restart_seconds": [
+        0.6578787739999825,
+        0.6631972329998916,
+        0.6216056989999288,
+        0.6428932690000693
+      ],
+      "kill_to_healthy_seconds": [
+        0.8805025139999998,
+        0.9460791890001019,
+        0.8984049270000014,
+        0.7826707309998255
+      ],
+      "kill_to_first_successful_batch_seconds": [
+        0.8984018549999746,
+        2.338776922999841,
+        2.3699220450000666,
+        1.8560184850000496
+      ],
+      "wall_seconds": 5.85,
+      "hit_time_cap": false,
+      "unacknowledged_at_end": 0
+    },
+    {
+      "seed": 6,
+      "unique_ops": 400,
+      "acknowledged": 400,
+      "kills": 6,
+      "client_connection_or_5xx_errors": 100,
+      "clinical_rows": 400,
+      "lost_ops": 0,
+      "missing_rows": 0,
+      "extra_rows": 0,
+      "receipts": 400,
+      "audit_rows_sync_success": 400,
+      "observations_without_receipt": 0,
+      "sqlite_integrity_check": "ok",
+      "fk_violations": 0,
+      "restart_seconds": [
+        0.684705853999958,
+        0.6644234390000747,
+        0.6595747349999783,
+        0.7969822059999387,
+        0.7917252259999259,
+        0.7789682249999714
+      ],
+      "kill_to_healthy_seconds": [
+        0.9314888869998867,
+        0.7429989659999592,
+        0.8585348130000057,
+        1.0249941209999633,
+        1.022955004999858,
+        1.0196409549998862
+      ],
+      "kill_to_first_successful_batch_seconds": [
+        0.9453111769998941,
+        2.0551808410000376,
+        1.8178231809999943,
+        2.2743079339998076,
+        2.389513348999799,
+        2.3355677489998925
+      ],
+      "wall_seconds": 8.25,
+      "hit_time_cap": false,
+      "unacknowledged_at_end": 0
+    },
+    {
+      "seed": 7,
+      "unique_ops": 400,
+      "acknowledged": 400,
+      "kills": 7,
+      "client_connection_or_5xx_errors": 100,
+      "clinical_rows": 400,
+      "lost_ops": 0,
+      "missing_rows": 0,
+      "extra_rows": 0,
+      "receipts": 400,
+      "audit_rows_sync_success": 400,
+      "observations_without_receipt": 0,
+      "sqlite_integrity_check": "ok",
+      "fk_violations": 0,
+      "restart_seconds": [
+        0.6571171690000028,
+        0.6433176489999823,
+        0.6775817339998866,
+        0.6606697230001828,
+        0.6506339909999497,
+        0.7237137619999885,
+        0.6510155940000004
+      ],
+      "kill_to_healthy_seconds": [
+        0.7024634459999106,
+        0.6650895289999426,
+        0.7873830810001436,
+        0.8130001130000437,
+        0.7808239350001713,
+        0.751014461000068,
+        0.8991643819999808
+      ],
+      "kill_to_first_successful_batch_seconds": [
+        0.751164739999922,
+        1.8648440669999218,
+        1.8658227999999326,
+        1.8242326540000704,
+        0.8369136210001216,
+        1.7221941070001776,
+        2.0436919969999963
+      ],
+      "wall_seconds": 7.79,
+      "hit_time_cap": false,
+      "unacknowledged_at_end": 0
+    },
+    {
+      "seed": 8,
+      "unique_ops": 400,
+      "acknowledged": 400,
+      "kills": 5,
+      "client_connection_or_5xx_errors": 74,
+      "clinical_rows": 400,
+      "lost_ops": 0,
+      "missing_rows": 0,
+      "extra_rows": 0,
+      "receipts": 400,
+      "audit_rows_sync_success": 400,
+      "observations_without_receipt": 0,
+      "sqlite_integrity_check": "ok",
+      "fk_violations": 0,
+      "restart_seconds": [
+        0.6576448880000498,
+        0.6774724309998419,
+        0.6574966800001221,
+        0.6648149640000156,
+        0.6457584419999876
+      ],
+      "kill_to_healthy_seconds": [
+        0.9464280629999848,
+        0.8890167049999036,
+        0.7318185010001343,
+        0.7277249200001279,
+        0.7835918040000251
+      ],
+      "kill_to_first_successful_batch_seconds": [
+        0.9590430140001445,
+        2.0647158710000895,
+        1.8141517340000064,
+        2.0813565040000412,
+        2.005509955999969
+      ],
+      "wall_seconds": 6.35,
+      "hit_time_cap": false,
+      "unacknowledged_at_end": 0
+    }
+  ],
+  "summary": {
+    "total_kills": 41,
+    "restart_seconds": {
+      "n": 41,
+      "median": 0.6600979400000142,
+      "p95": 0.7789682249999714,
+      "p99": 0.7948794139999336,
+      "mean": 0.6723241978536629,
+      "stdev": 0.04131084818624342,
+      "min": 0.6216056989999288,
+      "max": 0.7969822059999387
+    },
+    "kill_to_healthy_seconds": {
+      "n": 41,
+      "median": 0.8130001130000437,
+      "p95": 1.0196409549998862,
+      "p99": 1.0241784745999212,
+      "mean": 0.8231164493170736,
+      "stdev": 0.10672732775825639,
+      "min": 0.647519475000081,
+      "max": 1.0249941209999633
+    },
+    "kill_to_first_batch_seconds": {
+      "n": 41,
+      "median": 1.8658227999999326,
+      "p95": 2.338776922999841,
+      "p99": 2.381676827399906,
+      "mean": 1.7654684676097576,
+      "stdev": 0.5107982643826167,
+      "min": 0.7270919100001265,
+      "max": 2.389513348999799
+    }
+  }
+}

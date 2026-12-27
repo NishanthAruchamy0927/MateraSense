@@ -1,0 +1,30 @@
+{
+  "stage": "Stage46A",
+  "designation": "synthetic-only",
+  "original_run_id": "3ae75ead-b5f5-4eba-9b23-3853325b0557",
+  "resolved_temporary_root": "C:\\Users\\samik\\AppData\\Local\\Temp\\maternasense-stage46a-3ae75ead-b5f5-4eba-9b23-3853325b0557",
+  "initial_cleanup_result": "FAIL — Windows refused removal of an open synthetic SQLite file; recursive cleanup had partially removed the root and its in-root ownership marker.",
+  "ownership_revalidation": {
+    "evidence_directory": "C:\\Users\\samik\\Downloads\\MaternaSense_AI_Research_Release\\MaternaSense_AI_Research_Release\\research\\stage46a_sqlite_snapshot_restore_evidence\\run-3ae75ead-b5f5-4eba-9b23-3853325b0557",
+    "run_metadata_run_id_matched_root": true,
+    "run_metadata_designation": "synthetic-only",
+    "focused_test_result_exit_code": 1,
+    "cleanup_failure_record_matched_exact_root": true,
+    "root_was_direct_child_of_system_temp": true,
+    "reparse_points_found": false,
+    "remaining_paths_matched_exact_stage46a_generated_inventory": true,
+    "remaining_paths": [
+      "restore-failures",
+      "restore-failures\\verified-snapshot.sqlite3",
+      "snapshot-failures",
+      "snapshot-failures\\api-failure.sqlite3",
+      "snapshot-failures\\collision.sqlite3",
+      "snapshot-failures\\foreign-key-invalid.sqlite3",
+      "snapshot-failures\\incomplete.sqlite3",
+      "snapshot-failures\\source.sqlite3"
+    ]
+  },
+  "recovery_action": "Removed only the exact Stage46A temporary root after cross-checking its recorded run ID, synthetic designation, failed-cleanup record, containment and exact generated children. No unrelated or protected path was targeted.",
+  "recovery_result": "PASS — exact root absent after removal.",
+  "root_cleanup_method_note": "The original in-root ownership marker had been removed by the partial shutil.rmtree operation. Recovery relied on the matching external Stage46A run metadata and exact child inventory; it did not bypass the test helper's missing-marker refusal or claim that the marker was present."
+}

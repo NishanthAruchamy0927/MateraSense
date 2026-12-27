@@ -1,0 +1,16 @@
+﻿{
+    "status":  "PASS",
+    "local_clinical_dataset_found":  false,
+    "datasets_downloaded":  false,
+    "datasets":  [
+                     "CTU-UHB Intrapartum Cardiotocography",
+                     "UCI Cardiotocography",
+                     "ADFECGDB",
+                     "Synthetic seed observations",
+                     "Synthetic experiment workloads"
+                 ],
+    "labels_for_30_45_minute_prediction":  "NOT_VERIFIED",
+    "licensing":  "BLOCKING_EVIDENCE_GAP",
+    "ethics":  "NOT_DOCUMENTED",
+    "external_validation":  "NOT_AVAILABLE"
+}
